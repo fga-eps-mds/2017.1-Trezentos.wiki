@@ -5,6 +5,7 @@
 
 
 ###Planos de Projeto
+* [Plano de Treinamento]()
 * [Plano de Iteração]()
 * [Plano de Gerenciamento do Projeto]()
 * [Plano de Integração]()
