@@ -1,0 +1,52 @@
+#Release 01
+##Artefatos de Gerência
+* [Termo de Abertura]()
+* [Rastreabilidade dos Requisitos]()
+
+
+###Planos de Projeto
+* [Plano de Iteração]()
+* [Plano de Gerenciamento do Projeto]()
+* [Plano de Integração]()
+* [Plano de Gerenciamento das Aquisições]()
+ * [Registro das Aquisições]()
+* [Plano de Gerenciamento do Cronograma]()
+ * [Cronograma do Projeto]()
+* [Plano de Gerenciamento do Escopo]()
+ * [EAP - Estrutura Analítica do Projeto]()
+* [Plano de Gerenciamento de Comunicação]()
+ * [Reuniões]()
+* [Plano de Gerenciamento dos Riscos]()
+  * [Registro de riscos]()
+* [Plano de Gerenciamento de Recursos Humanos](Plano de Gerenciamento de Recursos Humanos)
+ * [Plano de Treinamento]()
+* [Plano de Gerenciamento de Configuração e Mudanças]()
+* [Plano de Gerenciamento da Qualidade]()
+ * [Relatório de Métricas]()
+* [Plano de Gerenciamento dos Custos]()
+ * [Registro de Custos]()
+
+##Artefatos de Desenvolvimento
+
+* [Documento de Visão]()
+* [Documento de Arquitetura]()
+* [Especificação de Casos de Uso]()
+ * [Protótipos]()
+* [Especificação de Casos de Teste]()
+* [Relatório de Teste]()
+* [API]()
+
+##Encerramento
+
+* [Postmortem]()
+* [Apresentação]()
+
+<!--
+#Release 02
+
+##Planejamento
+
+- [Planejamento da Release]()
+
+## Sprints
+-->
