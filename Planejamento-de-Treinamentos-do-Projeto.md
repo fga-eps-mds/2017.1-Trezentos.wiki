@@ -42,9 +42,9 @@ O documento tem apenas uma parte principal, as Necessidades de Treinamento onde 
 
 ### 1.3. Referências bibliográficas
 
-PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
-Gamification como criar  experiências de aprendizagem engajadoras; um guia completo: do conceito à prática. Disponível em: Gamification. Acesso em 13 de março de 2017
-Plano Político Pedagógico da Engenharia de Software - UnB. Versão de 2011 com ênfases. Disponível em: PPP Engenharia de Software. Acesso em 13 de março de 2017.
+* PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
+* Gamification como criar  experiências de aprendizagem engajadoras; um guia completo: do conceito à prática. Disponível em: [Gamification](https://estrategiasdidaticas.files.wordpress.com/2015/08/gamification.pdf). Acesso em 13 de março de 2017
+* Plano Político Pedagógico da Engenharia de Software - UnB. Versão de 2011 com ênfases. Disponível em: [PPP Engenharia de Software](https://fga.unb.br/articles/0000/1608/ppp-esw-engenharia-de-software-versao-2011-com-enfases-.pdf). Acesso em 13 de março de 2017.
 
 ## 2. Necessidades de Treinamentos
 
