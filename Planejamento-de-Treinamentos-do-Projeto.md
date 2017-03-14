@@ -18,6 +18,17 @@
 
 [2. Necessidade de Treinamentos](#2-necessidade-de-treinamentos)
 
+[2.1 GIT e Configuração de ambiente](#21-git-e-configuração-de-ambiente)
+
+[2.2 RUP](#22-rup)
+
+[2.3 Documentação](#23-documentação)
+
+[2.4 Java Android](#24-java-android)
+
+[2.5 Arquitetura do Projeto](#25-arquitetura-do-projeto)
+
+[2.6 Testes](#26-testes)
 ----
 ## 1. Introdução
 ### 1.1 Objetivo
@@ -38,7 +49,7 @@ Plano Político Pedagógico da Engenharia de Software - UnB. Versão de 2011 com
 
 Para que um projeto desse escopo siga de acordo com as expectativas dos envolvidos, é de grande importância o nivelamento dos integrantes que possuem atividades conjuntas. No caso, os dois principais focos são tecnologias e metodologia,com isso, foram escolhidos os seguintes tópicos de treinos no formato de Dojos especificados e descritos com base nas [referências bibliográficas](#1-introdução) impostas: 
 
-### 2.1 Git + Configuração de Ambiente
+### 2.1 GIT e Configuração de Ambiente
 
 * Data: 12/03/2017
 * Responsáveis: Gabriel Clímaco e Júlio César
@@ -51,7 +62,7 @@ Para que um projeto desse escopo siga de acordo com as expectativas dos envolvid
   * Política de commits
   * Instalação do ambiente de desenvolvimento e suas dependências
 
-### 3.2 RUP
+### 2.2 RUP
 * Data: 12/03/2017
 * Responsável: Gabriel Clímaco
 * Auxiliares: Maria Carolina, Cecília Dib e Júlio César
@@ -59,7 +70,7 @@ Para que um projeto desse escopo siga de acordo com as expectativas dos envolvid
   * Explicação geral sobre RUP (Valores, Disciplinas e Fases)
   * Explicação geral da documentação
 
-### 3.3 Documentação
+### 2.3 Documentação
 * Data: 16/03
 * Responsáveis: Elmar Roberto
 * Auxiliares: Maria Carolina, Gabriel Clímaco, Júlio César e Cecília Dib
@@ -67,7 +78,7 @@ Para que um projeto desse escopo siga de acordo com as expectativas dos envolvid
   * Explicação detalhada de cada documento
 
 	
-### 3.4 Java Android
+### 2.4 Java Android
 * Data: 14/03 e 21/03
 * Responsáveis: Todos os integrantes de gerenciamento
 * Auxiliares: Todos os integrantes de gerenciamento
@@ -79,7 +90,7 @@ Para que um projeto desse escopo siga de acordo com as expectativas dos envolvid
   * XML
   * Exercícios práticos
 
-### 3.5 Arquitetura do Projeto
+### 2.5 Arquitetura do Projeto
 * Data: 27/03
 * Responsáveis: Elmar Roberto e Cecília Dib
 * Auxiliares: Maria Carolina, Gabriel Clímaco e Júlio César
@@ -88,7 +99,7 @@ Para que um projeto desse escopo siga de acordo com as expectativas dos envolvid
   * MVC
   * DAO
 	
-### 3.6 Testes
+### 2.6 Testes
 * Data: 23/03 e 30/03
 * Responsáveis: Gabriel Clímaco, Júlio César e Maria Carolina
 * Auxiliares: Elmar Roberto e Cecília Dib
