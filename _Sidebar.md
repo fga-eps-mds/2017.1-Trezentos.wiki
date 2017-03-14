@@ -1,11 +1,11 @@
-#Release 01
+# Release 01
 
-##Artefatos de Gerência
+## Artefatos de Gerência
 * [Planejamento de Treinamentos do Projeto](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Planejamento-de-Treinamentos-do-Projeto)
 * [Termo de Abertura]()
 * [Rastreabilidade dos Requisitos]()
 
-###Planos de Projeto
+### Planos de Projeto
 * [Plano de Iteração]()
 * [Plano de Gerenciamento do Projeto]()
 * [Plano de Integração]()
@@ -27,7 +27,7 @@
 * [Plano de Gerenciamento dos Custos]()
  * [Registro de Custos]()
 
-##Artefatos de Desenvolvimento
+## Artefatos de Desenvolvimento
 
 * [Documento de Visão]()
 * [Documento de Arquitetura]()
