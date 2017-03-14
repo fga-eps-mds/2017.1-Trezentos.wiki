@@ -48,7 +48,7 @@ Plano Político Pedagógico da Engenharia de Software - UnB. Versão de 2011 com
 
 ## 2 Necessidades de Treinamentos
 
-Para que um projeto desse escopo siga de acordo com as expectativas dos envolvidos, é de grande importância o nivelamento dos integrantes que possuem atividades conjuntas. No caso, os dois principais focos são tecnologias e metodologia,com isso, foram escolhidos os seguintes tópicos de treinos no formato de Dojos especificados e descritos com base nas [referências bibliográficas](#13-referências-bibliográgicas) impostas: 
+Para que um projeto desse escopo siga de acordo com as expectativas dos envolvidos, é de grande importância o nivelamento dos integrantes que possuem atividades conjuntas. No caso, os dois principais focos são tecnologias e metodologia,com isso, foram escolhidos os seguintes tópicos de treinos no formato de Dojos especificados e descritos com base nas [referências bibliográficas](#13-referências-bibliográficas) impostas: 
 
 ### 2.1 GIT e Configuração de Ambiente
 
