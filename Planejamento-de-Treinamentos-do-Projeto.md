@@ -90,6 +90,7 @@ Para que um projeto desse escopo siga de acordo com as expectativas dos envolvid
   * Pastas e pacotes
   * Ciclo de vida das activities
   * OnCreate, OnPause, OnResume
+  * Intent
 
   21/03
 
