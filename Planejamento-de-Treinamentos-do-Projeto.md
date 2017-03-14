@@ -52,7 +52,7 @@ Para que um projeto desse escopo siga de acordo com as expectativas dos envolvid
 
 ### 2.1. GIT e Configuração de Ambiente
 
-* **Data:** 12/03/2017
+* **Data:** 12/03
 * **Responsáveis:** Gabriel Clímaco e Júlio César
 * **Auxiliares:** Maria Carolina e Cecília Dib
 * **Roteiro:**
