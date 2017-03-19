@@ -8,7 +8,7 @@ Histórico de Revisão
 | 16/03/2017 |   1.4  | Alterações nos tópicos 1.2 e 2.1                                                         | Ana Carolina Carvalho               |
 | 16/02/2017 |   1.5  | Alterações nos tópicos 3.7 e 5, e criação do tópico 3.5.3                                | Ícaro Pereira e Guilherme Lacerda   |
 | 17/03/2017 |   1.6  | Alterações nos tópicos 1.2, 1.4, 2.1 e 3.1.  Criação do tópico 7.6.                      | Bruna Pinos                         |
-| 17/03/2017 |   1.7  | Alterações nos tópicos 2.2. Criação do tópico 1.3.                                       | Werley Almeida                      |
+| 17/03/2017 |   1.7  | Alterações nos tópicos 2.2. Criação do tópico 1.3.                                       | Weyler Almeida                      |
 | 17/03/2017 |   1.8  | Inclusão de informações no tópico 3.5.3                                                  | Guilherme Augusto                   |
 | 18/03/2017 |   1.9  | Alterações nos tópicos 5 e 7.1                                                           | Bruna Pinos                         |
 | 18/03/2017 |   2.0  | Inclusão de informações no tópico 3.8                                                    | Bruna Pinos e Guilherme Augusto     |
