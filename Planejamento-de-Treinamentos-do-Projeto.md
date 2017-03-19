@@ -8,7 +8,7 @@
 ----
 ## Índice
 
-#### [1. Introdução](#1-introdução)
+[1. Introdução](#1-introdução)
 
 [1.1 Objetivo](#11-objetivo)
 
@@ -16,7 +16,7 @@
 
 [1.3 Referências Bibliográficas](#13-referências-bibliográficas)
 
-#### [2. Necessidade de Treinamentos](#2-necessidade-de-treinamentos)
+[2. Necessidade de Treinamentos](#2-necessidade-de-treinamentos)
 
 [2.1 GIT e Configuração de ambiente](#21-git-e-configuração-de-ambiente)
 
