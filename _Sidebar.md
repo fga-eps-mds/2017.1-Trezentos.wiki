@@ -1,12 +1,11 @@
 # Release 01
 
-* [Planejamento de Treinamentos do Projeto](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Planejamento-de-Treinamentos-do-Projeto)
 * [Folha de Estilo]()
 * [Atas de Reunião]()
 * [Rastreabilidade dos Requisitos]()
 
 ### Gerenciamento do Projeto
-* [Termo de Abertura]()
+* [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Termo-de-Abertura-do-Projeto#1-prop%C3%B3sito-ou-justificativa-do-projeto)
 * [Plano de Iteração]()
 * [Plano de Gerenciamento do Projeto]()
 * [Plano de Integração]()
@@ -21,7 +20,7 @@
 * [Plano de Gerenciamento dos Riscos]()
   * [Registro de riscos]()
 * [Plano de Gerenciamento de Recursos Humanos]()
-  * [Plano de Treinamento]()
+  * [Planejamento de Treinamentos do Projeto](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Planejamento-de-Treinamentos-do-Projeto)
 * [Plano de Gerenciamento de Configuração e Mudanças]()
 * [Plano de Gerenciamento da Qualidade]()
   * [Relatório de Métricas]()
