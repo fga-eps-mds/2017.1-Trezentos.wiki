@@ -5,7 +5,7 @@
 * [Rastreabilidade dos Requisitos]()
 
 ### Gerenciamento do Projeto
-* [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Termo-de-Abertura-do-Projeto#1-prop%C3%B3sito-ou-justificativa-do-projeto)
+* [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Termo-de-Abertura-do-Projeto)
 * [Plano de Iteração]()
 * [Plano de Gerenciamento do Projeto]()
 * [Plano de Integração]()
