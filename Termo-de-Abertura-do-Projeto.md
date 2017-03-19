@@ -1,0 +1,193 @@
+## Histórico de Revisão
+
+|    Data    | Versão |                             Alteração                             |                    Autor                    |
+|:----------:|:------:|:-----------------------------------------------------------------:|:-------------------------------------------:|
+| 15/03/2017 |   1.0  | Criação do documento e elaboração dos tópicos 11, 12, 13, 14 e 15 |                Elmar Roberto                |
+| 15/03/2017 |   1.1  |                  Elaboração dos tópicos restantes                 |                    Todos                    |
+| 19/03/2017 |  1.2   |               Reformulação das premissas do projeto               | Cecília Dib, Gabriel Clímaco e Júlio Xavier |
+| 19/03/2017 |   1.3  |                        Revisão do documento                       |                Elmar Roberto                |
+
+----
+##  Índice
+
+#### [1. Propósito ou Justificativa do Projeto](#1-propósito-ou-justificativa-do-projeto)
+
+#### [2. Objetivos do Projeto](#2-objetivos-do-projeto)
+
+#### [3. Requisitos de Alto Nível](#3-requisitos-de-alto-nível)
+
+#### [4. Premissas](#4-premissas)
+
+#### [5. Restrições](#5-restrições)
+
+#### [6. Descrição do Projeto em alto nível](#6-descrição-do-projeto-em-alto-nível)
+
+#### [7. Limites do Projeto](#7-limites-do-projeto)
+
+#### [8. Riscos de alto nível](#8-riscos-de-alto-nível)
+
+#### [9. Resumo do cronograma de marcos](#9-resumo-do-cronograma-de-marcos)
+
+#### [10. Resumo do orçamento](#10-resumo-do-orçamento)
+
+#### [11. Lista das partes interessadas](#11-lista-das-partes-interessadas)
+
+[11.1 Desenvolvedor do Framework Trezentos](#111-desenvolvedor-do-framework-trezentos)
+
+[11.2 Professores e alunos](#112-professores-e-alunos)
+
+[11.3 Equipe de Gestão de Portfólios e Projetos de Software](#113-equipe-de-gestão-de-portfólios-e-projetos-de-software)
+
+[11.4 Equipe de Desenvolvimento de Software](#114-equipe-de-desenvolvimento-de-software)
+
+#### [12. Requisitos para aprovação do Projeto](#12-equipe-de-desenvolvimento-de-software)
+
+#### [13. Gerente do Projeto](#13-gerente-do-projeto)
+
+#### [14. Patrocinador](#14-patrocinador)
+
+#### [15. Responsável pela autorização do Projeto](#15.responsável-pela-autorização-do-projeto)
+
+----
+
+## 1. Propósito ou Justificativa do Projeto
+
+Considerando o baixo índice de aprovação em algumas disciplinas dos cursos de Engenharia e até mesmo nos graduandos da mesma, o projeto Trezentos foi desenvolvido a fim de solucionar tal situação. 
+
+Desenvolvido pelo professor doutor da Universidade de Brasília - Campus Gama na área da Engenharia, Ricardo R. Fragelli, o Trezentos propõe um novo tipo de aprendizagem como uma possibilidade para minimizar os problemas enfrentados pelos alunos em relação às provas que serão realizadas pelos mesmos. 
+
+Ao perceber que a ansiedade e o nervosismo são os principais fatores que contribuem para um rendimento não tão satisfatório em avaliações, o professor teve a iniciativa de criar uma metodologia baseada em aprendizagem ativa e colaborativa a fim de deixar os estudantes mais confiantes e mais confortáveis para realizarem avaliações.  
+
+O projeto já está sendo implementado em algumas disciplinas e obteve resultados significativos. Dentre estes: 
+* Melhora no desempenho acadêmico
+* Maior integração dos alunos
+* Maior interesse dos alunos em participar do projeto (tanto para melhorar sua nota quanto para ajudar seus colegas)
+
+Vale ressaltar também que o Trezentos foi aplicado em uma das turmas de Cálculo 1 e o índice de aprovação subiu de 50% para 85%. 
+
+Contudo, o projeto ainda está limitado ao uso de planilhas e questionários utilizados pelo professor e alunos. A fim de tornar o processo mais dinâmico e interativo, a proposta do projeto é criar um software para o acesso tanto dos professores, quanto dos alunos e monitores à metodologia aplicada. 
+
+
+## 2. Objetivos do Projeto
+	
+O projeto de construção do aplicativo Trezentos tem por objetivo principal facilitar a aplicação do framework de mesmo nome. Para se certificar de que tal objetivo tenha sido cumprido, o aplicativo deve apresentar em seu uso todas as etapas da metodologia de maneira explícita e todo tipo de cálculo e tarefa realizada por meio de planilhas ou manualmente deve ser feita de forma automática no aplicativo.
+
+Além disso, outro objetivo do projeto é tornar acessível diversas informações sobre a metodologia, tais como artigos e palestra a respeito. O critério que deve ser levado em conta para aceitar tal objetivo é de que qualquer pessoa que tenha acesso ao aplicativo deve ser capaz de acessar o material disponibilizado através de links.
+
+## 3. Requisitos de alto nível
+	
+A aplicação construída tem como público alvo pessoas, além daqueles que possuem interesse em aplicar o framework em um ambiente acadêmico, pessoas que fazem uso constante de smartphones. Em outras palavras, o sistema deve tomar parte em um ambiente de utilização mobile. Além disso, todos os dados coletados dos usuários através da utilização constante da aplicação devem ser dispostas ao cliente de forma anônima para fins acadêmicos e educacionais, tais como escrita de artigos científicos para comprovar a eficiência da metodologia. Por fim, o aplicativo deve apresentar recursos de cunho organizacional
+
+## 4. Premissas
+
+Para boa execução do projeto, será levada em consideração que ambas equipes de gerência e desenvolvimento disporão em média 10 (dez) horas semanais para trabalhar no projeto. Além disso, serão realizadas reuniões presenciais com ambas equipes 1 (uma) vez por semana para alinhar as decisões do projeto e os artefatos levantados durante a semana, além de incrementar os mesmos. Quando necessário, serão agendados dojos e/ou treinamentos para a capacitação equipe de desenvolvimento. Por fim, os stakeholders devem estar disponíveis para sanar dúvidas da equipe e/ou validar os requisitos levantados em qualquer nível de abstração.
+
+## 5. Restrições
+
+As restrições do projeto são em sua maioria dependentes. Ao se ter um cronograma curto, pois é feito de acordo com a duração das disciplinas, podemos ter uma redução no escopo do produto ou esse fato pode influenciar diretamente na qualidade se for optado por manter um escopo grande em um curto período de tempo. O fato da aplicação ser desenvolvida apenas para dispositivos Android seria outra restrição.
+
+## 6. Descrição do Projeto em alto nível
+
+O projeto do aplicativo Trezentos consiste na construção de uma interface para aplicação do framework educacional de mesmo nome da aplicação. O aplicativo consiste em uma aplicação mobile de cunho educacional que proporciona uma facilitação à utilização da metodologia, bem como, o acesso a informação acerca da mesma.
+
+## 7. Limites do Projeto
+
+Um dos fatores limitantes do projeto é a restrição da aplicação apenas para dispositivos Android, impossibilitando assim que usuários de outros sistemas mobile não tenham acesso direto a aplicativo em questão. O cronograma do projeto pode ser considerado um limite pois pode vir a delimitar o escopo do mesmo. 
+
+## 8. Riscos de alto nível
+
+Um dos principais riscos do projeto está associado a capacitação tecnológica da equipe por ser a primeira vez que parte dela trabalha com o desenvolvimento para Android. Outro risco está relacionado a chance de algum membro trancar ou abandonar alguma das disciplinas em questão. A possibilidade da redução do escopo devido ao cronograma também pode ocorrer e em último caso a não entrega do software.
+
+## 9. Resumo do cronograma de marcos
+
+O cronograma do projeto é alinhado às datas referentes a disciplina de Gestão de Portifólios e Projetos de Software. Desta forma, o projeto tem seu início, com a reunião de kickoff do projeto, no dia 12 de Março de 2017. No dia 22 de Abril de 2017 é demonstrada uma versão funcional da aplicação e também documentação relativa à uma visão tradicional sobre as atividades a serem realizadas. Já no dia 30 de Junho de 2017 ocorre a entrega do produto em questão, sendo essa segunda parte, realizada a partir da primeira entrega, adotada uma perspectiva ágil no desenvolver do mesmo.
+
+## 10. Resumo do orçamento 
+
+Foram levados em conta para a elaboração do orçamento do projeto uma duração total de 14 semanas: 6 semanas para a primeira release, executando o Processo Unificado, e 8 semanas para a segunda release, utilizando métodos ágeis.
+
+Conforme o Relatório de Gestão da Universidade de Brasília (UnB) - Exercício 2015, um aluno do curso de Engenharia de Software custa R$ 11.020,00 anualmente e, geralmente, cursa 48 créditos por ano. Considerando um crédito sendo equivalente à 15 horas e que um semestre letivo contenha 17 semanas, o custo de um aluno pode ser considerado sendo R$ 15,30/hora. 
+
+Estima-se que na primeira release cada integrante da equipe de desenvolvimento trabalhe semanalmente 12 horas e cada membro da equipe de gerência trabalhe 10 horas semanais. Já na segunda release, estima-se que cada integrante da equipe de gerência e de desenvolvimento trabalhe 10 horas semanais. Estima-se que cada coach se dedicará semanalmente 2 horas ao projeto.
+
+O custo dos equipamentos foi considerado de acordo com o valor de cada equipamento no mercado nas determinadas condições de uso. O custo de internet foi estimado de acordo com um Plano de Banda Larga de 15 Mb.
+
+|                            Recursos                           |  Preço Unitário  |    Quantidade    |  Preço Total |
+|:-------------------------------------------------------------:|:----------------:|:----------------:|:------------:|
+| Integrante da Equipe de desenvolvimento no Processo Unificado | R$ 183,60/semana |  7 por 6 semanas |  R$ 7.711,20 |
+|     Integrante da Equipe de desenvolvimento no Método Ágil    | R$ 153,00/semana |  7 por 8 semanas |  R$ 8.568,00 |
+|                Integrante da Equipe de Gerência               | R$ 153,00/semana | 5 por 15 semanas | R$ 11.475,00 |
+|                             Coach                             |  R$ 30,60/semana | 2 por 15 semanas |   R$ 918,00  |
+|                          Equipamentos                         |     Variável     |        12        | R$ 41.050,00 |
+|                 Plano de Internet Banda Larga                 |     R$ 84,90     |        12        |  R$ 1.018,80 |
+|                  **Custo total estimado**                     |         -        |         -        | **R$ 70.740,20** |
+
+## 11. Lista das partes interessadas
+### 11.1 Desenvolvedor do Framework Trezentos
+
+O desenvolvedor do framework é professor doutor da Universidade de Brasília - Campus Gama na área da Engenharia. A metodologia foi elaborada realizando testes em suas próprias aulas.
+
+|          Nome          |   Cargo   |
+|:----------------------:|:---------:|
+| Ricardo Ramos Fragelli | Professor |
+
+### 11.2 Professores e alunos
+
+Professores e alunos de todos os âmbitos acadêmicos. Os educadores procuram ganhar melhorias nos desempenhos e interesses educacionais de suas turmas e os alunos ganham em qualidade de aprendizagem.
+
+### 11.3 Equipe de Gestão de Portfólios e Projetos de Software
+
+A equipe de gestão de projetos e portfólio de software é composta pelos alunos da disciplina Gerência de Projetos e Portfólios de Software da Universidade de Brasília campus Gama que cursam Engenharia de Software.
+
+|                 Nome                 |           Email           |
+|:------------------------------------:|:-------------------------:|
+| Cecilia França Dib de Oliveira Bessa |  ceciliabessa@hotmail.com |
+|      Elmar Roberto Caixeta Filho     |     elmarunb@gmail.com    |
+|       Gabriel de Souza Clímaco       | gabrielsclimaco@gmail.com |
+|  Júlio César Xavier Portela de Souza |   julioxavierr@gmail.com  |
+|    Maria Carolina Machado Ferreira   |    carol.mf14@gmail.com   |
+
+### 11.4 Equipe de Desenvolvimento de Software
+
+A equipe de desenvolvimento de software é composta pelos alunos da disciplina Métodos de Desenvolvimento de Software da Universidade de Brasília campus Gama que cursam Engenharia de Software.
+
+|              Nome              |             Email             |
+|:------------------------------:|:-----------------------------:|
+|  Guilherme Augusto Nunes Silva |  guilherme.francais@gmail.com |
+|     Bruna Pinos de Oliveira    |     bruna.pinos@gmail.com     |
+| Ana Carolina Carvalho da Silva | anacarolinacsilva@outlook.com |
+|      Arthur Barbosa Diniz      |     arthurbdiniz@gmail.com    |
+|   Guilherme Guimarães Lacerda  |     guiglacerda@gmail.com     |
+|      Weyler Almeida Gomes      |      weyler180@gmail.com      |
+|    Ícaro Pereira de Oliveira   |      icarooliv2@gmail.com     |
+
+## 12. Requisitos para aprovação do Projeto
+
+Os requisitos deverão ser aprovados pelo cliente, professor Ricardo Fragelli, e pela orientadora, professora Carla Aguiar. Sendo considerado como bem sucedido alcançando os seguintes indicadores:
+
+1. Disponibilidade de uso para qualquer âmbito acadêmico.
+2. Mapeamento de todos os dados adquiridos pelo sistema.
+3. Sistema deve passar todas as etapas contidas na metodologia Trezentos.
+
+## 13. Gerente do Projeto
+
+* Nome: Cecília Dib, Elmar Roberto, Gabriel Clímaco, Maria Carolina e Júlio César.
+* Responsabilidade: Gerir e desenvolver o projeto.
+* Nível de autoridade designado: Aluno da disciplina Gestão de Portfólios e Projetos de Software da Universidade de Brasília.
+
+## 14. Patrocinador
+
+* Nome: Carla Aguiar.
+* Autoridade: Orientadora e Avaliadora do projeto.
+
+## 15. Responsável pela autorização do Projeto
+
+É a orientadora da disciplina de Gestão de Portfólios e Projetos de Software, professora Carla Aguiar, em conjunto com o dono da idéia central do sistema, professor Ricardo Fragelli, ambos da Universidade de Brasília.
+
+## Referências bibliográficas
+
+PMBOK, GUIA. "Um guia do conjunto de conhecimentos em gerenciamento de projetos." Project Management Institute. 2004.
+
+FRAGELLI, R. R. Trezentos: Aprendizagem colaborativa como uma alternativa ao problema da ansiedade em provas. Revista Eletrônica Gestão & Saúde, Brasília, v. 6, supl. 2, p. 860-872, abr. 2015.
+
+Relatório de Gestão, Exercício 2015, Universidade de Brasília. Disponível em http://www.dpo.unb.br/documentos/Relatorio_Gestao_2015.pdf. Acesso em 16  de Março de 2017 às 00:20.
