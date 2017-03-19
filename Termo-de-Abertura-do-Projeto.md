@@ -96,7 +96,7 @@ Um dos fatores limitantes do projeto é a restrição da aplicação apenas para
 
 ## 8. Riscos de alto nível
 
-Um dos principais riscos do projeto está associado a capacitação tecnológica da equipe por ser a primeira vez que parte dela trabalha com o desenvolvimento para Android. Outro risco está relacionado a chance de algum membro trancar ou abandonar alguma das disciplinas em questão. A possibilidade da redução do escopo devido ao cronograma também pode ocorrer e em último caso a não entrega do software.
+Um dos principais riscos do projeto está associado a capacitação tecnológica da equipe pelo fato de ser a primeira vez que parte dela trabalha com o desenvolvimento para Android, assim, outro risco subsequente é o curto prazo para conciliar a curva de aprendizagem e o desenvolvimento. No mesmo sentido, o nível de maturidade de ambas equipes é um ponto que afeta as tomadas de decisões do projeto. Outro risco está relacionado a chance de um membro das equipes trancar ou abandonar as disciplinas. Também é importante considerar como risco do projeto o descomprometimento do stakeholder. A possibilidade da redução ou não compreensão do escopo também pode ocorrer e em último caso a não entrega do software. 
 
 ## 9. Resumo do cronograma de marcos
 
