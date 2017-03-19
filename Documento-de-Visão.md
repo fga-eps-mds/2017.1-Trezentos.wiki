@@ -2,7 +2,7 @@ Histórico de Revisão
 
 | Data | Versão | Modificação | Autor |
 |------|--------|-------------|-------|
-|      |        |             |       |
+|      |        |             |  diniz     |
 
 ***
 
