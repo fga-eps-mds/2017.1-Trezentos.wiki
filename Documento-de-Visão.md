@@ -1,0 +1,314 @@
+Histórico de Revisão
+
+| Data | Versão | Modificação | Autor |
+|------|--------|-------------|-------|
+|      |        |             |       |
+
+***
+
+#Sumário
+
+[1 Introdução](#1-introdução)
+
+ >[1.1 Finalidade](#11-finalidade)
+
+ >[1.2 Escopo](#12-escopo)
+
+ >[1.3 Definições, Acrônimos e Abreviações](#13-definições,-acrônimos-e-abreviações)
+
+ >[1.4 Referências](#14-referências)
+
+ >[1.5 Visão Geral do Documento](#15-visão-geral-do-documento)
+
+[2 Posicionamento](#2-posicionamento)
+
+ >[2.1 Oportunidade de Negócios](#21-oportunidade-de-negócios)
+
+ >[2.2 Descrição do problema](#22-descrição-do-problema)
+
+ >[2.3 Sentença de Posição do Produto](#23-sentença-de-posição-do-produto)
+
+[3 Partes Envolvidas](#3-partes-envolvidas)
+
+ >[3.1 Demografia dos Mercados](#31-demografia-dos-mercados)
+
+ >[3.2	Resumo dos Envolvidos](#32-resumo-dos-envolvidos)
+
+ >[3.3	Resumo dos Usuários](#33-resumo-dos-usuários)
+
+ >[3.4 Ambiente do Usuário](#34-ambiente-do-usuário)
+
+>[3.5 Perfis dos envolvidos](#35-perfis-dos-envolvidos)
+
+ >[3.6 Perfis dos Usuários](#36-perfis-dos-usuários)
+
+ >[3.7	Principais Necessidades dos Usuários ou dos Envolvidos](#37-principais-necessidades-dos-usuários-ou-dos-envolvidos)
+
+ >[3.8	Alternativas e Concorrência](#38-alternativas-e-concorrência)
+
+[4 Descrição da Solução](#4-descrição-da-solução)
+
+  >[4.1	Perspectiva do Produto](#41-perspectiva-do-produto)
+
+ >[4.2	Resumo dos Recursos](#42-resumo-dos-recursos)
+
+  >[4.3	Suposições e Dependências](#43-suposições-e-dependências)
+
+[5 Recursos do Produto](#5-recursos-do-produto)
+
+[6 Restrições do Projeto](#6-restrições-do-projeto)
+
+[7 Intervalos de Qualidade](#7-intervalos-de-qualidade)
+
+[8 Outros Requisitos do Sistema](#8-outros-requisitos-do-sistema)
+
+
+***
+
+#1. Introdução
+
+O documento de visão define o escopo de alto nível e o propósito do programa a ser desenvolvido. Este visa estabelecer as expectativas e reduzir os riscos do produto protegendo o cliente e os desenvolvedores do projeto.
+
+##1.1 Finalidade
+
+O documento presente tem, por finalidade, apresentar e estabelecer uma visão ampla sobre o aplicativo Trezentos de modo que deixe claro a proposta, as características e utilidade do aplicativo.
+
+
+##1.2 Escopo
+
+O Trezentos: aprendizagem ativa e colaborativa é um projeto desenvolvido pelo professor-adjunto Ricardo Fragelli, Faculdade UnB Gama (FGA) da Universidade de Brasília (UnB). 
+
+Esta metodologia e projeto criada pelo professor em 2013, inspirada no filme Trezentos, já foi vencedora de diversas premiações, como o Prêmio Guia do Estudante desenvolvido pelo Santander Universidades e iniciou-se na disciplina de Cálculo 1. A proposta vem com a necessidade de incentivo a colaboração entre os discentes, visando a queda do índice de reprovação na matéria.
+
+O método funciona da seguinte maneira: após a realização da prova da disciplina e a divulgação das notas, o professor mescla os alunos com notas altas e notas baixas. Para cada grupo montado, o aluno com a maior nota torna-se líder e tem como função auxiliar aqueles abaixo da média estipulada. Ao mesmo tempo, os alunos de baixo rendimento estudam para uma segunda avaliação, que substituirá a nota anterior. Ao final da aplicação da segunda prova, os discentes irão se avaliar e com base neste relatório é acrescido uma nota ao aluno ajudante.
+
+Sendo assim, esta aplicação dá suporte para a realização das tarefas através dessa. O professor cria uma turma, onde os alunos serão inscritos, e disponibilizará as notas da prova, o aplicativo formará os grupos seguindo o critério de distribuição da metodologia e, após as atividades, o mesmo será capaz de calcular novas notas de acordo com o desempenho da equipe.
+
+##1.3 Definições, Acrônimos e Abreviações
+
+*UnB - Universidade de Brasília
+*MDS - Métodos de Desenvolvimento de Software
+*GPP - Gestão de Portfólios e Projetos
+*MVC - Model View Controller
+*MongoDB - Banco de dados baseado em NoSQL
+
+##1.4 Referências
+IBM Knowledge Center - Documento de Visão: A estrutura de tópicos do documento de visão. Disponível em: <a href="https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.htm" target="_blank">https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.htm</a>. Acesso em: .17 mar. 2017;
+FREIRE, Thiago; OLIVEIRA, Rodrigo; MORENO, Augusto; NASCIMENTO, Josué; AUGUSTO, Marcelo. Projeto WikiLegis: Documento de Visão. Disponível em: <a href="https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki" target="_blank">https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki</a>. Acesso em 15 mar. 2017;
+JEFREY, Allan; ALVES, Hugo; GABRIEL, Igor; PAULO, João; LENKE, Roger; HENRIQUE, Ronyell. Missão Nascente: Documento de Visão. Disponível em: <a href="https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Documento-de-Vis%C3%A3o" target="_blank">https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Documento-de-Vis%C3%A3o</a>. Acesso em: 15 mar. 2017;
+ACADEMY, Khan. Khan Academy: Sobre. Disponível em: <a href="https://pt.khanacademy.org/about" target="_blank">https://pt.khanacademy.org/about</a>. Acesso em: 18 mar. 2017;
+
+INFO, Mob7. Clube de Estudos. Disponível em: <a href="https://play.google.com/store/apps/details?id=br.com.mob7.inssquiz" target="_blank">https://play.google.com/store/apps/details?id=br.com.mob7.inssquiz</a>. Acesso em 18 mar. 2017;
+
+
+
+##1.5 Visão Geral do documento
+
+Neste documento de visão estão descritos os detalhes do planejamento e construção do software proposto. O documento apresentará os motivos que levaram o desenvolvimento do aplicativo que dará apoio ao projeto Trezentos, apresentando a problemática, bem como quem está envolvido, desenvolvedores e usuários, e as funções do produto.
+
+
+#2. Posicionamento
+##2.1 Oportunidade de Negócio
+
+Atualmente, a metodologia é aplicada e totalmente organizada pelo professor. Ele é responsável tanto pelas notas como pela distribuição dos alunos nas equipes. Após as atividades e a nova prova, o professor realiza um novo cálculo que gera novas pontuações para todos os alunos envolvidos, o que requer muito tempo e muito serviço manual.
+O aplicativo oferecerá o serviço automatizado do que já é realizado e possibilitará que outros professores e outras instituições conheçam e utilizem a metodologia dos Trezentos por meio dessa, sem a demanda de tempo ser  tão grande quanto a realização da tarefa manualmente.  
+
+##2.2 Descrição do problema
+
+| O problema de         	| Grande dispêndio de tempo para organizar os documentos utilizados na metodologia 	|
+| Afeta                 	| A agilidade na utilização do metodo                                              	|
+| Cujo impacto é        	| O alto custo de tempo                                                            	|
+| Uma boa solução seria 	| A otimização do processo proposto pelo método Trezentos                          	|
+
+
+##2.3 Sentença de Posição do Produto
+
+|  	Para 	| Professores                                                                                                   	|
+
+|  	Que  	| Desejam incentivar e motivar os alunos a estudarem                                                            	|
+|   O Trezentos | É um aplicativo Android                                                                                       	|
+|  	Que  	| Visa aplicar o método Trezentos                                                                               	|
+|  Diferente de | Clube de Estudos e Khan Academy                                                                               	|
+| Nosso produto | Tem como objetivos conectar os alunos e aplicar o método Trezentos por meio do controle o professores e monitores |
+
+
+ #3 Descrições dos Envolvidos e dos Usuários
+
+
+Os principais Envolvidos neste projeto serão por parte da equipe de desenvolvimento, programadores, gestores, monitores e clientes, sendo que esses não necessariamente irão ser usuários do aplicativo.
+
+Já os usuários que irão interagir são professores, de qualquer formação ou instituição de ensino, e também seus alunos.
+
+Os principais artefatos que o Aplicativo Trezentos propõe é a maior agilidade e automatização na montagem de grupos aplicada no método Trezentos, e o aumento da interação entre alunos e professores.
+
+
+##3.1 Demografia dos Mercados
+
+##3.2 Resumo dos Envolvidos
+
+| Nome 	| Descrição 	| Responsabilidades 	|
+|-------------------------------------------------------	|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|------------------------------------------------------------------------------------------------------------------------------------------------	|
+| Equipe de Desenvolvimento de Software 	| Estudantes da disciplina de Desenvolvimento de Software da ministrada na Universidade do Gama (FGA - UnB). 	| Desenvolvimento e testes do Software descrito no documento. 	|
+| Equipe de Gestão de Portfólios e Projetos de Software 	| Estudantes da disciplina de Gestão de Portfólios e Projetos de Software ministrada na Universidade do Gama (FGA - UnB). 	| Gerenciamento da equipe de desenvolvimento do software, identificando problemas e indicando possíveis soluções Além de desenvolver o Software. 	|
+| Cliente 	| Professor da UnB, criador do método dos Trezentos e idealizador do aplicativo descrito no documento. 	| Esclarecer as aplicações do software.  	|
+| Patrocinador 	| Professora na Universidade de Brasília, no campus Faculdade Gama (FGA - UnB), atual professora das disciplinas Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software. 	| Orientar as equipe de desenvolvimento e gestão em eventuais dúvidas. 	|
+
+
+##3.3 Resumo dos Usuários
+
+| 	Nome	|                            	Descrição                           	|                                                 	Responsabilidades                                                	|
+|:-----------:|:----------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------------------------:|
+|	Alunos   | Aqueles que frequentam a disciplina que adota a metodologia Trezentos. | Acessar a área da disciplina desejada, verificar suas notas e fazer a autoavaliação e a dos alunos que o ajudaram.   	|
+| Professores | Estão interessados em aplicar a metodologia Trezentos nas suas turmas. | Criar e excluir a área da disciplina, adicionar e excluir participantes, modificar as notas e acessar os dados da turma. |
+|  Monitores  | Auxiliares do ministrante da disciplina.                           	| Adicionar participantes, acessar os dados da turma.                                                                  	|
+
+##3.4 Principais Necessidades dos Usuários e dos Envolvidos
+
+Os usuários utilizarão a aplicação em seu celular com o sistema operacional Android API 15 ou superior durante o período da matéria ministrada ou enquanto necessitarem das informações contidas no software.
+
+##3.5 Perfis dos Envolvidos
+
+###3.5.1 Equipe de Gestão e Projetos
+
+| Representantes        	| Cecília França Dib de Oliveira Bessa, Elmar Roberto Caixeta Filho, Gabriel de Souza Clímaco, Maria Carolina Machado Ferreira e Júlio César Xavier Portela de Souza. 	|
+| Descriçao             	| Gerenciamento de projeto.                                                                                                                                           	|
+| Tipo                  	| Estudantes da matéria Gestão de Portfólios e Projetos de Software ministrada na Universidade do Gama (FGA - UnB).                                                   	|
+| Responsabilidades     	| Monitorar, motivar, orientar e preparar a equipe de desenvolvimento. Definir prazos para as atividades propostas.                                                   	|
+| Critérios de Sucesso  	| Manter os prazos estabelecidos sem atraso, e gerenciar a qualidade do software em desenvolvimento, finalizando o projeto no tempo estipulado.                       	|
+| Envolvimento          	| Alto.                                                                                                                                                               	|
+| Problemas/Comentários 	| Organizar prazos e metas de acordo com o tempo disponível.                                                                                                          	|
+
+
+###3.5.2 Equipe de Desenvolvimento
+
+| 	Representantes	| Ana Carolina Carvalho da Silva, Arthur Barbosa Diniz, Bruna Pinos de Oliveira, Guilherme Augusto Nunes Silva, Guilherme Guimarães Lacerda, Ícaro Pereira de Oliveira e Weyler Almeida Gomes. |
+|   	Descrição   	| Desenvolvimento do Software.                                                                                                                                                             	|
+|      	Tipo     	| Estudantes da Universidade de Brasília, da disciplina de Métodos de Desenvolvimento de Software.                                                                                         	|
+|   Responsabilidades   | Desenvolver, testar e implantar o software.                                                                                                                                              	|
+|  Critérios de Sucesso | Finalizar o desenvolvimento e realizar a entrega do aplicativo no tempo estipulado.                                                                                                      	|
+|  	Envolvimento 	| Alto.                                                                                                                                                                                    	|
+| Problemas/Comentários | Desenvolver o software no tempo estabelecido pela equipe de gerenciamento. Inexperiência da equipe com a linguagem de programação utilizada para desenvolver o software.                 	|
+
+###3.5.3. Cliente 
+| 	Representantes	| Professor Ricardo Ramos Fragelli.                                                                               	|
+|   	Descrição   	| Professor na Universidade de Brasília, no campus Faculdade Gama (FGA - UnB) e criador da metodologia dos Trezentos. |
+|      	Tipo     	| Cliente especialista e idealizador da metodologia a qual o aplicativo irá automatizar.                          	|
+|   Responsabilidades   | Designar os principais requisitos e as regras da metodologia contidas na aplicação.                             	|
+|  Critérios de Sucesso | A automatização da metodologia, facilitando o uso e gerando valor para aqueles que a utilizarem.                	|
+|  	Envolvimento 	| Alto.                                                                                                           	|
+| Problemas/Comentários | Muitos requisitos para o tempo estipulado.                                                                      	|
+
+###3.5.4. Patrocínio
+| Representantes   		 | Professora Carla Silva Rocha Aguiar                                                                                                                                                             		 |
+|-----------------------    |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------    |
+| Descrição        		 | Professora na Universidade de Brasília, no campus Faculdade Gama (FGA - UnB), atual professora das disciplinas Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software.     |
+| Tipo             		 | Orientadora que dará suporte a respeito do desenvolvimento do aplicativo.                                                                                                                       		 |
+| Responsabilidades		 | Orientar a equipe de desenvolvimento e gestão em eventuais dúvidas.                                                                                                                             		 |
+| Critérios de Sucesso 	 | Observar o sucesso da equipe de desenvolvimento.                                                                                                                                                		 |
+| Envolvimento     		 | Alto.                                                                                                                                                                                           		 |
+| Problemas/Comentários     |                                                                                                                                                                                                 		 |
+###3.6 Perfis dos Usuários
+
+###3.6.1 Estudante
+| 	Representantes	| Estudantes.                                                                                             	|
+|   	Descrição   	| Pessoa que busca um melhor desempenho na matéria e entendimento do conteúdo.                            	|
+|      	Tipo     	| Usuários que auxiliam no desempenho de outros alunos e tem interesse em melhorar seu rendimento na matéria. |
+|   Responsabilidades   | Verificar os resultados correspondentes ao sorteio dos grupos e às suas notas.                          	|
+|  Critérios de Sucesso | Acompanhar o grupo e os resultados das avaliações.                                                      	|
+|  	Envolvimento 	| Alto.                                                                                                  	|
+| Problemas/Comentários | Não possuir um smartphone com Sistema Operacional Android e não ter conexão com a internet.             	|
+
+###3.6.2 Professor
+
+| 	Representantes	| Professores.                                                                              	|
+|   	Descrição   	| Usuário que busca por meio do método melhorar o rendimento da turma e automatizar o trabalho. |
+|      	Tipo     	| Moderador da sala.                                                                        	|
+|   Responsabilidades   | Gerenciar sala.                                                                           	|
+|  Critérios de Sucesso | Administrar a turma, adicionar e remover alunos, alteração de notas.                      	|
+|  	Envolvimento 	| Alto.                                                                                     	|
+| Problemas/Comentários | Erros na organização e divulgação dos dados. Não se adaptar ao aplicativo.                	|
+
+###3.6.3 Monitor
+
+                 	--
+
+##3.7 Principais Necessidades dos Usuários ou dos Envolvidos
+
+| Necessidade                                  	| Prioridade 	| Preocupação                                                                                                              	| Solução Proposta                                                                                    	| Solução Atual                          	|
+|----------------------------------------------	|------------	|--------------------------------------------------------------------------------------------------------------------------	|-----------------------------------------------------------------------------------------------------	|----------------------------------------	|
+| Automatizar e digitalizar o trabalho manual. 	| Alta       	| Inacessibilidade ao aplicativo por parte de alguns alunos por não possuir um smartphone com Sistema Operacional Android. 	| Aplicação por meio de um dispositivo móvel, que será responsável por automatizar o trabalho manual. 	| Uso de documentos impressos.           	|
+| Maior interação entre o professor e o aluno. 	| Alta       	| Falta de comunicação por ambas as partes.                                                                                	| Funcionalidade para disponibilização de feedbacks.                                                  	| Conversar diretamente com o professor. 	|
+
+
+##3.8 Alternativas e Concorrências
+
+###3.8.1 Khan Academy
+
+A aplicação web Khan Academy possui cerca de 150000 exercícios em diversas áreas do conhecimento, desde do Jardim de Infância à matérias avançadas como Cálculo 1.  A possibilidade de um tutor criar uma sala, adicionar alunos e acompanhar seu rendimento é o que se assemelha ao software proposto, Trezentos, mas este foca na agilidade do uso do método Trezentos criado pelo professor Ricardo Ramos Fragelli.
+
+###3.8.2 Clube de Estudos
+Aplicativo com o intuito de compartilhar conhecimentos e tirar dúvidas com demais usuários a respeito de provas de concursos e do ENEM.  Apesar de ser um aplicativo viável para a criação de grupos específicos para cada estudo, diferente dele, o aplicativo Trezentos foca em uma melhor gerência e praticidade de grupos, podendo organizar os integrantes e acompanhar seus rendimentos.
+
+#4 Descrição da Solução
+
+##4.1 Perspectiva do Produto
+
+O aplicativo tem como objetivo ensinar e ajudar o professor que deseja aplicar o método do Trezentos, facilitando a divulgação das notas, automatizando a construção dos grupos de estudo a partir da mesma e calculando também as novas notas a partir do novo rendimento.
+
+##4.2 Resumo dos Recursos
+
+| Benefício para o Cliente                	| Recursos de suporte                                                                                                                   	|
+|---------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|
+| Automatiza o processo de criação dos grupos | O aplicativo, através das notas dos alunos, cria os grupos levando em consideração alguns critérios, balanceando o nível de conhecimento. |
+| Monitora o desempenho do aluno          	| As novas notas são geradas a partir da aplicação.                                                                                     	|
+
+#5 Recursos do Produto
+A aplicação Trezentos oferece as seguintes funcionalidades:
+
+*Criar e gerenciar futuros/integrantes da sala;
+*Sortear os grupos de estudo;
+*Fazer uma avaliação pessoal e do grupo, caso seja o tipo de usuário Aluno;
+*Gerenciar o desempenho dos alunos, para usuários do tipo Professor;
+*Disponibilidade de material acerca da metodologia Trezentos;
+*Conceder resultados de cada aluno.
+
+#6 Requisitos Funcionais
+
+| ID   | Descrição                     	| Prioridade | Dependência              	|
+|------|-----------------------------------|------------|------------------------------|
+| RF01 | Cadastrar usuário             	| Alta   	| -                        	|
+| RF02 | Realizar login                	| Alta   	| RF01                     	|
+| RF03 | Gerenciar salas               	| Alta   	| RF02                     	|
+| RF04 | Afiliação de alunos na turma  	| Alta   	| RF02, RF03               	|
+| RF05 | Definir grupos de estudo      	| Alta   	| RF04, RF02               	|
+| RF06 | Definir valores dos acréscimos	| Alta   	| RF02, RF03               	|
+| RF07 | Atualização de notas dos ajudados | Alta   	| RF02, RF04               	|
+| RF08 | Feedback                      	| Alta   	| RF02, RF04, RF05         	|
+| RF09 | Atualização dos ajudantes     	| Alta   	| RF02, RF03, RF04, RF07, RF08 |
+| RF10 | Mostrar resultados da turma   	| Baixa  	| RF02, RF04, RF07, RF09   	|
+| RF11 | Disponibilizar material       	| Média  	| RF02                     	|
+
+#7 Intervalos de Qualidade
+
+#7.1 Requisitos de Implementação
+
+Para a implementação do projeto em plataforma Android com a linguagem Java, será utilizado o modelo arquitetural Model-View-Controller (MVC), empregando o padrão Data Access Object (DAO) de persistência de dados e o banco de dados MongoDB.
+#7.2 Requisitos de sistema 
+
+Esta aplicação deverá ser acessada através de um dispositivo mobile em que o sistema operacional é o Android API 15 ou versões superiores.
+#7.3 Requisitos de Design
+
+A composição deste software será feita de maneira a tornar sua utilização autoexplicativa e fácil, para acesso em tempo real, ou seja, atendendo todas as especificações de boas práticas referentes à experiência de usuário. 
+#7.4 Requisitos de Portabilidade
+
+O sistema será responsivo, exclusivamente para celulares com a plataforma Android API 15 ou superiores, sendo disponibilizado na loja online Google Play.
+#7.5 Requisitos de Confiança
+A aplicação obriga-se a mostrar as informações relativas à disciplina inscrita, o perfil acessado e caso seja administrador de uma matéria, os resultados parciais e finais dos usuários Aluno. 
+#7.6  Requisitos de Privacidade
+
+O professor moderador da sala terá acesso a todas as informações disponibilizadas pelos alunos e estes só terão informações dos grupos em que estão e a realização das avaliações.
+Todos os dados serão arquivados no servidor do solicitante do projeto, prof. Ricardo Ramos Fragelli, sendo de inteira responsabilidade do usuário a disponibilidade destes. 
+Informações pessoais não serão disponibilizadas para acesso público.
+
+#8 Restrições
+#
