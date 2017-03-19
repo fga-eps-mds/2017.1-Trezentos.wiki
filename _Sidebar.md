@@ -29,7 +29,7 @@
 
 ## Artefatos de Desenvolvimento
 
-* [Documento de Visão]()
+* [Documento de Visão](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Documento-de-Vis%C3%A3o)
 * [Documento de Arquitetura]()
 * [Especificação de Casos de Uso]()
  * [Protótipos]()
