@@ -5,7 +5,7 @@
 | 15/03/2017 |   1.0  | Criação do documento e elaboração dos tópicos 11, 12, 13, 14 e 15 |                Elmar Roberto                |
 | 15/03/2017 |   1.1  |                  Elaboração dos tópicos restantes                 |                    Todos                    |
 | 19/03/2017 |  1.2   |               Reformulação das premissas do projeto               | Cecília Dib, Gabriel Clímaco e Júlio Xavier |
-| 19/03/2017 |   1.3  |                        Revisão do documento                       |                Elmar Roberto                |
+| 19/03/2017 |   1.3  |                        Revisão do documento                       |                Elmar Roberto e Cecilia Dib                |
 
 ----
 ##  Índice
@@ -84,7 +84,7 @@ Para boa execução do projeto, será levada em consideração que ambas equipes
 
 ## 5. Restrições
 
-As restrições do projeto são em sua maioria dependentes. Ao se ter um cronograma curto, pois é feito de acordo com a duração das disciplinas, podemos ter uma redução no escopo do produto ou esse fato pode influenciar diretamente na qualidade se for optado por manter um escopo grande em um curto período de tempo. O fato da aplicação ser desenvolvida apenas para dispositivos Android seria outra restrição.
+As restrições do projeto são, em sua maioria, dependentes. De um lado, pode-se chegar à uma redução do escopo do produto ao se ter um cronograma curto, baseado na duração das disciplinas durante o semestre. Por outro lado, ao optar por manter um escopo maior e com o mesmo período de tempo, a qualidade do produto poderá ser afetada. Além disso, o fato da aplicação ser desenvolvida apenas para dispositivos Android torna-se a principal restrição do projeto.
 
 ## 6. Descrição do Projeto em alto nível
 
@@ -92,7 +92,7 @@ O projeto do aplicativo Trezentos consiste na construção de uma interface para
 
 ## 7. Limites do Projeto
 
-Um dos fatores limitantes do projeto é a restrição da aplicação apenas para dispositivos Android, impossibilitando assim que usuários de outros sistemas mobile não tenham acesso direto a aplicativo em questão. O cronograma do projeto pode ser considerado um limite pois pode vir a delimitar o escopo do mesmo. 
+Um dos fatores limitantes do projeto é a restrição da aplicação apenas para dispositivos Android, impossibilitando assim que usuários de outros sistemas mobile tenham acesso direto a aplicativo em questão. O cronograma do projeto pode ser considerado um limite pois pode vir a determina o escopo do mesmo. 
 
 ## 8. Riscos de alto nível
 
@@ -182,7 +182,7 @@ Os requisitos deverão ser aprovados pelo cliente, professor Ricardo Fragelli, e
 
 ## 15. Responsável pela autorização do Projeto
 
-É a orientadora da disciplina de Gestão de Portfólios e Projetos de Software, professora Carla Aguiar, em conjunto com o dono da idéia central do sistema, professor Ricardo Fragelli, ambos da Universidade de Brasília.
+É a orientadora da disciplina de Gestão de Portfólios e Projetos de Software, professora Carla Aguiar, em conjunto com o dono da ideia central do sistema, professor Ricardo Fragelli, ambos da Universidade de Brasília.
 
 ## Referências bibliográficas
 
