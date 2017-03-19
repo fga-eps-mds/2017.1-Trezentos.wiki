@@ -3,7 +3,7 @@ Histórico de Revisão
 |    Data    | Versão |                                         Modificação                                        |                Autor                |
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:-----------------------------------:|
 | 13/03/2017 |   1.0  | Criação do Documento e elaboração dos tópicos 1, 2, 3                                    | Ana Carolina Carvalho, Arthur Diniz |
-| 15/03/2017 |   1.2  | Elaboração dos tópicos restante                                                          | Todos                               |
+| 15/03/2017 |   1.2  | Elaboração dos tópicos restantes                                                          | Todos                               |
 | 16/03/2017 |   1.3  | Alterações nos tópicos 3.2 e 3.5                                                         | Guilherme Lacerda                   |
 | 16/03/2017 |   1.4  | Alterações nos tópicos 1.2 e 2.1                                                         | Ana Carolina Carvalho               |
 | 16/02/2017 |   1.5  | Alterações nos tópicos 3.7 e 5, e criação do tópico 3.5.3                                | Ícaro Pereira e Guilherme Lacerda   |
