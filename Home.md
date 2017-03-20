@@ -13,6 +13,15 @@
 |      Elmar Roberto Caixeta Filho     |     GPP    |     [elmarunb@gmail.com]()    |   [@elmarroberto](https://github.com/elmarroberto)   |
 |       Gabriel de Souza Clímaco       |     GPP    | [gabrielsclimaco@gmail.com]() |  [@gabrielsclimaco](https://github.com/gabrielsclimaco) |
 |  Júlio César Xavier Portela de Souza |     GPP    |   [julioxavierr@gmail.com]()  |   [@julioxavierr](https://github.com/julioxavierr)   |
-|    Maria Carolina Machado Ferreira   |     GPP    |    [carol.mf14@gmail.com]()   | [@carolinaferreira](https://github.com/carolinaferreira)) |
+|    Maria Carolina Machado Ferreira   |     GPP    |    [carol.mf14@gmail.com]()   | [@carolinaferreira](https://github.com/carolinaferreira) |
 
 ### Desenvolvimento
+|               Nome               | Disciplina |               Email               |       GitHub       |
+|:--------------------------------:|:----------:|:---------------------------------:|:------------------:|
+|  Ana Carolina Carvalho da Silva  |     MDS    | [anacarolinacsilva@outlook.com]() |   [@anacarolcs](https://github.com/anacarolcs)  |
+|       Arthur Barbosa Diniz       |     MDS    |     [arthurbdiniz@gmail.com]()    |  [@arthurbdiniz](https://github.com/arthurbdiniz) |
+|      Bruna Pinos de Oliveira     |     MDS    |     [bruna.pinos@gmail.com]()     |   [@brunapinos](https://github.com/brunapinos)  |
+| Guilherme Augusto Nunes da Silva |     MDS    |  [guilherme.francais@gmail.com]() |   [@guiaugusto](https://github.com/guiaugusto)  |
+|    Guilherme Guimarães Lacerda   |     MDS    |     [guiglacerda@gmail.com]()     |   [@guilacerda](https://github.com/guilacerda)  |
+|     Ícaro Pereira de Oliveira    |     MDS    |       [icarooliv2@gmail.com]()    |   [@icarooliv](https://github.com/icarooliv)   |
+|       Weyler Almeida Gomes       |     MDS    |       [weyler180@gmail.com]()     | [@weyleralmeida](https://github.com/weyleralmeida) |
