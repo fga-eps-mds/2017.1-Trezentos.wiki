@@ -1,52 +1,53 @@
 # Release 01
 
-* [Folha de Estilo]()
-* [Atas de Reunião]()
-* [Rastreabilidade dos Requisitos]()
+* :ballot_box_with_check: [Folha de Estilo]()
+* :white_check_mark: [Atas de Reunião]()
+* :ballot_box_with_check: [Rastreabilidade dos Requisitos]()
 
 ### Gerenciamento do Projeto
-* [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Termo-de-Abertura-do-Projeto)
-* [Plano de Iteração]()
-* [Plano de Gerenciamento do Projeto]()
-* [Plano de Integração]()
-* [Plano de Gerenciamento das Aquisições]()
-  * [Registro das Aquisições]()
-* [Plano de Gerenciamento do Cronograma]()
-  * [Cronograma do Projeto]()
-* [Plano de Gerenciamento do Escopo]()
-  * [EAP - Estrutura Analítica do Projeto]()
-* [Plano de Gerenciamento de Comunicação]()
-  * [Reuniões]()
-* [Plano de Gerenciamento dos Riscos]()
-  * [Registro de riscos]()
-* [Plano de Gerenciamento de Recursos Humanos]()
-  * [Planejamento de Treinamentos do Projeto](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Planejamento-de-Treinamentos-do-Projeto)
-* [Plano de Gerenciamento de Configuração e Mudanças]()
-* [Plano de Gerenciamento da Qualidade]()
-  * [Relatório de Métricas]()
-* [Plano de Gerenciamento dos Custos]()
-  * [Registro de Custos]()
+* :white_check_mark: [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Termo-de-Abertura-do-Projeto)
+* :ballot_box_with_check: [Plano de Iteração]()
+* :white_check_mark: [Plano de Gerenciamento do Projeto]()
+* :ballot_box_with_check: [Plano de Integração]()
+* :ballot_box_with_check: [Plano de Gerenciamento das Aquisições]()
+  * :ballot_box_with_check: [Registro das Aquisições]()
+* :ballot_box_with_check: [Plano de Gerenciamento do Cronograma]()
+  * :ballot_box_with_check: [Cronograma do Projeto]()
+* :ballot_box_with_check: [Plano de Gerenciamento do Escopo]()
+  * :ballot_box_with_check: [EAP - Estrutura Analítica do Projeto]()
+* :ballot_box_with_check: [Plano de Gerenciamento de Comunicação]()
+  * :ballot_box_with_check: [Reuniões]()
+* :ballot_box_with_check: [Plano de Gerenciamento dos Riscos]()
+  * :ballot_box_with_check: [Registro de riscos]()
+* :white_check_mark: [Plano de Gerenciamento de Recursos Humanos]()
+  * :white_check_mark: [Planejamento de Treinamentos do Projeto](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Planejamento-de-Treinamentos-do-Projeto)
+* :ballot_box_with_check: [Plano de Gerenciamento de Configuração e Mudanças]()
+* :ballot_box_with_check: [Plano de Gerenciamento da Qualidade]()
+  * :ballot_box_with_check: [Relatório de Métricas]()
+* :ballot_box_with_check: [Plano de Gerenciamento dos Custos]()
+  * :ballot_box_with_check: [Registro de Custos]()
 
 ## Artefatos de Desenvolvimento
 
-* [Documento de Visão](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Documento-de-Vis%C3%A3o)
-* [Documento de Arquitetura]()
-* [Especificação de Casos de Uso]()
- * [Protótipos]()
-* [Especificação de Casos de Teste]()
-* [Relatório de Teste]()
-* [API]()
+* :white_check_mark: [Documento de Visão](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Documento-de-Vis%C3%A3o)
+* :ballot_box_with_check: [Documento de Arquitetura]()
+* :ballot_box_with_check: [Especificação de Casos de Uso]()
+ * :ballot_box_with_check: [Diagrama de Caso de Uso]()
+ * :ballot_box_with_check: [Protótipos]()
+* :ballot_box_with_check: [Especificação de Casos de Teste]()
+* :ballot_box_with_check: [Relatório de Teste]()
+* :ballot_box_with_check: [API]()
 
-##Encerramento
+## Encerramento
 
-* [_Postmortem_]()
-* [_Release Notes_]()
-* [Apresentação]()
+* :ballot_box_with_check: [_Postmortem_]()
+* :ballot_box_with_check: [_Release Notes_]()
+* :ballot_box_with_check: [Apresentação]()
 
 <!--
-#Release 02
+# Release 02
 
-##Planejamento
+## Planejamento
 
 - [Planejamento da Release]()
 
