@@ -34,11 +34,11 @@
 ## 1. Introdução
 ### 1.1. Objetivo
 
-Este documento tem como objetivo auxiliar o planejamento dos treinos necessários à aprendizagem das competências requisitadas para o projeto referenciando todo o reconhecimento e recompensas dados a saída deste modelo de gerenciamento.
+<p align="justify">Este documento tem como objetivo auxiliar o planejamento dos treinos necessários à aprendizagem das competências requisitadas para o projeto referenciando todo o reconhecimento e recompensas dados a saída deste modelo de gerenciamento.</p>
 
 ### 1.2. Visão Geral
 
-O documento tem apenas uma parte principal, as Necessidades de Treinamento onde é descrito o porque do treinamento e cada treino detalhado em tópicos.
+<p align="justify">O documento tem apenas uma parte principal, as Necessidades de Treinamento onde é descrito o porque do treinamento e cada treino detalhado em tópicos.</p>
 
 ### 1.3. Referências bibliográficas
 
@@ -48,7 +48,7 @@ O documento tem apenas uma parte principal, as Necessidades de Treinamento onde 
 
 ## 2. Necessidades de Treinamentos
 
-Para que um projeto desse escopo siga de acordo com as expectativas dos envolvidos, é de grande importância o nivelamento dos integrantes que possuem atividades conjuntas. No caso, os dois principais focos são tecnologias e metodologia,com isso, foram escolhidos os seguintes tópicos de treinos no formato de Dojos especificados e descritos com base nas [referências bibliográficas](#13-referências-bibliográficas) impostas: 
+<p align="justify">Para que um projeto desse escopo siga de acordo com as expectativas dos envolvidos, é de grande importância o nivelamento dos integrantes que possuem atividades conjuntas. No caso, os dois principais focos são tecnologias e metodologia,com isso, foram escolhidos os seguintes tópicos de treinos no formato de Dojos especificados e descritos com base nas [referências bibliográficas](#13-referências-bibliográficas) impostas: </p
 
 ### 2.1. GIT e Configuração de Ambiente
 
