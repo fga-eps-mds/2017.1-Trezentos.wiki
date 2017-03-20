@@ -25,3 +25,9 @@
 |    Guilherme Guimarães Lacerda   |     MDS    |     [guiglacerda@gmail.com]()     |   [@guilacerda](https://github.com/guilacerda)  |
 |     Ícaro Pereira de Oliveira    |     MDS    |       [icarooliv2@gmail.com]()    |   [@icarooliv](https://github.com/icarooliv)   |
 |       Weyler Almeida Gomes       |     MDS    |       [weyler180@gmail.com]()     | [@weyleralmeida](https://github.com/weyleralmeida) |
+
+### Coaches
+|               Nome              | Disciplina |             Email            |       GitHub      |
+|:-------------------------------:|:----------:|:----------------------------:|:-----------------:|
+|     João Vitor Araujo Moura     |     GPP    |  [joao18araujo@gmail.com]()  | [@joao18araujo](https://github.com/joao18araujo) |
+| Mateus Manuel Rodrigues Bezerra |     MDS    | [mateusmanuel21@gmail.com]() | [@mateusmanuel](https://github.com/mateusmanuel) |
