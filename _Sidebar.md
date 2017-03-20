@@ -1,7 +1,7 @@
 # Release 01
 
 * :ballot_box_with_check: [Folha de Estilo]()
-* :white_check_mark: [Atas de Reunião]()
+* :white_check_mark: [Atas de Reunião](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Atas-de-Reuni%C3%A3o)
 * :ballot_box_with_check: [Rastreabilidade dos Requisitos]()
 
 ### Gerenciamento do Projeto
