@@ -1,7 +1,7 @@
 # Release 01
 
 * :ballot_box_with_check: [Folha de Estilo]()
-* :white_check_mark: [Atas de Reunião]()
+* :ballot_box_with_check: [Atas de Reunião]()
 * :ballot_box_with_check: [Rastreabilidade dos Requisitos]()
 
 ### Gerenciamento do Projeto
