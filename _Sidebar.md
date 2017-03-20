@@ -7,7 +7,7 @@
 ### Gerenciamento do Projeto
 * :white_check_mark: [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Termo-de-Abertura-do-Projeto)
 * :ballot_box_with_check: [Plano de Iteração]()
-* :white_check_mark: [Plano de Gerenciamento do Projeto]()
+* :white_check_mark: [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-do-Projeto)
 * :ballot_box_with_check: [Plano de Integração]()
 * :ballot_box_with_check: [Plano de Gerenciamento das Aquisições](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-do-Projeto)
   * :ballot_box_with_check: [Registro das Aquisições]()
