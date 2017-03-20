@@ -1,3 +1,58 @@
+## Histórico de Revisão 
+
+|    Data    | Versão |           Descrição           |                   Autor                   |
+|:----------:|:------:|:-----------------------------:|:-----------------------------------------:|
+| 17/03/2017 |   1.0  |      Criação do Documento     |               Elmar Roberto               |
+| 18/03/2017 |   1.1  |   Adiciona Tópicos Restantes  |               Elmar Roberto               |
+| 18/03/2017 |   1.2  |   Tópicos 1, 2, 3, 6, 8, 14   |               Elmar Roberto               |
+| 19/03/2017 |   1.3  | Tópicos 4, 5, 9, 11, 12, e 13 | Cecília Dib, Maria Carolina e Júlio César |
+
+----
+
+## Índice
+
+[1. Introdução](#1-introdução)
+
+[1.1 Finalidade](#11-finalidade)
+
+[1.2 Definições, Acrônimos e Abreviações](#12-definições-acrônimos-e-abreviações)
+
+[1.3 Referências](#13-referências)
+
+[1.4 Visão Geral](#14-visão-geral)
+
+[2. Escopo do projeto](#2-escopo-do-projeto)
+
+[3. Ciclo de Vida do Projeto](#3-ciclo-de-vida-do-projeto)
+
+[3.1 Ciclo Preditivo](#31-ciclo-preditivo)
+
+[3.2 Ciclo Adaptativo](#32-ciclo-adaptativo)
+
+[4. Adequação do Modelo Proposto pelo Pmbok](#4-adequação-do-modelo-proposto-pelo-pmbok)
+
+[5. Organização do Projeto e Matriz de Responsabilidade](#5-organização-do-projeto-e-matriz-de-responsabilidade)
+
+[6. Linha de Base do Cronograma](#6-linha-de-base-do-cronograma)
+
+[7. Cronograma de Execução e Orçamento do Projeto](#7-cronograma-de-execução-e-orçamento-do-projeto)
+
+[8. Gestão da Comunicação](#8-gestão-da-comunicação)
+
+[9. Manutenção da Integridade das Linhas de Base](#9-manutenção-da-integridade-das-linhas-de-base)
+
+[10. Como será medido o Progresso do Projeto](#10-como-será-medido-o-progresso-do-projeto)
+
+[11. Plano de Gerenciamento de Configuração](#11-plano-de-gerenciamento-de-configuração)
+
+[12. Gestão de mudança de Escopo](#12-gestão-de-mudança-de-escopo)
+
+[13. Gestão de Riscos e Problemas](#13-gestão-de-riscos-e-problemas)
+
+[14. Plano de Gerenciamento](#14-plano-de-gerenciamento)
+
+----
+
 ## 1. Introdução
 
 ### 1.1 Finalidade
@@ -38,13 +93,13 @@
 
 <p align="justify">A definição do ciclo de vida de um projeto é a parte crucial para que se tenha a configuração total da organização, pois tudo depende de como as atividades são distribuídas, entendidas e adaptadas. No caso deste contexto, por questões didáticas, já se é definido a mescla dos ciclos de vida preditivo e adaptativo, onde o primeiro será usado na primeira metade do tempo de trabalho e a segunda no resto. Mesmo havendo esta predefinição de uso, cada um possui seu embasamento literário teórico que traz características fundamentais de apoio suficientemente adaptáveis ao tipo de projeto. Nos tópicos abaixo são justificadas as afirmações.</p>
 
-### 3.1 Preditivo
+### 3.1 Ciclo Preditivo
 
 <p align="justify">Tomando como base as restrições e necessidades dadas pela patrocinadora do projeto, onde uma das principais características é o rápido fechamento da fase de iniciação, o entendimento do contexto e das necessidades são pontos que devem ser finalizados o mais rápido possível para que se elabore o escopo do projeto o quanto antes, então como MENDES(2016) referenciou baseando-se no PMBOK, “neste ciclo, no início do projeto a equipe de projetos se concentra em definir o escopo do projeto e do produto a ser gerado em curto prazo, depois desenvolve um plano de entrega do produto, e então segue as fases necessárias para a execução do plano. As mudanças, neste caso, são rigorosamente gerenciadas e exigem o re-planejamento do escopo e o aceite formal”, características que se encaixam perfeitamente nas necessidades do contexto atual, não apenas pelo tempo, mas também pela gerência de mudanças.</p>
 
 <p align="justify">Agora encaixando as ideias do RUP, ele sendo dividido em quatro fases, Iniciação, Elaboração, Construção e Transição, o tempo determinado para o uso desta metodologia se adapta perfeitamente as duas primeiras fases, Iniciação, onde entra as primeiras propostas citadas do ciclo de vida preditivo, e Elaboração, fase de forte documentação, planejamento e entrega de casos de uso apenas para validação do escopo. Outro ponto importante é referenciado por PRESSMAN(2011) “O processo Unificado reconhece a importância da comunicação com o cliente e enfatiza o papel da arquitetura de software”.</p>
 
-### 3.2 Adaptativo
+### 3.2 Ciclo Adaptativo
 
 <p align="justify">Utilizando novamente as referências de MENDES(2016) sobre ciclo adaptativo e PRESSMAN(2011) sobre metodologia ágil, é definido que este ciclo atende corretamente as necessidades da segunda fase de projeto, se adequa ao alto nível de mudanças, envolvimento contínuo das partes interessadas, iterações muito mais rápidas e requisitos de difícil definição. Outras justificativas para esse uso, podem ser baseadas nas definições de manifesto ágil dadas por (BECK et al, 2001), responder a mudanças é mais importantes que seguir um plano; indivíduos e interações é mais importantes que processos e ferramentas; colaboração com o cliente é mais importantes que negociação de contratos; software em funcionamento é mais importantes que documentação abrangente. Um risco alto que deve ser citado é a necessidades de rápida adaptação de um ciclo para o outro.</p>
 
