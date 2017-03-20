@@ -52,65 +52,63 @@
 
 ## 1. Propósito ou Justificativa do Projeto
 
-Considerando o baixo índice de aprovação em algumas disciplinas dos cursos de Engenharia e até mesmo nos graduandos da mesma, o projeto Trezentos foi desenvolvido a fim de solucionar tal situação. 
+<p align="justify">Considerando o baixo índice de aprovação em algumas disciplinas dos cursos de Engenharia e até mesmo nos graduandos da mesma, o projeto Trezentos foi desenvolvido a fim de solucionar tal situação.</p>
+    
+<p align="justify">Desenvolvido pelo professor doutor da Universidade de Brasília - Campus Gama na área da Engenharia, Ricardo R. Fragelli, o Trezentos propõe um novo tipo de aprendizagem como uma possibilidade para minimizar os problemas enfrentados pelos alunos em relação às provas que serão realizadas pelos mesmos.</p>
 
-Desenvolvido pelo professor doutor da Universidade de Brasília - Campus Gama na área da Engenharia, Ricardo R. Fragelli, o Trezentos propõe um novo tipo de aprendizagem como uma possibilidade para minimizar os problemas enfrentados pelos alunos em relação às provas que serão realizadas pelos mesmos. 
-
-Ao perceber que a ansiedade e o nervosismo são os principais fatores que contribuem para um rendimento não tão satisfatório em avaliações, o professor teve a iniciativa de criar uma metodologia baseada em aprendizagem ativa e colaborativa a fim de deixar os estudantes mais confiantes e mais confortáveis para realizarem avaliações.  
+<p align="justify">Ao perceber que a ansiedade e o nervosismo são os principais fatores que contribuem para um rendimento não tão satisfatório em avaliações, o professor teve a iniciativa de criar uma metodologia baseada em aprendizagem ativa e colaborativa a fim de deixar os estudantes mais confiantes e mais confortáveis para realizarem avaliações.</p>
 
 O projeto já está sendo implementado em algumas disciplinas e obteve resultados significativos. Dentre estes: 
 * Melhora no desempenho acadêmico
 * Maior integração dos alunos
 * Maior interesse dos alunos em participar do projeto (tanto para melhorar sua nota quanto para ajudar seus colegas)
 
-Vale ressaltar também que o Trezentos foi aplicado em uma das turmas de Cálculo 1 e o índice de aprovação subiu de 50% para 85%. 
-
-Contudo, o projeto ainda está limitado ao uso de planilhas e questionários utilizados pelo professor e alunos. A fim de tornar o processo mais dinâmico e interativo, a proposta do projeto é criar um software para o acesso tanto dos professores, quanto dos alunos e monitores à metodologia aplicada. 
+<p align="justify">Vale ressaltar também que o Trezentos foi aplicado em uma das turmas de Cálculo 1 e o índice de aprovação subiu de 50% para 85%.Contudo, o projeto ainda está limitado ao uso de planilhas e questionários utilizados pelo professor e alunos. A fim de tornar o processo mais dinâmico e interativo, a proposta do projeto é criar um software para o acesso tanto dos professores, quanto dos alunos e monitores à metodologia aplicada.</p>
 
 
 ## 2. Objetivos do Projeto
 	
-O projeto de construção do aplicativo Trezentos tem por objetivo principal facilitar a aplicação do framework de mesmo nome. Para se certificar de que tal objetivo tenha sido cumprido, o aplicativo deve apresentar em seu uso todas as etapas da metodologia de maneira explícita e todo tipo de cálculo e tarefa realizada por meio de planilhas ou manualmente deve ser feita de forma automática no aplicativo.
+<p align="justify">O projeto de construção do aplicativo Trezentos tem por objetivo principal facilitar a aplicação do framework de mesmo nome. Para se certificar de que tal objetivo tenha sido cumprido, o aplicativo deve apresentar em seu uso todas as etapas da metodologia de maneira explícita e todo tipo de cálculo e tarefa realizada por meio de planilhas ou manualmente deve ser feita de forma automática no aplicativo.</p>
 
-Além disso, outro objetivo do projeto é tornar acessível diversas informações sobre a metodologia, tais como artigos e palestra a respeito. O critério que deve ser levado em conta para aceitar tal objetivo é de que qualquer pessoa que tenha acesso ao aplicativo deve ser capaz de acessar o material disponibilizado através de links.
+<p align="justify">Além disso, outro objetivo do projeto é tornar acessível diversas informações sobre a metodologia, tais como artigos e palestra a respeito. O critério que deve ser levado em conta para aceitar tal objetivo é de que qualquer pessoa que tenha acesso ao aplicativo deve ser capaz de acessar o material disponibilizado através de links.</p>
 
 ## 3. Requisitos de alto nível
 	
-A aplicação construída tem como público alvo pessoas, além daqueles que possuem interesse em aplicar o framework em um ambiente acadêmico, pessoas que fazem uso constante de smartphones. Em outras palavras, o sistema deve tomar parte em um ambiente de utilização mobile. Além disso, todos os dados coletados dos usuários através da utilização constante da aplicação devem ser dispostas ao cliente de forma anônima para fins acadêmicos e educacionais, tais como escrita de artigos científicos para comprovar a eficiência da metodologia. Por fim, o aplicativo deve apresentar recursos de cunho organizacional
+<p align="justify">A aplicação construída tem como público alvo pessoas, além daqueles que possuem interesse em aplicar o framework em um ambiente acadêmico, pessoas que fazem uso constante de smartphones. Em outras palavras, o sistema deve tomar parte em um ambiente de utilização mobile. Além disso, todos os dados coletados dos usuários através da utilização constante da aplicação devem ser dispostas ao cliente de forma anônima para fins acadêmicos e educacionais, tais como escrita de artigos científicos para comprovar a eficiência da metodologia. Por fim, o aplicativo deve apresentar recursos de cunho organizacional.</p>
 
 ## 4. Premissas
 
-Para boa execução do projeto, será levada em consideração que ambas equipes de gerência e desenvolvimento disporão em média 10 (dez) horas semanais para trabalhar no projeto. Além disso, serão realizadas reuniões presenciais com ambas equipes 1 (uma) vez por semana para alinhar as decisões do projeto e os artefatos levantados durante a semana, além de incrementar os mesmos. Quando necessário, serão agendados dojos e/ou treinamentos para a capacitação equipe de desenvolvimento. Por fim, os stakeholders devem estar disponíveis para sanar dúvidas da equipe e/ou validar os requisitos levantados em qualquer nível de abstração.
+<p align="justify">Para boa execução do projeto, será levada em consideração que ambas equipes de gerência e desenvolvimento disporão em média 10 (dez) horas semanais para trabalhar no projeto. Além disso, serão realizadas reuniões presenciais com ambas equipes 1 (uma) vez por semana para alinhar as decisões do projeto e os artefatos levantados durante a semana, além de incrementar os mesmos. Quando necessário, serão agendados dojos e/ou treinamentos para a capacitação equipe de desenvolvimento. Por fim, os stakeholders devem estar disponíveis para sanar dúvidas da equipe e/ou validar os requisitos levantados em qualquer nível de abstração.</p>
 
 ## 5. Restrições
 
-As restrições do projeto são, em sua maioria, dependentes. De um lado, pode-se chegar à uma redução do escopo do produto ao se ter um cronograma curto, baseado na duração das disciplinas durante o semestre. Por outro lado, ao optar por manter um escopo maior e com o mesmo período de tempo, a qualidade do produto poderá ser afetada. Além disso, o fato da aplicação ser desenvolvida apenas para dispositivos Android torna-se a principal restrição do projeto.
+<p align="justify">As restrições do projeto são, em sua maioria, dependentes. De um lado, pode-se chegar à uma redução do escopo do produto ao se ter um cronograma curto, baseado na duração das disciplinas durante o semestre. Por outro lado, ao optar por manter um escopo maior e com o mesmo período de tempo, a qualidade do produto poderá ser afetada. Além disso, o fato da aplicação ser desenvolvida apenas para dispositivos Android torna-se a principal restrição do projeto.</p>
 
 ## 6. Descrição do Projeto em alto nível
 
-O projeto do aplicativo Trezentos consiste na construção de uma interface para aplicação do framework educacional de mesmo nome da aplicação. O aplicativo consiste em uma aplicação mobile de cunho educacional que proporciona uma facilitação à utilização da metodologia, bem como, o acesso a informação acerca da mesma.
+<p align="justify">O projeto do aplicativo Trezentos consiste na construção de uma interface para aplicação do framework educacional de mesmo nome da aplicação. O aplicativo consiste em uma aplicação mobile de cunho educacional que proporciona uma facilitação à utilização da metodologia, bem como, o acesso a informação acerca da mesma.</p>
 
 ## 7. Limites do Projeto
 
-Um dos fatores limitantes do projeto é a restrição da aplicação apenas para dispositivos Android, impossibilitando assim que usuários de outros sistemas mobile tenham acesso direto a aplicativo em questão. O cronograma do projeto pode ser considerado um limite pois pode vir a determina o escopo do mesmo. 
+<p align="justify">Um dos fatores limitantes do projeto é a restrição da aplicação apenas para dispositivos Android, impossibilitando assim que usuários de outros sistemas mobile tenham acesso direto a aplicativo em questão. O cronograma do projeto também pode ser considerado um limite, uma vez que delimita o escopo do mesmo.</p> 
 
 ## 8. Riscos de alto nível
 
-Um dos principais riscos do projeto está associado a capacitação tecnológica da equipe pelo fato de ser a primeira vez que parte dela trabalha com o desenvolvimento para Android, assim, outro risco subsequente é o curto prazo para conciliar a curva de aprendizagem e o desenvolvimento. No mesmo sentido, o nível de maturidade de ambas equipes é um ponto que afeta as tomadas de decisões do projeto. Outro risco está relacionado a chance de um membro das equipes trancar ou abandonar as disciplinas. Também é importante considerar como risco do projeto o descomprometimento do stakeholder. A possibilidade da redução ou não compreensão do escopo também pode ocorrer e em último caso a não entrega do software. 
+<p align="justify">Um dos principais riscos do projeto está associado a capacitação tecnológica da equipe pelo fato de ser a primeira vez que parte dela trabalha com o desenvolvimento para Android, assim, outro risco subsequente é o curto prazo para conciliar a curva de aprendizagem e o desenvolvimento. No mesmo sentido, o nível de maturidade de ambas equipes é um ponto que afeta as tomadas de decisões do projeto. Outro risco está relacionado a chance de um membro das equipes trancar ou abandonar as disciplinas. Também é importante considerar como risco do projeto o descomprometimento do stakeholder. A possibilidade da redução ou não compreensão do escopo também pode ocorrer e em último caso a não entrega do software.</p>
 
 ## 9. Resumo do cronograma de marcos
 
-O cronograma do projeto é alinhado às datas referentes a disciplina de Gestão de Portifólios e Projetos de Software. Desta forma, o projeto tem seu início, com a reunião de kickoff do projeto, no dia 12 de Março de 2017. No dia 22 de Abril de 2017 é demonstrada uma versão funcional da aplicação e também documentação relativa à uma visão tradicional sobre as atividades a serem realizadas. Já no dia 30 de Junho de 2017 ocorre a entrega do produto em questão, sendo essa segunda parte, realizada a partir da primeira entrega, adotada uma perspectiva ágil no desenvolver do mesmo.
+<p align="justify">O cronograma do projeto é alinhado às datas referentes a disciplina de Gestão de Portifólios e Projetos de Software. Desta forma, o projeto tem seu início, com a reunião de kickoff do projeto, no dia 12 de Março de 2017. No dia 22 de Abril de 2017 é demonstrada uma versão funcional da aplicação e também documentação relativa à uma visão tradicional sobre as atividades a serem realizadas. Já no dia 30 de Junho de 2017 ocorre a entrega do produto em questão, sendo essa segunda parte, realizada a partir da primeira entrega, adotada uma perspectiva ágil no desenvolver do mesmo.</p>
 
 ## 10. Resumo do orçamento 
 
-Foram levados em conta para a elaboração do orçamento do projeto uma duração total de 14 semanas: 6 semanas para a primeira release, executando o Processo Unificado, e 8 semanas para a segunda release, utilizando métodos ágeis.
+<p align="justify">Foram levados em conta para a elaboração do orçamento do projeto uma duração total de 14 semanas: 6 semanas para a primeira release, executando o Processo Unificado, e 8 semanas para a segunda release, utilizando métodos ágeis.</p>
 
-Conforme o Relatório de Gestão da Universidade de Brasília (UnB) - Exercício 2015, um aluno do curso de Engenharia de Software custa R$ 11.020,00 anualmente e, geralmente, cursa 48 créditos por ano. Considerando um crédito sendo equivalente à 15 horas e que um semestre letivo contenha 17 semanas, o custo de um aluno pode ser considerado sendo R$ 15,30/hora. 
+<p align="justify">Conforme o Relatório de Gestão da Universidade de Brasília (UnB) - Exercício 2015, um aluno do curso de Engenharia de Software custa R$ 11.020,00 anualmente e, geralmente, cursa 48 créditos por ano. Considerando um crédito sendo equivalente à 15 horas e que um semestre letivo contenha 17 semanas, o custo de um aluno pode ser considerado sendo R$ 15,30/hora.</p>
 
-Estima-se que na primeira release cada integrante da equipe de desenvolvimento trabalhe semanalmente 12 horas e cada membro da equipe de gerência trabalhe 10 horas semanais. Já na segunda release, estima-se que cada integrante da equipe de gerência e de desenvolvimento trabalhe 10 horas semanais. Estima-se que cada coach se dedicará semanalmente 2 horas ao projeto.
+<p align="justify">Estima-se que na primeira release cada integrante da equipe de desenvolvimento trabalhe semanalmente 12 horas e cada membro da equipe de gerência trabalhe 10 horas semanais. Já na segunda release, estima-se que cada integrante da equipe de gerência e de desenvolvimento trabalhe 10 horas semanais. Estima-se que cada coach se dedicará semanalmente 2 horas ao projeto.</p>
 
-O custo dos equipamentos foi considerado de acordo com o valor de cada equipamento no mercado nas determinadas condições de uso. O custo de internet foi estimado de acordo com um Plano de Banda Larga de 15 Mb.
+<p align="justify">O custo dos equipamentos foi considerado de acordo com o valor de cada equipamento no mercado nas determinadas condições de uso. O custo de internet foi estimado de acordo com um Plano de Banda Larga de 15 Mb.</p>
 
 |                            Recursos                           |  Preço Unitário  |    Quantidade    |  Preço Total |
 |:-------------------------------------------------------------:|:----------------:|:----------------:|:------------:|
@@ -125,7 +123,7 @@ O custo dos equipamentos foi considerado de acordo com o valor de cada equipamen
 ## 11. Lista das partes interessadas
 ### 11.1 Desenvolvedor do Framework Trezentos
 
-O desenvolvedor do framework é professor doutor da Universidade de Brasília - Campus Gama na área da Engenharia. A metodologia foi elaborada realizando testes em suas próprias aulas.
+<p align="justify">O desenvolvedor do framework é professor doutor da Universidade de Brasília - Campus Gama na área da Engenharia. A metodologia foi elaborada realizando testes em suas próprias aulas.</p>
 
 |          Nome          |   Cargo   |
 |:----------------------:|:---------:|
@@ -133,11 +131,11 @@ O desenvolvedor do framework é professor doutor da Universidade de Brasília - 
 
 ### 11.2 Professores e alunos
 
-Professores e alunos de todos os âmbitos acadêmicos. Os educadores procuram ganhar melhorias nos desempenhos e interesses educacionais de suas turmas e os alunos ganham em qualidade de aprendizagem.
+<p align="justify">Professores e alunos de todos os âmbitos acadêmicos. Os educadores procuram ganhar melhorias nos desempenhos e interesses educacionais de suas turmas e os alunos ganham em qualidade de aprendizagem.</p>
 
 ### 11.3 Equipe de Gestão de Portfólios e Projetos de Software
 
-A equipe de gestão de projetos e portfólio de software é composta pelos alunos da disciplina Gerência de Projetos e Portfólios de Software da Universidade de Brasília campus Gama que cursam Engenharia de Software.
+<p align="justify">A equipe de gestão de projetos e portfólio de software é composta pelos alunos da disciplina Gerência de Projetos e Portfólios de Software da Universidade de Brasília campus Gama que cursam Engenharia de Software.</p>
 
 |                 Nome                 |           Email           |
 |:------------------------------------:|:-------------------------:|
@@ -149,7 +147,7 @@ A equipe de gestão de projetos e portfólio de software é composta pelos aluno
 
 ### 11.4 Equipe de Desenvolvimento de Software
 
-A equipe de desenvolvimento de software é composta pelos alunos da disciplina Métodos de Desenvolvimento de Software da Universidade de Brasília campus Gama que cursam Engenharia de Software.
+<p align="justify">A equipe de desenvolvimento de software é composta pelos alunos da disciplina Métodos de Desenvolvimento de Software da Universidade de Brasília campus Gama que cursam Engenharia de Software.</p>
 
 |              Nome              |             Email             |
 |:------------------------------:|:-----------------------------:|
@@ -163,7 +161,7 @@ A equipe de desenvolvimento de software é composta pelos alunos da disciplina M
 
 ## 12. Requisitos para aprovação do Projeto
 
-Os requisitos deverão ser aprovados pelo cliente, professor Ricardo Fragelli, e pela orientadora, professora Carla Aguiar. Sendo considerado como bem sucedido alcançando os seguintes indicadores:
+<p align="justify">Os requisitos deverão ser aprovados pelo cliente, professor Ricardo Fragelli, e pela orientadora, professora Carla Aguiar. Sendo considerado como bem sucedido alcançando os seguintes indicadores:</p>
 
 1. Disponibilidade de uso para qualquer âmbito acadêmico.
 2. Mapeamento de todos os dados adquiridos pelo sistema.
@@ -182,7 +180,7 @@ Os requisitos deverão ser aprovados pelo cliente, professor Ricardo Fragelli, e
 
 ## 15. Responsável pela autorização do Projeto
 
-É a orientadora da disciplina de Gestão de Portfólios e Projetos de Software, professora Carla Aguiar, em conjunto com o dono da ideia central do sistema, professor Ricardo Fragelli, ambos da Universidade de Brasília.
+<p align="justify">É a orientadora da disciplina de Gestão de Portfólios e Projetos de Software, professora Carla Aguiar, em conjunto com o dono da ideia central do sistema, professor Ricardo Fragelli, ambos da Universidade de Brasília.</p>
 
 ## Referências bibliográficas
 
