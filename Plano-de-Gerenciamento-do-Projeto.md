@@ -38,7 +38,7 @@
 
 [6. Linha de Base do Cronograma](#6-linha-de-base-do-cronograma)
 
-[7. Gestão da Comunicação](#8-gestão-da-comunicação)
+[7. Linha de Base de Comunicação](#8-linha-de-base-de-comunicação)
 
 [8. Manutenção da Integridade das Linhas de Base](#8-manutenção-da-integridade-das-linhas-de-base)
 
@@ -125,7 +125,7 @@ Para acesso detalhado da Matriz de Responsabilidade.
 
 <p align="justify">Na necessidade de haver um documento que controle as atividades de forma cronológica para que as entregas sejam feitas sem atraso, tomou-se como atividade a elaboração de um Cronograma, onde o mesmo foi avaliado e acompanhado pelos membros da equipe. O documento está em acordo com as fases de projeto das duas metodologias adotadas, tradicional e adaptativa, e organizado de forma que acompanhe e integre os dois times de projeto, MDS e GPP, então esta base se encaixa bem como apoio no controle de atividades e mudanças de todo o projeto.</p>
 
-## 7. Gestão da Comunicação
+## 7. Linha de Base de Comunicação
 
 <p align="justify">É de suma importância haver alta qualidade nessa gestão, pois esta área é a que mais influencia no bom compreendimento das necessidades das partes envolvidas, para assim, descrever requisitos condizentes com o contexto, no tomada de decisão de atividades críticas e progressos. O detalhamento da gestão se encontra no Plano de Gerenciamento das Comunicações  com auxílio estratégico da Matriz de Comunicação.</p>
 
