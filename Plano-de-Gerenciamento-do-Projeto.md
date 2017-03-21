@@ -50,7 +50,7 @@
 
 [12. Gestão de Riscos e Problemas](#12-gestão-de-riscos-e-problemas)
 
-[13. Plano de Gerenciamento](#13-plano-de-gerenciamento)
+[13. Planos de Gerenciamento](#13-planos-de-gerenciamento)
 
 ----
 
