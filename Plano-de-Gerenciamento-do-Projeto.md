@@ -3,9 +3,12 @@
 |    Data    | Versão |           Descrição           |                   Autor                   |
 |:----------:|:------:|:-----------------------------:|:-----------------------------------------:|
 | 17/03/2017 |   1.0  |      Criação do Documento     |               Elmar Roberto               |
-| 18/03/2017 |   1.1  |   Adiciona Tópicos Restantes  |               Elmar Roberto               |
-| 18/03/2017 |   1.2  |   Tópicos 1, 2, 3, 6, 8, 14   |               Elmar Roberto               |
-| 19/03/2017 |   1.3  | Tópicos 4, 5, 9, 11, 12, e 13 | Cecília Dib, Maria Carolina e Júlio César |
+| 18/03/2017 |   1.1  |   Tópicos 1, 2, 3, 6, 7, 13   |               Elmar Roberto               |
+| 19/03/2017 |   1.2  |          Tópico 10            |               Júlio César                 |
+| 20/03/2017 |   1.3  |       Tópicos 4, 5 e 8        |              Maria Carolina               |
+| 20/03/2017 |   1.4  |        Tópicos 11 e 12        |                Cecilia Dib                |
+| 20/03/2017 |   1.5  |           Tópico 9            |                Júlio César                |
+| 20/03/2017 |   1.6  | Revisão do documento e elaboração da matriz de rastreabilidade        |                   Todos                   |
 
 ----
 
@@ -35,21 +38,19 @@
 
 [6. Linha de Base do Cronograma](#6-linha-de-base-do-cronograma)
 
-[7. Cronograma de Execução e Orçamento do Projeto](#7-cronograma-de-execução-e-orçamento-do-projeto)
+[7. Gestão da Comunicação](#8-gestão-da-comunicação)
 
-[8. Gestão da Comunicação](#8-gestão-da-comunicação)
+[8. Manutenção da Integridade das Linhas de Base](#8-manutenção-da-integridade-das-linhas-de-base)
 
-[9. Manutenção da Integridade das Linhas de Base](#9-manutenção-da-integridade-das-linhas-de-base)
+[9. Como será medido o Progresso do Projeto](#9-como-será-medido-o-progresso-do-projeto)
 
-[10. Como será medido o Progresso do Projeto](#10-como-será-medido-o-progresso-do-projeto)
+[10. Plano de Gerenciamento de Configuração](#10-plano-de-gerenciamento-de-configuração)
 
-[11. Plano de Gerenciamento de Configuração](#11-plano-de-gerenciamento-de-configuração)
+[11. Gestão de mudança de Escopo](#11-gestão-de-mudança-de-escopo)
 
-[12. Gestão de mudança de Escopo](#12-gestão-de-mudança-de-escopo)
+[12. Gestão de Riscos e Problemas](#12-gestão-de-riscos-e-problemas)
 
-[13. Gestão de Riscos e Problemas](#13-gestão-de-riscos-e-problemas)
-
-[14. Plano de Gerenciamento](#14-plano-de-gerenciamento)
+[13. Plano de Gerenciamento](#13-plano-de-gerenciamento)
 
 ----
 
@@ -69,7 +70,7 @@
 
 ### 1.3 Referências
 
-* |PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
+* PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
 
 * MONTES, Eduardo. Plano de Gerenciamento do Projeto, 2017. Disponível em <https://escritoriodeprojetos.com.br/plano-de-gerenciamento-do-projeto>. Acesso em: 18 de março 2017.
 
@@ -78,6 +79,8 @@
 * PRESSMAN, R. S."Engenharia de software: uma abordagem profissional", 7a edição.
 
 * MENDES, Diego. Ciclo de Vida do Projeto, 2016. Disponível em <https://www.linkedin.com/pulse/ciclo-de-vida-do-projeto-gerenciamento-projetos-mendes-rodrigues>. Acesso em: 18 de março 2017.
+
+* PORTILLO, Cesar. Gerenciamento eficaz do escopo do projeto. Livraria Virtual PMI, 2010.
 
 ### 1.4 Visão Geral
 
@@ -105,55 +108,82 @@
 
 ## 4. Adequação do Modelo Proposto pelo PMBOK
 
+<p align="justify">Em grande parte o proposto pelo PMBOK será seguido em nosso projeto. A iniciação possuí uma fase curta pois o grupo foi bem definido no início da matéria, evitando o atraso relacionado à organização e formação de grupos que geralmente ocorre na disciplina.</p>
+<p align="justify">Nas fases de Execução e Monitoramento e Controle muitos procedimentos acontecem em paralelo devido ao fato de que o tempo é curto para um grande número de atividades. E observa-se que as Reuniões entram em mais de um processo e são de extrema importância para andamento e monitoramento do projeto.</p>
+
+A Tabela abaixo mostra como o PMBOK foi utilizado em nosso projeto:
+
+Para maior detalhamento: Adequação do Modelo Proposto pelo PMBOK.
+
 ## 5. Organização do Projeto e Matriz de Responsabilidade
+
+Para acesso detalhado da Matriz de Responsabilidade.
+
+<p align="justify">Para maior detalhamento da organização e responsabilidades do projeto: Plano de Gerenciamento do Escopo, EAP, Dicionário da EAP e Plano de Gerenciamento das Partes Interessadas.</ṕ>
 
 ## 6. Linha de Base do Cronograma
 
 <p align="justify">Na necessidade de haver um documento que controle as atividades de forma cronológica para que as entregas sejam feitas sem atraso, tomou-se como atividade a elaboração de um Cronograma, onde o mesmo foi avaliado e acompanhado pelos membros da equipe. O documento está em acordo com as fases de projeto das duas metodologias adotadas, tradicional e adaptativa, e organizado de forma que acompanhe e integre os dois times de projeto, MDS e GPP, então esta base se encaixa bem como apoio no controle de atividades e mudanças de todo o projeto.</p>
 
-## 7. Cronograma de Execução e Orçamento do Projeto
-
-## 8. Gestão da Comunicação
+## 7. Gestão da Comunicação
 
 <p align="justify">É de suma importância haver alta qualidade nessa gestão, pois esta área é a que mais influencia no bom compreendimento das necessidades das partes envolvidas, para assim, descrever requisitos condizentes com o contexto, no tomada de decisão de atividades críticas e progressos. O detalhamento da gestão se encontra no Plano de Gerenciamento das Comunicações  com auxílio estratégico da Matriz de Comunicação.</p>
 
-## 9. Manutenção da Integridade das Linhas de Base
+## 8. Manutenção da Integridade das Linhas de Base
 
-## 10. Como será medido o Progresso do Projeto
+## 9. Como será medido o Progresso do Projeto
 
-## 11. Plano de Gerenciamento de Configuração
+## 10. Plano de Gerenciamento de Configuração
 
 <p align="justify">Este plano tem por finalidade apresentar tecnologias e ferramentas que serão utilizadas no projeto, bem como métodos de controle de versão do software e estratégias adotadas para tangenciar a configuração e mudança do mesmo. Procurando evitar problemas que gerem aumento do custo e atraso nas entregas, a equipe busca aplicar uma gerência de configuração adequada.</p>
 
-### 11.1 Organização e responsabilidades
+### 10.1 Organização e responsabilidades
 
-### 11.2 Ferramentas
+### 10.2 Ferramentas
 
 <p align="justify">Como forma de assegurar a execução das atividades acima, serão utilizadas as seguintes ferramentas e tecnologias:</p>
 
-### 11.3 Identificação da configuração
+### 10.3 Identificação da configuração
 
-### 11.4.  Controle de configuração e mudança
+### 10.4.  Controle de configuração e mudança
 
-#### 11.4.1  Processamento e aprovação de solicitações de mudança
+#### 10.4.1  Processamento e aprovação de solicitações de mudança
 
 <p align="justify">Será utilizada uma política de branchs, da seguinte forma: Haverão duas branchs principais, uma contendo o software estável que será entregado ao cliente, chamada de master, e também a branch developer, a qual conterá o software já aprovado pela equipe de GPP, mas ainda não entregue ao cliente. Além dessas duas principais branchs, serão utilizadas diversas outras branchs provisórias a fim de desenvolver novas funcionalidades ou resolver issues. Em cada branch provisória apenas um caso de uso ou estória estará sendo desenvolvido, e, quando aprovado, esta será integrada à branch developer.</p>
 
-#### 11.4.2  Comitê de Controle de Mudança (CCB)
+#### 10.4.2  Comitê de Controle de Mudança (CCB)
 
 <p algin="justify">Após a finalização de um caso de uso ou estória, essa será avaliada pela equipe de GPP no que se refere ao atendimento a requisitos funcionais e de qualidade e se os testes de software foram feitos de acordo com o definido.</p>
 
-### 11.5.  Estimativa do Status de configuração
+### 10.5.  Estimativa do Status de configuração
 
 <p align="justify">Os artefatos, incluindo código fonte do produto, estarão disponibilizados em repositório aberto no GitHub, pelo [link](https://github.com/fga-gpp-mds/2017.1-Trezentos). Ao se aproximar da release, o código disponível na branch developer será integrado à branch master.</p>
 
-## 12. Gestão da Mudança de Escopo
+## 11. Gestão da Mudança de Escopo
 
-## 13. Gestão de Riscos e Problemas
+<p align="justify">No gerenciamento de projetos, é de suma importância definir e controlar o escopo do projeto de maneira apropriada. Geralmente, as mudanças no escopo são adequadas ainda durante a fase de iniciação do ciclo de vida do projeto. Quando implementadas após o fechamento de escopo, o impacto no custo e cronograma será relativamente maior, portanto, é importante que as necessidades e requisitos sejam definidos fielmente antes da mudanças de fase.</p>
 
-<p align="justify">De acordo com o PMBOK, planejar o gerenciamento dos riscos é o processo de definição de como conduzir as atividades de gerenciamento dos riscos de um projeto. Este plano considera as entradas, ferramentas e técnicas e as saídas do processo, além de obter acordo e apoio das partes interessadas, o que resulta em uma execução efetiva no processo de gerenciamento de riscos.</p>
+<p align="justify">Em caso de exigência na mudança do escopo, é necessário analisar. tomando como base as ferramentas e técnicas da gerência de riscos, todos os efeitos causados pela mesma no projeto e garantir que o requerente assine e se responsabilize por escrito por essas mudanças. Deste modo, as mudanças deverão ser solicitadas através do formulário presente no Plano de Gerenciamento do Escopo e entregues aos gerentes do projeto, estes farão sua avaliação e encaminharão para aprovação do patrocinador do projeto. Em casos de mudanças nas funcionalidades propostas, deve-se obter a aprovação do stakeholder também. Deverão ser registradas todas as mudanças, além da sua avaliação e priorização. Todas as solicitações serão armazenadas, mesmo que sejam rejeitadas.</p>
 
-## 14. Planos de Gerenciamento
+Basicamente, a gestão da mudança de escopo seguirá os seguintes passos:
+* Registro das solicitações de mudança;
+* Análises necessárias destas solicitações;
+* Garantir o fluxo de informações relativo às mudanças;
+* Avaliar o impacto das alterações de escopo no projeto em termos de cronograma, custo, qualidade e risco;
+* Incorporar rapidamente cada mudança aprovada do escopo.
+
+
+## 12. Gestão de Riscos e Problemas
+
+<p align="justify">No gerenciamento de projetos em geral, está se tornando cada vez mais comum o uso de técnicas e metodologias sistêmicas para obter os melhores resultados possíveis. Todo projeto está suscetível a eventos negativos que, caso venham a acontecer, podem influenciar significamente nos resultados previstos. Deste modo, quando os gestores dão a devida atenção para a gestão dos riscos envolvidos, é possível atenuar esses possíveis problemas e impactos.</p>
+
+<p align="justify">Pensando nisso, a equipe de gerência elicitou os riscos mais presentes e perigosos que poderão estar presentes no projeto. Dentre estes riscos, foram considerados desde o nível de maturidade das equipes, tamanho do escopo e até o abandono e/ou descaso de um membro ou até mesmo do stakeholder. </p>
+
+<p align="justify">De acordo com o PMBOK, o plano de gerenciamento de riscos considera as entradas, ferramentas e técnicas e as saídas do processo, além de obter acordo e apoio das partes interessadas, o que resulta em uma execução efetiva neste processo.</p>
+
+<p align="justify">Visando evitar perdas e falhas no projeto, a equipe de gestão construirá um plano completo para gerência de riscos, baseando-se nas etapas centrais definidas no PMBOK: planejamento, identificação, análise qualitativa e quantitativa, planejamento de respostas, monitoramento e controle de riscos de um projeto. Portanto, as informações serão detalhadas neste documento chamado Plano de Gerenciamento dos Riscos.</p>
+
+## 13. Planos de Gerenciamento
 
 Planos auxiliares em acordo com as áreas de conhecimento do PMBOK:
 
