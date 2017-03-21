@@ -52,11 +52,11 @@
 
 ## 1. Propósito ou Justificativa do Projeto
 
-<p align="justify">Considerando o baixo índice de aprovação em algumas disciplinas dos cursos de Engenharia e até mesmo nos graduandos da mesma, o projeto Trezentos foi desenvolvido a fim de solucionar tal situação.</p>
+<p align="justify">O baixo índice de aprovação em diversas disciplinas na área de Engenharias, trouxe o ponto de partida para elaboração do projeto Trezentos, seu escopo continuou crescendo de forma surpreendente e seu alcance se expandiu bastante. O sucesso e rápida disseminação do _framework_ veio pois ele traz atividades não apenas pensando em solucionar situações de reprovação, mas também disseminar a ideia entre todo o meio acadêmico para investir na qualidade de aprendizagem, interação social e um dos principais pontos, que é a motivação de estar incluso e participar daquele meio, tanto para os professores quando aos alunos.</p>
     
-<p align="justify">Desenvolvido pelo professor doutor da Universidade de Brasília - Campus Gama na área da Engenharia, Ricardo R. Fragelli, o Trezentos propõe um novo tipo de aprendizagem como uma possibilidade para minimizar os problemas enfrentados pelos alunos em relação às provas que serão realizadas pelos mesmos.</p>
+<p align="justify">Por meio de uma vasta experiência e árdua pesquisa dos resultados de ensino na área da pedagogia, O Trezentos, desenvolvido pelo professor doutor da Universidade de Brasília - Campus Gama na área da Engenharia, Ricardo R. Fragelli. Ao perceber que a ansiedade e o nervosismo são os principais fatores que contribuem para um rendimento não tão satisfatório em avaliações, o professor teve a iniciativa de criar uma metodologia baseada em aprendizagem ativa e colaborativa a fim de deixar os estudantes mais confiantes e mais confortáveis para realizarem avaliações.</p>
 
-<p align="justify">Ao perceber que a ansiedade e o nervosismo são os principais fatores que contribuem para um rendimento não tão satisfatório em avaliações, o professor teve a iniciativa de criar uma metodologia baseada em aprendizagem ativa e colaborativa a fim de deixar os estudantes mais confiantes e mais confortáveis para realizarem avaliações.</p>
+<p align="justify">A metodologia propõe um novo tipo de aprendizagem por meio de ajuda mútua entre os alunos da disciplina. Os participantes são divididos em grupos a partir de suas notas da primeira prova aplicada, havendo assim, dentro dos grupos, os ajudantes e ajudados, onde eles se alto avaliam em questão de ajuda e desempenho.</p>
 
 O projeto já está sendo implementado em algumas disciplinas e obteve resultados significativos. Dentre estes: 
 * Melhora no desempenho acadêmico
@@ -68,7 +68,7 @@ O projeto já está sendo implementado em algumas disciplinas e obteve resultado
 
 ## 2. Objetivos do Projeto
 	
-<p align="justify">O projeto de construção do aplicativo Trezentos tem por objetivo principal facilitar a aplicação do framework de mesmo nome. Para se certificar de que tal objetivo tenha sido cumprido, o aplicativo deve apresentar em seu uso todas as etapas da metodologia de maneira explícita e todo tipo de cálculo e tarefa realizada por meio de planilhas ou manualmente deve ser feita de forma automática no aplicativo.</p>
+<p align="justify">O projeto de construção do aplicativo tem por objetivo principal facilitar a aplicação da metodologia. Para se certificar de que tal objetivo tenha sido cumprido, o aplicativo deve apresentar em seu uso todas as etapas da metodologia de maneira explícita e todo tipo de cálculo e tarefa realizada por meio de planilhas ou manualmente, devem ser feitas de forma automatizada.</p>
 
 <p align="justify">Além disso, outro objetivo do projeto é tornar acessível diversas informações sobre a metodologia, tais como artigos e palestra a respeito. O critério que deve ser levado em conta para aceitar tal objetivo é de que qualquer pessoa que tenha acesso ao aplicativo deve ser capaz de acessar o material disponibilizado através de links.</p>
 
