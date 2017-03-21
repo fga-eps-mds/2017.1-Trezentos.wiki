@@ -131,25 +131,58 @@ Para acesso detalhado da Matriz de Responsabilidade.
 
 ## 8. Manutenção da Integridade das Linhas de Base
 
+<p align="justify">São estipuladas medidas como meio de garantir que as linhas de base do projeto estejam consistentes e alinhadas ao objetivo, sendo bem administradas durante a execução do projeto.</p>
+
+<p align="justify">Toda e qualquer mudança de escopo dever-se-á ser validada com o cliente, necessitando, obrigatoriamente, de sua aprovação, para garantir assim que o projeto esteja de acordo com suas expectativas. O custo será administrado através de medições em planilhas contendo o custo de cada atividade realizada e o cálculo do valor agregado daquela atividade. O tempo será medido através de planilhas de horas em que cada membro do grupo é responsável por registrar o tempo de início e tempo de término ao realizar uma atividade relacionada ao projeto.</p>
+
 ## 9. Como será medido o Progresso do Projeto
+
+<p align="justify">Medir o progresso do projeto é a tarefa que mais influência no controle de produtividade em relação a custo e prazo, por isso, está definido que essa medição se dará através do Gerenciamento do valor agregado e de seus indicadores de prazo e custo (SPI e CPI). A tabela abaixo ajudará na avaliação e análise dos indicadores em conjunto com os semáforos para indicar o progresso do projeto.</p>
+
+| Indicador |          Verde         |           Amarelo          |        Vermelho       |
+|:---------:|:----------------------:|:--------------------------:|:---------------------:|
+|   SPI     |         >= 1.0         |        >= 0.9 < 1.0        |          < 0.9        |
+|   CPI     |         >= 1.0         |        >= 0.9 < 1.0        |          < 0.9        |
+
+<p align="justify">Ao término da fase de iniciação, ou seja, a finalização do planejamento geral, será feito o acompanhamento semanal entre o planejado, dados salvos da primeira fase, com o realizado. Os cálculos dos indicadores, definições gerais, acompanhamentos de dados e visualização de informações mais detalhadas, estão contidas no Plano de Gerenciamento de Custo.</p>
 
 ## 10. Plano de Gerenciamento de Configuração
 
-<p align="justify">Este plano tem por finalidade apresentar tecnologias e ferramentas que serão utilizadas no projeto, bem como métodos de controle de versão do software e estratégias adotadas para tangenciar a configuração e mudança do mesmo. Procurando evitar problemas que gerem aumento do custo e atraso nas entregas, a equipe busca aplicar uma gerência de configuração adequada.</p>
+<p align="justify">Este plano tem por finalidade apresentar tecnologias e ferramentas que serão utilizadas no projeto, bem como métodos de controle de versão do software e estratégias adotadas para tangenciar a configuração e atualizações do mesmo. Procurando evitar problemas que gerem aumento do custo e atraso nas entregas, a equipe busca aplicar uma boa gerência de configuração.</p>
 
 ### 10.1 Organização e responsabilidades
+
+|                           Atividade                           |                                                 Descrição                                                | Responsável                   |
+|:-------------------------------------------------------------:|:--------------------------------------------------------------------------------------------------------:|-------------------------------|
+| Planejar a configuração do projeto e controle de atualizações |                  Definição de políticas e processos para o gerenciamento de configuração                 |         Equipe de GPP         |
+|      Configurar ambientes para a gerência de configuração     | Estabelecer ambiente adequado para criação, manutenção e compartilhamento de dados referentes ao projeto |         Equipe de GPP         |
+|         Alterar e disponibilizar itens de configuração        |                  Realizar mudanças nos artefatos e permitir o acesso e compartilhamento                  | Equipe de GPP e Equipe de MDS |
+|                 Gerenciar baselines e releases                |                 Assegurar que seja disponibilizado para releases um produto de qualidade                 |         Equipe de GPP         |
+|           Monitorar e relatar status de configuração          |            Realizar a validação do produto e garantir a visibilidade dos artefatos elaborados.           |         Equipe de GPP         |
+|               Gerenciar solicitações de mudança               |  Assegurar a transparência entre a equipe e consistência no que tange às mudanças realizadas no projeto  | Equipe de GPP e Equipe de MDS |
+
+As descrições mais detalhadas serão encontradas no Plano de Gerenciamento de Configuração.
 
 ### 10.2 Ferramentas
 
 <p align="justify">Como forma de assegurar a execução das atividades acima, serão utilizadas as seguintes ferramentas e tecnologias:</p>
 
+| Ferramenta/Tecnologia | Versão |                                   Descrição                                  |
+|:---------------------:|:------:|:----------------------------------------------------------------------------:|
+|          Git          |    -   |                   Sistema de controle de versão distribuído                  |
+|         GitHub        |    -   | Serviço web hosting compartilhado que usa a ferramenta de versionamento git. |
+|          Chef         |  12.19 |                      Sistema de gestão da configuração.                      |
+|       Travis CI       |  17.0  |                      Ferramenta de integração contínua.                      |
+
 ### 10.3 Identificação da configuração
+
+<p align="justify">Por definição, todos os documentos referentes ao projeto devem ser nomeados de forma que seja adequada e identifique claramente seu conteúdo. Já as classes do produto de software devem ser nomeados de acordo com o padrão Android.</p>
 
 ### 10.4.  Controle de configuração e mudança
 
 #### 10.4.1  Processamento e aprovação de solicitações de mudança
 
-<p align="justify">Será utilizada uma política de branchs, da seguinte forma: Haverão duas branchs principais, uma contendo o software estável que será entregado ao cliente, chamada de master, e também a branch developer, a qual conterá o software já aprovado pela equipe de GPP, mas ainda não entregue ao cliente. Além dessas duas principais branchs, serão utilizadas diversas outras branchs provisórias a fim de desenvolver novas funcionalidades ou resolver issues. Em cada branch provisória apenas um caso de uso ou estória estará sendo desenvolvido, e, quando aprovado, esta será integrada à branch developer.</p>
+<p align="justify">Será utilizada uma política de branchs, da seguinte forma: Haverão duas branchs principais, uma contendo o software estável que será entregado ao cliente, chamada de master, e também a branch developer, a qual conterá o software já aprovado pela equipe de GPP, mas ainda não entregue ao cliente. Além dessas duas principais branchs, serão utilizadas diversas outras branchs provisórias a fim de desenvolver novas funcionalidades ou resolver issues. Em cada branch provisória apenas um caso de uso ou estória estará sendo desenvolvido, e, quando aprovado, esta será integrada à branch dev.</p>
 
 #### 10.4.2  Comitê de Controle de Mudança (CCB)
 
