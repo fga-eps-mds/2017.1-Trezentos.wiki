@@ -113,13 +113,17 @@
 
 A Tabela abaixo mostra como o PMBOK foi utilizado em nosso projeto:
 
-Para maior detalhamento: Adequação do Modelo Proposto pelo PMBOK.
+![image](https://cloud.githubusercontent.com/assets/8144779/24156634/d6a0fce6-0e35-11e7-9897-8ab5decd54a8.png)
+
+[Para maior detalhamento: Adequação do Modelo Proposto pelo PMBOK](https://docs.google.com/spreadsheets/d/1CvgpWKfZfcXwWbr_yKC2GoAc-b-K39OSOHePADqLp9U/edit#gid=0).
 
 ## 5. Organização do Projeto e Matriz de Responsabilidade
 
-Para acesso detalhado da Matriz de Responsabilidade.
+![image](https://cloud.githubusercontent.com/assets/8144779/24156740/2fab5610-0e36-11e7-99ef-21b4fc74896a.png)
 
-<p align="justify">Para maior detalhamento da organização e responsabilidades do projeto: Plano de Gerenciamento do Escopo, EAP, Dicionário da EAP e Plano de Gerenciamento das Partes Interessadas.</ṕ>
+[Para acesso detalhado da Matriz de Responsabilidade](https://docs.google.com/spreadsheets/d/1K8e1t2TIM0yB01UtJYzKu9iPy2GAtSUaRRoWyxQjON4/edit?usp=drive_web).
+
+<p align="justify">Para maior detalhamento da organização e responsabilidades do projeto: Plano de Gerenciamento do Escopo, EAP, Dicionário da EAP e Plano de Gerenciamento das Partes Interessadas.</p>
 
 ## 6. Linha de Base do Cronograma
 
