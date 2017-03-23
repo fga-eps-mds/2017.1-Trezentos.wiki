@@ -117,8 +117,8 @@ O projeto já está sendo implementado em algumas disciplinas e obteve resultado
 |                Integrante da Equipe de Gerência               | R$ 153,00/semana | 5 por 15 semanas | R$ 11.475,00 |
 |                             Coach                             |  R$ 30,60/semana | 2 por 15 semanas |   R$ 918,00  |
 |                          Equipamentos                         |     Variável     |        12        | R$ 41.050,00 |
-|                 Plano de Internet Banda Larga                 |     R$ 84,90     |        12        |  R$ 1.018,80 |
-|                  **Custo total estimado**                     |         -        |         -        | **R$ 70.740,20** |
+|                 Plano de Internet Banda Larga                 |     R$ 84,90     |        12 por 4 meses        |  R$ 4.075,20 |
+|                  **Custo total estimado**                     |         -        |         -        | **R$ 73.797,40** |
 
 ## 11. Lista das partes interessadas
 ### 11.1 Desenvolvedor do Framework Trezentos
