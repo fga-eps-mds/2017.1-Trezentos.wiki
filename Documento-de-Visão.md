@@ -101,6 +101,7 @@ Sendo assim, esta aplicação dá suporte para a realização das tarefas atrav�
 * MDS - Métodos de Desenvolvimento de Software
 * GPP - Gestão de Portfólios e Projetos
 * MVC - Model View Controller
+* DAO - Data Access Object: padrão de persistência de dados 
 * MongoDB - Banco de dados baseado em NoSQL
 
 ## 1.4 Referências
