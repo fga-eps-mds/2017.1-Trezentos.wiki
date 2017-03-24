@@ -1,6 +1,7 @@
 ## Índice
 
 [Protótipo de Baixa Fidelidade](#protótipo-de-baixa-fidelidade)
+
 [Protótipo de Alta Fidelidade](#protótipo-de-alta-fidelidade)
 
 ----
