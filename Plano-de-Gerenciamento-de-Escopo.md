@@ -50,7 +50,7 @@ Manutenção da EAP
 
 EAP. Este artefato pode ser visualizado com mais detalhes [aqui](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Estrutura-Anal%C3%ADtica-do-Projeto-(EAP)) 
 
-![eap](https://cloud.githubusercontent.com/assets/8144779/24176978/4f00cf0c-0e7e-11e7-9d26-d71138096f08.png)
+![eap](https://cloud.githubusercontent.com/assets/8144779/24317059/a4a1a930-10d2-11e7-9a94-0f71d3e8b129.png)
 
 ## 4. Processo de aceitação formal das entregas
 
