@@ -1,6 +1,6 @@
 ## Protótipo de Baixa Fidelidade
 
-[image](https://cloud.githubusercontent.com/assets/8144779/24276832/2491b31c-1018-11e7-9439-97aafe4cba02.png)
+[](https://cloud.githubusercontent.com/assets/8144779/24276832/2491b31c-1018-11e7-9439-97aafe4cba02.png)
 
 [image](https://cloud.githubusercontent.com/assets/8144779/24276849/3b3969fc-1018-11e7-90b4-b109b286cdcd.png)
 
