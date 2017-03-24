@@ -33,7 +33,7 @@
 * :ballot_box_with_check: [Documento de Arquitetura]()
 * :ballot_box_with_check: [Especificação de Casos de Uso]()
  * :ballot_box_with_check: [Diagrama de Caso de Uso]()
- * :ballot_box_with_check: [Protótipos]()
+ * :white_check_mark: [Protótipos](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Prot%C3%B3tipos#prot%C3%B3tipo-de-alta-fidelidade)
 * :ballot_box_with_check: [Especificação de Casos de Teste]()
 * :ballot_box_with_check: [Relatório de Teste]()
 * :ballot_box_with_check: [API]()
