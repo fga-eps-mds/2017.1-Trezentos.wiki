@@ -105,15 +105,15 @@ Sendo assim, esta aplicação dá suporte para a realização das tarefas atrav�
 * MongoDB - Banco de dados baseado em NoSQL
 
 ## 1.4 Referências
-IBM Knowledge Center - Documento de Visão: A estrutura de tópicos do documento de visão. Disponível em: <a href="https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.htm" target="_blank">https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.htm</a>. Acesso em: .17 mar. 2017;
+>IBM Knowledge Center - Documento de Visão: A estrutura de tópicos do documento de visão. Disponível em: <a href="https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.htm" target="_blank">https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.htm</a>. Acesso em: .17 mar. 2017;
 
-FREIRE, Thiago; OLIVEIRA, Rodrigo; MORENO, Augusto; NASCIMENTO, Josué; AUGUSTO, Marcelo. Projeto WikiLegis: Documento de Visão. Disponível em: <a href="https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki" target="_blank">https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki</a>. Acesso em 15 mar. 2017;
+>FREIRE, Thiago; OLIVEIRA, Rodrigo; MORENO, Augusto; NASCIMENTO, Josué; AUGUSTO, Marcelo. Projeto WikiLegis: Documento de Visão. Disponível em: <a href="https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki" target="_blank">https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki</a>. Acesso em 15 mar. 2017;
 
-JEFREY, Allan; ALVES, Hugo; GABRIEL, Igor; PAULO, João; LENKE, Roger; HENRIQUE, Ronyell. Missão Nascente: Documento de Visão. Disponível em: <a href="https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Documento-de-Vis%C3%A3o" target="_blank">https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Documento-de-Vis%C3%A3o</a>. Acesso em: 15 mar. 2017;
+>JEFREY, Allan; ALVES, Hugo; GABRIEL, Igor; PAULO, João; LENKE, Roger; HENRIQUE, Ronyell. Missão Nascente: Documento de Visão. Disponível em: <a href="https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Documento-de-Vis%C3%A3o" target="_blank">https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Documento-de-Vis%C3%A3o</a>. Acesso em: 15 mar. 2017;
 
-ACADEMY, Khan. Khan Academy: Sobre. Disponível em: <a href="https://pt.khanacademy.org/about" target="_blank">https://pt.khanacademy.org/about</a>. Acesso em: 18 mar. 2017;
+>ACADEMY, Khan. Khan Academy: Sobre. Disponível em: <a href="https://pt.khanacademy.org/about" target="_blank">https://pt.khanacademy.org/about</a>. Acesso em: 18 mar. 2017;
 
-INFO, Mob7. Clube de Estudos. Disponível em: <a href="https://play.google.com/store/apps/details?id=br.com.mob7.inssquiz" target="_blank">https://play.google.com/store/apps/details?id=br.com.mob7.inssquiz</a>. Acesso em 18 mar. 2017;
+>INFO, Mob7. Clube de Estudos. Disponível em: <a href="https://play.google.com/store/apps/details?id=br.com.mob7.inssquiz" target="_blank">https://play.google.com/store/apps/details?id=br.com.mob7.inssquiz</a>. Acesso em 18 mar. 2017;
 
 
 
