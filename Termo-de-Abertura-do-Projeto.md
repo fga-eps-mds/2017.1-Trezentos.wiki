@@ -33,11 +33,11 @@
 
 [11. Lista das partes interessadas](#11-lista-das-partes-interessadas)
 
-[11.1 Desenvolvedor do Framework Trezentos](#111-desenvolvedor-do-framework-trezentos)
+[11.1 Desenvolvedor do _Framework_ Trezentos](#111-desenvolvedor-do-framework-trezentos)
 
 [11.2 Professores e alunos](#112-professores-e-alunos)
 
-[11.3 Equipe de Gestão de Portfólios e Projetos de _Software_](#113-equipe-de-gestão-de-portfólios-e-projetos-de-software)
+[11.3 Equipe de Gestão de Portfólios e Projetos de _Software_](#113-equipe-de-gestão-de-portfólios-e-projetos-de-_software_)
 
 [11.4 Equipe de Desenvolvimento de _Software_](#114-equipe-de-desenvolvimento-de-software)
 
