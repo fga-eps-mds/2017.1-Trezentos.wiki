@@ -4,6 +4,7 @@
 |:----------:|:------:|:------------------------------------------------------------------------------------:|:---------------:|
 | 13/03/2017 |   1.0  | Adiciona tópicos ao documento, referência, introdução e necessidades de treinamentos |  Elmar Roberto  |
 | 14/03/2017 |   1.1  |     Adiciona as datas referentes aos treinamentos e finaliza o roteiro dos dojos     | Gabriel Clímaco |
+| 24/03/2017 |   1.2  |     Revisão das datas dos Treinamentos     | Elmar Roberto |
 
 ----
 ## Índice
@@ -80,40 +81,24 @@
 
 	
 ### 2.4. Java Android
-* **Data:** 14/03 e 21/03
+* **Data:** 14/03
 * **Responsáveis:** Todos os integrantes de gerenciamento
 * **Auxiliares:** Todos os integrantes de gerenciamento
 * **Roteiro:**
-
-    14/03
-
   * Pastas e pacotes
   * Ciclo de vida das activities
   * OnCreate, OnPause, OnResume
   * Intent
-
-  21/03
-
-  * Fragments
   * XML
   * Exercícios práticos
-
-### 2.5. Arquitetura do Projeto
-* **Data:** 27/03
-* **Responsáveis:** Elmar Roberto e Cecília Dib
-* **Auxiliares:** Maria Carolina, Gabriel Clímaco e Júlio César
-* **Roteiro:**
-  * Pastas e pacotes
-  * MVC
-  * DAO
 	
-### 2.6. Testes
-* **Data:** 23/03 e 30/03
+### 2.5. Testes
+* **Data:** 28/03 e 30/03
 * **Responsáveis:** Gabriel Clímaco, Júlio César e Maria Carolina
 * **Auxiliares:** Elmar Roberto e Cecília Dib
 * **Roteiro:**
 
-    23/03
+    28/03
 
   * Classes de testes
   * Testes unitários
