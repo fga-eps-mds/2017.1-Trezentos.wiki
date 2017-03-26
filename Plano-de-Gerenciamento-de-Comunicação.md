@@ -28,11 +28,11 @@
 
 ## 1. Objetivo
 
-<p align="justify">O objetivo deste documento é definir os meios de comunicação utilizados entre as partes envolvidas no projeto Trezentos.</p>
+<p align="justify"> &emsp;&emsp; O objetivo deste documento é definir os meios de comunicação utilizados entre as partes envolvidas no projeto Trezentos.</p>
 
 ## 2. Introdução
 
-<p align="justify">De acordo com o PMBOK, o gerenciamento das comunicações do projeto inclui os processos responsáveis por assegurar que as informações do projeto sejam planejadas, coletadas, criadas, distribuídas, armazenadas, recuperadas, gerenciadas, controladas, monitoradas e finalmente dispostas de maneira oportuna e apropriada. Os gerentes do projeto se comunicam com os membros da equipe e com as partes interessadas do projeto, tanto interna quanto externas à organização. Essa comunicação influencia diretamente na execução e no resultado do processo.</p>
+<p align="justify"> &emsp;&emsp; De acordo com o PMBOK, o gerenciamento das comunicações do projeto inclui os processos responsáveis por assegurar que as informações do projeto sejam planejadas, coletadas, criadas, distribuídas, armazenadas, recuperadas, gerenciadas, controladas, monitoradas e finalmente dispostas de maneira oportuna e apropriada. Os gerentes do projeto se comunicam com os membros da equipe e com as partes interessadas do projeto, tanto interna quanto externas à organização. Essa comunicação influencia diretamente na execução e no resultado do processo.</p>
 
 ## 3. Comunicação
 
@@ -40,31 +40,31 @@
 
 |                                                      Ferramenta                                                     |                                      Descrição                                     |
 |:-------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------:|
-| ![telegram](https://cloud.githubusercontent.com/assets/15203823/24332192/b6ac008e-1218-11e7-85db-bc56463a3e76.png) | Telegram - utilizado para comunicações rápidas entre a equipe de desenvolvimento.  |
-| ![messenger](https://cloud.githubusercontent.com/assets/15203823/24332137/bab747e8-1217-11e7-8907-d35bf3c4a320.png) | Messenger - utilizado para comunicações rápidas com o cliente.                     |
-| ![drive](https://cloud.githubusercontent.com/assets/15203823/24332139/bacf03f6-1217-11e7-8e28-d8d9f09d2b45.png)     | Google Drive - usado para compartilhar e armazenar documentos e arquivos.          |
-| ![hangouts](https://cloud.githubusercontent.com/assets/15203823/24332140/bacf3a6a-1217-11e7-94b0-b743f8188709.png)  | Hangouts - empregado para reuniões não presenciais pela equipe de desenvolvimento. |
-| ![gitlab](https://cloud.githubusercontent.com/assets/15203823/24332138/bace1108-1217-11e7-9397-33091a01a540.png)    | GitLab - usado para produção dos artefatos e versionamento de código.              |
+| ![telegram](https://cloud.githubusercontent.com/assets/15203823/24332192/b6ac008e-1218-11e7-85db-bc56463a3e76.png) | <i>Telegram</i> - utilizado para comunicações rápidas entre a equipe de desenvolvimento.  |
+| ![messenger](https://cloud.githubusercontent.com/assets/15203823/24332137/bab747e8-1217-11e7-8907-d35bf3c4a320.png) | <i>Messenger</i> - utilizado para comunicações rápidas com o cliente.                     |
+| ![drive](https://cloud.githubusercontent.com/assets/15203823/24332139/bacf03f6-1217-11e7-8e28-d8d9f09d2b45.png)     | <i>Google Drive</i> - usado para compartilhar e armazenar documentos e arquivos.          |
+| ![hangouts](https://cloud.githubusercontent.com/assets/15203823/24332140/bacf3a6a-1217-11e7-94b0-b743f8188709.png)  | <i>Hangouts</i> - empregado para reuniões não presenciais pela equipe de desenvolvimento. |
+| ![gitlab](https://cloud.githubusercontent.com/assets/15203823/24332138/bace1108-1217-11e7-9397-33091a01a540.png)    | <i>GitLab</i> - usado para produção dos artefatos e versionamento de código.              |
 
 ### 3.2 Comunicação Interna
 
-<p align="justify">A comunicação interna envolve os membros ligados diretamente ao projeto, ou seja, os desenvolvedores e os gerentes.</p>
+<p align="justify"> &emsp;&emsp; A comunicação interna envolve os membros ligados diretamente ao projeto, ou seja, os desenvolvedores e os gerentes.</p>
 
 #### 3.2.1 Agenda de reuniões
 
 |        Objetivo        | Envolvidos |     Frequência    |           Horário          |          Meio          |
 |:----------------------:|:----------:|:-----------------:|:--------------------------:|:----------------------:|
-| Reunião gerencial      | GPP        | Semanal           | Não tem horário específico | Presencial ou Hangouts |
+| Reunião gerencial      | GPP        | Semanal           | Não tem horário específico | Presencial ou <i>Hangouts</i> |
 | Reunião MDS            | MDS        | Segunda-feira     | 14:00                      | Presencial             |
 | Alinhamento dos grupos | GPP/MDS    | Domingo           | 10:00 - 15:00              | Presencial             |
-| Reunião com o cliente  | Todos      | Quando necessário | Não tem horário específico | Presencial ou Hangouts 
+| Reunião com o cliente  | Todos      | Quando necessário | Não tem horário específico | Presencial ou <i>Hangouts</i> 
 
 ### 3.3 Comunicação Externa
 
-<p align="justify">A comunicação externa envolve os interessados no projeto mesmo que estes não estejam envolvidos diretamente ao projeto. Portanto, vai desde a equipe de gerência (alunos da disciplina de GPP) e desenvolvimento (alunos da disciplina de MDS), cliente (representado pelo Professor Ricardo Fragelli), a Professora Carla Aguiar (ambas disciplinas) e os coaches dos grupos. A tabela a seguir ilustra como é realizado o contato.</p>
+<p align="justify"> &emsp;&emsp; A comunicação externa envolve os interessados no projeto mesmo que estes não estejam envolvidos diretamente ao projeto. Portanto, vai desde a equipe de gerência (alunos da disciplina de GPP) e desenvolvimento (alunos da disciplina de MDS), cliente (representado pelo Professor Ricardo Fragelli), a Professora Carla Aguiar (ambas disciplinas) e os coaches dos grupos. A tabela a seguir ilustra como é realizado o contato.</p>
 
 |         Envolvidos         |                                          Comunicação                                         |
 |:--------------------------:|:--------------------------------------------------------------------------------------------:|
-| Professor Ricardo Fragelli | É feita através do messenger para informações rápidas e via hangouts para reuniões virtuais. |
+| Professor Ricardo Fragelli | É feita através do messenger para informações rápidas e via <i>hangouts</i> para reuniões virtuais. |
 | Professora Carla Aguiar    | Durante as aulas das disciplinas e artefatos produzidos.                                     |
-| Coaches                    | Durante as monitorias das disciplinas.                                                       |
+| <i>Coaches</i>                    | Durante as monitorias das disciplinas.                                                       |
