@@ -38,13 +38,13 @@
 
 ### 3.1 Ferramentas de Comunicação
 
-| Ferramenta |                                      Descrição                                     |
-|:----------:|:----------------------------------------------------------------------------------:|
-|            | Telegram - utilizado para comunicações rápidas entre a equipe de desenvolvimento.  |
-|            | Messenger - utilizado para comunicações rápidas com o cliente.                     |
-|            | Google Drive - usado para compartilhar e armazenar documentos e arquivos.          |
-|            | Hangouts - empregado para reuniões não presenciais pela equipe de desenvolvimento. |
-|            | GitLab - usado para produção dos artefatos e versionamento de código.              |
+|                                                      Ferramenta                                                     |                                      Descrição                                     |
+|:-------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------:|
+| ![telegram](https://cloud.githubusercontent.com/assets/15203823/24332192/b6ac008e-1218-11e7-85db-bc56463a3e76.png) | Telegram - utilizado para comunicações rápidas entre a equipe de desenvolvimento.  |
+| ![messenger](https://cloud.githubusercontent.com/assets/15203823/24332137/bab747e8-1217-11e7-8907-d35bf3c4a320.png) | Messenger - utilizado para comunicações rápidas com o cliente.                     |
+| ![drive](https://cloud.githubusercontent.com/assets/15203823/24332139/bacf03f6-1217-11e7-8e28-d8d9f09d2b45.png)     | Google Drive - usado para compartilhar e armazenar documentos e arquivos.          |
+| ![hangouts](https://cloud.githubusercontent.com/assets/15203823/24332140/bacf3a6a-1217-11e7-94b0-b743f8188709.png)  | Hangouts - empregado para reuniões não presenciais pela equipe de desenvolvimento. |
+| ![gitlab](https://cloud.githubusercontent.com/assets/15203823/24332138/bace1108-1217-11e7-9397-33091a01a540.png)    | GitLab - usado para produção dos artefatos e versionamento de código.              |
 
 ### 3.2 Comunicação Interna
 
