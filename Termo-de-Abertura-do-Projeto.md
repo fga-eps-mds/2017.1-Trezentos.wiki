@@ -92,7 +92,7 @@ O projeto já está sendo implementado em algumas disciplinas e obteve resultado
 
 ## 6. Restrições
 
-<p align="justify">O projeto possui algumas restrições, por conta de segurança, em questão de estrutura arquitetural, deverá ser usado o MVC com a DAO. O ambiente de desenvolvimento esta restrito ao _Android Studio_ por questões de qualidade e produtividade, pois a ferramenta, dentre as passíveis de uso, é a que mais apresenta recursos necessários às características do sistema.</p>
+<p align="justify">O projeto possui uma restrição de construção, por conta de segurança, em questão de estrutura arquitetural, deverá ser usado o MVC com a DAO.</p>
 
 ## 7. Limites do Projeto
 
