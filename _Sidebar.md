@@ -9,7 +9,7 @@
 * :white_check_mark: [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-do-Projeto)
 * :white_check_mark: [Plano de Gerenciamento do Escopo](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Escopo)
   * :white_check_mark: [EAP - Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Estrutura-Anal%C3%ADtica-do-Projeto-(EAP))
-* :white_check_mark: [Plano de Gerenciamento do Cronograma]()
+* :white_check_mark: [Plano de Gerenciamento do Cronograma](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Cronograma)
   * :white_check_mark: [Cronograma do Projeto](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Cronograma-do-Projeto)
 * :ballot_box_with_check: [Plano de Iteração]()
 * :ballot_box_with_check: [Plano de Integração]()
