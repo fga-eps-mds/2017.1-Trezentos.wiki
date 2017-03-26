@@ -44,7 +44,7 @@
 | ![messenger](https://cloud.githubusercontent.com/assets/15203823/24332137/bab747e8-1217-11e7-8907-d35bf3c4a320.png) | <i>Messenger</i> - utilizado para comunicações rápidas com o cliente.                     |
 | ![drive](https://cloud.githubusercontent.com/assets/15203823/24332139/bacf03f6-1217-11e7-8e28-d8d9f09d2b45.png)     | <i>Google Drive</i> - usado para compartilhar e armazenar documentos e arquivos.          |
 | ![hangouts](https://cloud.githubusercontent.com/assets/15203823/24332140/bacf3a6a-1217-11e7-94b0-b743f8188709.png)  | <i>Hangouts</i> - empregado para reuniões não presenciais pela equipe de desenvolvimento. |
-| ![gitlab](https://cloud.githubusercontent.com/assets/15203823/24332138/bace1108-1217-11e7-9397-33091a01a540.png)    | <i>GitLab</i> - usado para produção dos artefatos e versionamento de código.              |
+| ![github](https://cloud.githubusercontent.com/assets/15203823/24335784/2ceab506-125a-11e7-8b5b-313da8168547.png)    | <i>GitHub</i> - usado para produção dos artefatos e versionamento de código.              |
 
 ### 3.2 Comunicação Interna
 
