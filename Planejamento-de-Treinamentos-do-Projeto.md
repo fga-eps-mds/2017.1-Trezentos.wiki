@@ -35,21 +35,21 @@
 ## 1. Introdução
 ### 1.1. Objetivo
 
-<p align="justify">Este documento tem como objetivo auxiliar o planejamento dos treinos necessários à aprendizagem das competências requisitadas para o projeto referenciando todo o reconhecimento e recompensas dados a saída deste modelo de gerenciamento.</p>
+<p align="justify"> &emsp;&emsp; Este documento tem como objetivo auxiliar o planejamento dos treinos necessários à aprendizagem das competências requisitadas para o projeto referenciando todo o reconhecimento e recompensas dados a saída deste modelo de gerenciamento.</p>
 
 ### 1.2. Visão Geral
 
-<p align="justify">O documento tem apenas uma parte principal, as Necessidades de Treinamento onde é descrito o porque do treinamento e cada treino detalhado em tópicos.</p>
+<p align="justify"> &emsp;&emsp; O documento tem apenas uma parte principal, as Necessidades de Treinamento onde é descrito o porque do treinamento e cada treino detalhado em tópicos.</p>
 
 ### 1.3. Referências bibliográficas
 
-* PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
-* Gamification como criar  experiências de aprendizagem engajadoras; um guia completo: do conceito à prática. Disponível em: [Gamification](https://estrategiasdidaticas.files.wordpress.com/2015/08/gamification.pdf). Acesso em 13 de março de 2017
-* Plano Político Pedagógico da Engenharia de Software - UnB. Versão de 2011 com ênfases. Disponível em: [PPP Engenharia de Software](https://fga.unb.br/articles/0000/1608/ppp-esw-engenharia-de-software-versao-2011-com-enfases-.pdf). Acesso em 13 de março de 2017.
+* PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: <i>Project Management Institute</i>, 2013.
+* <i>Gamification</i> como criar  experiências de aprendizagem engajadoras; um guia completo: do conceito à prática. Disponível em: [Gamification](https://estrategiasdidaticas.files.wordpress.com/2015/08/gamification.pdf). Acesso em 13 de março de 2017
+* Plano Político Pedagógico da Engenharia de <i>Software</i> - UnB. Versão de 2011 com ênfases. Disponível em: [PPP Engenharia de Software](https://fga.unb.br/articles/0000/1608/ppp-esw-engenharia-de-software-versao-2011-com-enfases-.pdf). Acesso em 13 de março de 2017.
 
 ## 2. Necessidades de Treinamentos
 
-<p align="justify">Para que um projeto desse escopo siga de acordo com as expectativas dos envolvidos, é de grande importância o nivelamento dos integrantes que possuem atividades conjuntas. No caso, os dois principais focos são tecnologias e metodologia,com isso, foram escolhidos os seguintes tópicos de treinos no formato de Dojos especificados e descritos com base nas [referências bibliográficas](#13-referências-bibliográficas) impostas: </p
+<p align="justify"> &emsp;&emsp; Para que um projeto desse escopo siga de acordo com as expectativas dos envolvidos, é de grande importância o nivelamento dos integrantes que possuem atividades conjuntas. No caso, os dois principais focos são tecnologias e metodologia,com isso, foram escolhidos os seguintes tópicos de treinos no formato de Dojos especificados e descritos com base nas [referências bibliográficas](#13-referências-bibliográficas) impostas: </p
 
 ### 2.1. GIT e Configuração de Ambiente
 
@@ -60,8 +60,8 @@
   * Explicação geral sobre git
   * Comandos básico
   * Criação de repositório
-  * Branchs
-  * Política de commits
+  * <i>Branchs</i>
+  * Política de <i>commits</i>
   * Instalação do ambiente de desenvolvimento e suas dependências
 
 ### 2.2. RUP
@@ -80,15 +80,15 @@
   * Explicação detalhada de cada documento
 
 	
-### 2.4. Java Android
+### 2.4. <i>Java Android</i>
 * **Data:** 14/03
 * **Responsáveis:** Todos os integrantes de gerenciamento
 * **Auxiliares:** Todos os integrantes de gerenciamento
 * **Roteiro:**
   * Pastas e pacotes
   * Ciclo de vida das activities
-  * OnCreate, OnPause, OnResume
-  * Intent
+  * <i>OnCreate, OnPause, OnResume</i>
+  * <i>Intent</i>
   * XML
   * Exercícios práticos
 	
