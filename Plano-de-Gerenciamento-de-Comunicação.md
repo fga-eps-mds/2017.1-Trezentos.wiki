@@ -1,0 +1,70 @@
+## Histórico de Revisão
+
+|    Data    | Versão |        Descrição        |       Autor       |
+|:----------:|:------:|:-----------------------:|:-----------------:|
+| 25/03/2017 |   1.0  |   Estrutura de Tópicos  |    Cecilia Dib    |
+| 25/03/2017 |   1.1  |     Tópicos 1, 2 e 3    |    Cecilia Dib    |
+| 26/03/2017 |   1.2  |   Revisão do Documento  |   Elmar Roberto   |
+
+----
+
+## Índice
+
+[1. Objetivo](#1-objetivo)
+
+[2. Introdução](#2-introdução)
+
+[3. Comunicação](#3-comunicação)
+
+[3.1 Ferramentas de Comunicação](#31-ferramentas-de-comunicação)
+
+[3.2 Comunicação Interna](#32-comunicação-interna)
+
+[3.2.1 Agenda de reuniões](#321-agenda-de-reuniões)
+
+[3.3 Comunicação Externa](#33-comunicação-externa)
+
+----
+
+## 1. Objetivo
+
+<p align="justify">O objetivo deste documento é definir os meios de comunicação utilizados entre as partes envolvidas no projeto Trezentos.</p>
+
+## 2. Introdução
+
+<p align="justify">De acordo com o PMBOK, o gerenciamento das comunicações do projeto inclui os processos responsáveis por assegurar que as informações do projeto sejam planejadas, coletadas, criadas, distribuídas, armazenadas, recuperadas, gerenciadas, controladas, monitoradas e finalmente dispostas de maneira oportuna e apropriada. Os gerentes do projeto se comunicam com os membros da equipe e com as partes interessadas do projeto, tanto interna quanto externas à organização. Essa comunicação influencia diretamente na execução e no resultado do processo.</p>
+
+## 3. Comunicação
+
+### 3.1 Ferramentas de Comunicação
+
+| Ferramenta |                                      Descrição                                     |
+|:----------:|:----------------------------------------------------------------------------------:|
+|            | Telegram - utilizado para comunicações rápidas entre a equipe de desenvolvimento.  |
+|            | Messenger - utilizado para comunicações rápidas com o cliente.                     |
+|            | Google Drive - usado para compartilhar e armazenar documentos e arquivos.          |
+|            | Hangouts - empregado para reuniões não presenciais pela equipe de desenvolvimento. |
+|            | GitLab - usado para produção dos artefatos e versionamento de código.              |
+
+### 3.2 Comunicação Interna
+
+<p align="justify">A comunicação interna envolve os membros ligados diretamente ao projeto, ou seja, os desenvolvedores e os gerentes.</p>
+
+#### 3.2.1 Agenda de reuniões
+
+|        Objetivo        | Envolvidos |     Frequência    |           Horário          |          Meio          |
+|:----------------------:|:----------:|:-----------------:|:--------------------------:|:----------------------:|
+| Reunião gerencial      | GPP        | Semanal           | Não tem horário específico | Presencial ou Hangouts |
+| Reunião MDS            | MDS        | Segunda-feira     | 14:00                      | Presencial             |
+| Alinhamento dos grupos | GPP/MDS    | Domingo           | 10:00 - 15:00              | Presencial             |
+| Reunião com o cliente  | Todos      | Quando necessário | Não tem horário específico | Presencial ou Hangouts 
+
+### 3.3 Comunicação Externa
+
+<p align="justify">A comunicação externa envolve os interessados no projeto mesmo que estes não estejam envolvidos diretamente ao projeto. Portanto, vai desde a equipe de gerência (alunos da disciplina de GPP) e desenvolvimento (alunos da disciplina de MDS), cliente (representado pelo Professor Ricardo Fragelli), a Professora Carla Aguiar (ambas disciplinas) e os coaches dos grupos. A tabela a seguir ilustra como é realizado o contato.</p>
+
+|         Envolvidos         |                                          Comunicação                                         |
+|:--------------------------:|:--------------------------------------------------------------------------------------------:|
+| Professor Ricardo Fragelli | É feita através do messenger para informações rápidas e via hangouts para reuniões virtuais. |
+| Professora Carla Aguiar    | Durante as aulas das disciplinas e artefatos produzidos.                                     |
+| Coaches                    | Durante as monitorias das disciplinas.                                                       |
