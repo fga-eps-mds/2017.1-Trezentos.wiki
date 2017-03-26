@@ -17,15 +17,17 @@
   * :ballot_box_with_check: [Registro das Aquisições]()
 * :white_check_mark: [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
   * :white_check_mark: [Reuniões]()
+* :ballot_box_with_check: [Plano de Gerenciamento dos Requisitos]()
 * :ballot_box_with_check: [Plano de Gerenciamento dos Riscos]()
   * :ballot_box_with_check: [Registro de riscos]()
 * :ballot_box_with_check: [Plano de Gerenciamento de Recursos Humanos]()
   * :white_check_mark: [Planejamento de Treinamentos do Projeto](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Planejamento-de-Treinamentos-do-Projeto)
-* :ballot_box_with_check: [Plano de Gerenciamento de Configuração e Mudanças]()
+* :ballot_box_with_check: [Plano de Gerenciamento de Configuração de Software]()
 * :ballot_box_with_check: [Plano de Gerenciamento da Qualidade]()
   * :ballot_box_with_check: [Relatório de Métricas]()
 * :ballot_box_with_check: [Plano de Gerenciamento dos Custos]()
   * :ballot_box_with_check: [Registro de Custos]()
+* :ballot_box_with_check: [Plano de Melhoria de Processos]()
 
 ## Artefatos de Desenvolvimento
 
