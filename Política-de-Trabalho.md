@@ -44,7 +44,7 @@ Os nomes das branches de caso de uso devem segui o seguinte padrão: ```UCID-Nom
 
 A mensagem do commit deve ser escrita em inglês e deve respeitar o seguinte padrão:
 
-```
+```Shell
 [FEATURE] Relevat message
 ```
 
