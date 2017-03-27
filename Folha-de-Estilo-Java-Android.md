@@ -95,10 +95,10 @@
 ``` Java
 
     //exemplo bom
-    private int MINIMUM;
+    private static int MINIMUM_PASSWORD_HEIGHT = 6;
 
     //exemplo ruim
-    private int USERSTATUS;
+    private static int MINIMUMPASSWORDHEIGHT = 6;
 
 ```
 
@@ -107,10 +107,10 @@
 ``` Java
 
     //exemplo bom
-    private String urlQuery;
+    private String urlPostSaveStudent = https://trezentos-api.herokuapp.com/api/student/save;
 
     //exemplo ruim
-    private String URLQuery;
+    private String URLPostSaveStudent = https://trezentos-api.herokuapp.com/api/student/save;
 
 ```
 
@@ -123,15 +123,14 @@
 ``` Java
     
     //exemplo bom
-    public Integer getEvaluation(){
-        return evaluation;
+    public String getStudentName(){
+        return studentName;
     }
 
     //exemplo ruim
-    public Integer getEvaluation(){
-    return evaluation;
+    public String getStudentName(){
+    return studentName;
     }
-
 ```
 
 **2.2.** Usar uma linha em branco para separar grupos lógicos.
@@ -171,16 +170,42 @@
 ``` Java
 
     //exemplo bom
-    if(userEvaluationInDataBase == null){
-            query = "INSERT INTO evaluate_user(grade, idUser, idUserEvaluated) VALUES (" +
-                    "\"" + evaluation.getUserRating() + "\"," +
-                    "\"" + evaluation.getIdUserLoggedIn() + "\"," +
-                    "\"" + evaluation.getIdUserEvaluated() + "\")";
-        }  
+    public String convertStudentToJson(Student studentToSave) {
+        JSONStringer studentJson = new JSONStringer();
+        try {
+            studentJson.object()
+               .key("id").value(studentToSave.getId())
+               .key("name").value(studentToSave.getName())
+               .key("institution").value(studentToSave.getInstitution())
+               .key("rate").value(studentToSave.getRate())
+               .key("group").value(studentToSave.getGroup())
+               .key("class").value(studentToSave.getClass())
+               .key("photoPath").value(studentToSave.getPhotoPath())
+               .endObject();
+        } catch (JSONException e) {
+            e.printStackTrace();
+        }
+        return studentJson.toString();
+    }
 
     //exemplo ruim
-    if(userEvaluationInDataBase == null){
-            query = "INSERT INTO evaluate_user(grade, idUser, idUserEvaluated) VALUES (" \"" + evaluation.getUserRating() + "\","\"" + evaluation.getIdUserLoggedIn() + "\"," ,"\"" evaluation.getIdUserEvaluated() + "\")";
+    public String convertStudentToJson(Student studentToSave) {
+        JSONStringer studentJson = new JSONStringer();
+        try {
+            studentJson.object()
+                .key("id").value(studentToSave.getId())
+                .key("name").value(studentToSave.getName())
+                .key("institution").value(studentToSave.getInstitution())
+                .key("rate").value(studentToSave.getRate())
+                .key("group").value(studentToSave.getGroup())
+                .key("class").value(studentToSave.getClass())
+                .key("photoPath").value(studentToSave.getPhotoPath())
+                .endObject();
+        } catch (JSONException e) {
+            e.printStackTrace();
+        }
+        return studentJson.toString();
+    }
 
 ```
 
@@ -189,14 +214,14 @@
 ``` Java
 
     //exemplo bom
-    public Vector<String> getCategory(){
-        return category;
+    public List<Group> getClassGroups(){
+        return groups;
     }
 
     //exemplo ruim
-    public Vector<String> getCategory()
+    public List<Group> getClassGroups()
     {
-        return category;
+        return groups;
     }
 
 ```
@@ -206,12 +231,12 @@
 ``` Java
     
     //exemplo bom
-    private void setIdOwner(int idOwner){
+    private void setClassIdOwner(int idOwner){
         this.idOwner = idOwner;
     }
 
     //exemplo ruim
-    private void setIdOwner(int idOwner){
+    private void setClassIdOwner(int idOwner){
         this.idOwner=idOwner;
     }
 
@@ -222,13 +247,13 @@
 ``` Java
 
     //exemplo bom
-    private void setPrice(Integer price){
-        this.price=price;
+    private void setRate(Integer rate){
+        this.rate = rate;
     }
 
     //exemplo ruim
-    private void setPrice  ( Integer price ) {
-        this.price = price;
+    private void setRate  ( Integer rate ) {
+        this.rate = rate;
     }
 
 ``` 
@@ -238,39 +263,26 @@
 ``` Java
 
     //exemplo bom
-    for(int i = 0; i < placesDataSize; i++){
-
-               ...
-
-                Place aux = new Place(idPlace,placeName, placeEvaluate, placeLongitude,
-                        placeLatitude, placeOperationTime, placeDescription, placeAddress,
-                        placePhone);
-
-                int placesArrayListSize = places.size();
-
-                places.add(aux);
-
-                assert places.size() == placesArrayListSize + 1;
-                assert places.get(placesArrayListSize) == aux;
-     }
-
-    //exemplo ruim
-    for(int i=0;i<placesDataSize;i++){
-
-               ...
-
-                Place aux = new Place(idPlace,placeName, placeEvaluate, placeLongitude,
-                        placeLatitude, placeOperationTime, placeDescription, placeAddress,
-                        placePhone);
-
-                int placesArrayListSize = places.size();
-
-                places.add(aux);
-
-                assert places.size() == placesArrayListSize + 1;
-                assert places.get(placesArrayListSize) == aux;
+    for(i = 0; i < students.size(); i++){
+        for(int j = 0; j < students.size() - 1; j++){
+            if(student.get(j) > student.get(j + 1)){
+	        Student auxiliarStudent = student.get(j);
+                students.set(j, students.get(j+1));
+		students.set(j+1, auxiliarStudent);
+	    }
+	}
     }
 
+    //exemplo ruim
+    for(i = 0;i < students.size();i++){
+        for(int j = 0; j < students.size() - 1; j++){
+            if(student.get(j) > student.get(j + 1)){
+	        Student auxiliarStudent = student.get(j);
+                students.set(j, students.get(j+1));
+		students.set(j+1, auxiliarStudent);
+	    }
+	}
+    }
 ```
 **2.8.** Não deve haver espaços depois do nome do método e depois de `for`, `if`, `else if` e `switch`.
 
@@ -327,35 +339,21 @@
 
 ```
 
-**3.2.** Os comentários devem começar com letra maiúscula.
+**3.2.** Os comentários devem ser escritos na mesma linguagem do código.
+
+**3.3.** Sempre deve ser usado `//` para comentários de uma linha e nunca  `/*` ... `*/`.
 
 ``` Java
-    
+
     //exemplo bom
-    //Saves the user evaluation set at database
-    UserEvaluationDAO userEvaluationDAO = new UserEvaluationDAO(getActivity());
+    //File: ClassHelper.java
+    //Purpose: Contains methods to help class' management
 
     //exemplo ruim
-    //saves the user evaluation set at database
-    UserEvaluationDAO userEvaluationDAO = new UserEvaluationDAO(getActivity());
-
-```
-
-**3.3.** Os comentários devem ser escritos na mesma linguagem do código.
-
-**3.4.** Deve ser usado `//` para comentários de uma linha e `/*` ... `*/` para comentários com mais de uma linha.
-
-``` Java
-    
-    //exemplo bom
     /**
-    * File: ShowTop5Ranking.java
-    * Purpose: Show the five places with better evaluation
+    * File: ClassHelper.java
+    * Purpose: Contains methods to help class' management
     */
-
-    //exemplo ruim
-    //File: ShowTop5Ranking.java
-    //Purpose: Show the five places with better evaluation
 ```
 
 **3.5.** Deve ser colocado @Override antes de todos métodos sobrescritos.
@@ -395,13 +393,21 @@
 ``` Java
     
     //exemplo bom
-    public JSONObject searchUserEvaluation(int userEvaluatedtId, int userId){
-
-        final String QUERY = "SELECT * FROM evaluate_user WHERE idUser = \"" + userId
-                + "\" AND idUserEvaluated = " + userEvaluatedtId;
-
-        JSONObject userEvaluation = executeConsult(QUERY);
-
-        return userEvaluation;
+    public String convertStudentToJson(Student studentToSave) {
+        JSONStringer studentJson = new JSONStringer();
+        try {
+            studentJson.object()
+               .key("id").value(studentToSave.getId())
+               .key("name").value(studentToSave.getName())
+               .key("institution").value(studentToSave.getInstitution())
+               .key("rate").value(studentToSave.getRate())
+               .key("group").value(studentToSave.getGroup())
+               .key("class").value(studentToSave.getClass())
+               .key("photoPath").value(studentToSave.getPhotoPath())
+               .endObject();
+        } catch (JSONException e) {
+            e.printStackTrace();
+        }
+        return studentJson.toString();
     }
 ```
