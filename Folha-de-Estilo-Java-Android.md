@@ -165,7 +165,7 @@
 
 ```
 
-**2.3.** Linhas devem possuir no máximo 100 caracteres.
+**2.3.** Linhas devem possuir no máximo 80 caracteres.
 
 ``` Java
 
