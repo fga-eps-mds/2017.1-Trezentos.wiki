@@ -72,3 +72,50 @@
     android:id="@+id/login_button"
     android:text="@string/login"/></Button>
 ```
+
+#### 4. Tamanho da linha
+
+**4.1** A linha deve ter no máximo 80 caractéres
+
+```XML
+<!--exemplo bom-->
+<Button
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:id="@+id/login_button"
+    android:text="@string/login"/>
+
+<!--exemplo ruim-->
+<Button    android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/login_button" android:text="@string/login"/></Button>
+```
+
+#### 5. Menu
+
+**5.1** Os menus devem possuir um arquivo .xml um diretório separado para menu
+```XML
+<!--exemplo bom-->
+
+<!--activity_main.xml-->
+<android.support.design.widget.BottomNavigationView
+     android:id="@+id/bottom_navigation"
+     android:layout_width="match_parent"
+     android:layout_height="wrap_content"
+     android:layout_alignParentBottom="true"
+     app:menu="@menu/menu_bottom_navigation" />
+
+<!--menu_bottom_navigation.xml-->
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_favorites"
+        android:enabled="true"
+        android:icon="@drawable/ic_favorite_white_24dp"
+        android:title="@string/text_favorites"/>
+    <item
+        android:id="@+id/action_schedules"
+        android:enabled="true"
+        android:icon="@drawable/ic_access_time_white_24dp"
+        android:title="@string/text_schedules"/>
+</menu>
+```
