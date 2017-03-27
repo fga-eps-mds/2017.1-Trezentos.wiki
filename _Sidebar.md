@@ -2,7 +2,7 @@
 
 * :ballot_box_with_check: [Folha de Estilo]()
 * :white_check_mark: [Atas de Reunião](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Atas-de-Reuni%C3%A3o)
-* :ballot_box_with_check: [Política de Trabalho]()
+* :white_check_mark: [Política de Trabalho](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Pol%C3%ADtica-de-Trabalho)
 * :ballot_box_with_check: [Rastreabilidade dos Requisitos]()
 
 ### Gerenciamento do Projeto
