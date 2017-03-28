@@ -16,13 +16,13 @@
 
 [3. Comunicação](#3-comunicação)
 
-[3.1 Ferramentas de Comunicação](#31-ferramentas-de-comunicação)
+ >[3.1 Ferramentas de Comunicação](#31-ferramentas-de-comunicação)
 
-[3.2 Comunicação Interna](#32-comunicação-interna)
+ >[3.2 Comunicação Interna](#32-comunicação-interna)
 
-[3.2.1 Agenda de reuniões](#321-agenda-de-reuniões)
+ >>[3.2.1 Agenda de reuniões](#321-agenda-de-reuniões)
 
-[3.3 Comunicação Externa](#33-comunicação-externa)
+ >[3.3 Comunicação Externa](#33-comunicação-externa)
 
 ----
 
