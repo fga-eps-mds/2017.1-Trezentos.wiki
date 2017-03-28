@@ -27,6 +27,8 @@
 
 [7. Cronograma](#7-cronograma)
 
+[7. Referências](#7-referencias)
+
 ----
 
 ## 1. Introdução
