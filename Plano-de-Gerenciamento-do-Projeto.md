@@ -8,7 +8,8 @@
 | 20/03/2017 |   1.3  |       Tópicos 4, 5 e 8        |              Maria Carolina               |
 | 20/03/2017 |   1.4  |        Tópicos 11 e 12        |                Cecilia Dib                |
 | 20/03/2017 |   1.5  |           Tópico 9            |                Júlio César                |
-| 20/03/2017 |   1.6  | Revisão do documento e elaboração da matriz de rastreabilidade        |                   Todos                   |
+| 20/03/2017 |   1.6  | Elaboração da matriz de rastreabilidade        |                   Todos                   |
+| 28/03/2017 |   2.0  | Revisão do documento        |             Cecilia Dib                  |
 
 ----
 
@@ -16,21 +17,21 @@
 
 [1. Introdução](#1-introdução)
 
-[1.1 Finalidade](#11-finalidade)
+ >[1.1 Finalidade](#11-finalidade)
 
-[1.2 Definições, Acrônimos e Abreviações](#12-definições-acrônimos-e-abreviações)
+ >[1.2 Definições, Acrônimos e Abreviações](#12-definições-acrônimos-e-abreviações)
 
-[1.3 Referências](#13-referências)
+ >[1.3 Referências](#13-referências)
 
-[1.4 Visão Geral](#14-visão-geral)
+ >[1.4 Visão Geral](#14-visão-geral)
 
 [2. Escopo do projeto](#2-escopo-do-projeto)
 
 [3. Ciclo de Vida do Projeto](#3-ciclo-de-vida-do-projeto)
 
-[3.1 Ciclo Preditivo](#31-ciclo-preditivo)
+ >[3.1 Ciclo Preditivo](#31-ciclo-preditivo)
 
-[3.2 Ciclo Adaptativo](#32-ciclo-adaptativo)
+ >[3.2 Ciclo Adaptativo](#32-ciclo-adaptativo)
 
 [4. Adequação do Modelo Proposto pelo Pmbok](#4-adequação-do-modelo-proposto-pelo-pmbok)
 
@@ -90,25 +91,25 @@
 
 <p align="justify"> &emsp;&emsp; O acordo do projeto é que se construa uma aplicação mobile, usando do RUP, XP, <i>Scrum</i> e <i>Kanban</i>, para o apoio à utilização da metodologia Trezentos. O aplicativo será desenvolvido de forma nativa para o sistema <i>Android</i> facilitando o acesso para interessados na ideia, o <i>Java</i> é a linguagem padrão para desenvolvimento e o acesso e gerenciamento ao banco será feito com base na linguagem SQL.</p>
 
-<p align="justify"> &emsp;&emsp; Todas as definições mais aprofundadas de gestão e acordos técnicos referentes ao escopo do projeto estão definidos do Plano de Gerenciamento de Projeto. As definições de tarefas estão listadas na Estrutura Analítica do Projeto (EAP) onde as informações completas e explicativas estão incorporadas no Dicionário da EAP. </p>
+<p align="justify"> &emsp;&emsp; Todas as definições mais aprofundadas de gestão e acordos técnicos referentes ao escopo do projeto estão definidos do [Plano de Gerenciamento do Escopo](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Escopo). As definições de tarefas estão listadas na Estrutura Analítica do Projeto ([EAP](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Estrutura-Anal%C3%ADtica-do-Projeto-(EAP))) onde as informações completas e explicativas estão incorporadas no Dicionário da EAP. </p>
 
 ## 3. Ciclo de Vida do Projeto
 
-<p align="justify"> &emsp;&emsp; A definição do ciclo de vida de um projeto é a parte crucial para que se tenha a configuração total da organização, pois tudo depende de como as atividades são distribuídas, entendidas e adaptadas. No caso deste contexto, por questões didáticas, já se é definido a mescla dos ciclos de vida preditivo e adaptativo, onde o primeiro será usado na primeira metade do tempo de trabalho e a segunda no resto. Mesmo havendo esta predefinição de uso, cada um possui seu embasamento literário teórico que traz características fundamentais de apoio suficientemente adaptáveis ao tipo de projeto. Nos tópicos abaixo são justificadas as afirmações.</p>
+<p align="justify"> &emsp;&emsp; A definição do ciclo de vida de um projeto é a parte crucial para que se tenha a configuração total da organização, pois tudo depende de como as atividades são distribuídas, entendidas e adaptadas. No caso deste contexto, por questões didáticas, já se é definido a mescla dos ciclos de vida preditivo e adaptativo, onde o primeiro será usado na primeira metade do tempo de trabalho e o segunda no resto. Mesmo havendo esta predefinição de uso, cada um possui seu embasamento literário teórico que traz características fundamentais de apoio suficientemente adaptáveis ao tipo de projeto. Nos tópicos abaixo são justificadas as afirmações.</p>
 
 ### 3.1 Ciclo Preditivo
 
 <p align="justify"> &emsp;&emsp; Tomando como base as restrições e necessidades dadas pela patrocinadora do projeto, onde uma das principais características é o rápido fechamento da fase de iniciação, o entendimento do contexto e das necessidades são pontos que devem ser finalizados o mais rápido possível para que se elabore o escopo do projeto o quanto antes, então como MENDES(2016) referenciou baseando-se no PMBOK, “neste ciclo, no início do projeto a equipe de projetos se concentra em definir o escopo do projeto e do produto a ser gerado em curto prazo, depois desenvolve um plano de entrega do produto, e então segue as fases necessárias para a execução do plano. As mudanças, neste caso, são rigorosamente gerenciadas e exigem o re-planejamento do escopo e o aceite formal”, características que se encaixam perfeitamente nas necessidades do contexto atual, não apenas pelo tempo, mas também pela gerência de mudanças.</p>
 
-<p align="justify"> &emsp;&emsp; Agora encaixando as ideias do RUP, ele sendo dividido em quatro fases, Iniciação, Elaboração, Construção e Transição, o tempo determinado para o uso desta metodologia se adapta perfeitamente as duas primeiras fases, Iniciação, onde entra as primeiras propostas citadas do ciclo de vida preditivo, e Elaboração, fase de forte documentação, planejamento e entrega de casos de uso apenas para validação do escopo. Outro ponto importante é referenciado por PRESSMAN(2011) “O processo Unificado reconhece a importância da comunicação com o cliente e enfatiza o papel da arquitetura de <i>software</i>”.</p>
+<p align="justify"> &emsp;&emsp; Agora encaixando as ideias do RUP, ele sendo dividido em quatro fases, Iniciação, Elaboração, Construção e Transição, o tempo determinado para o uso desta metodologia se adapta perfeitamente as duas primeiras fases, Iniciação, onde entram as primeiras propostas citadas do ciclo de vida preditivo, e Elaboração, fase de forte documentação, planejamento e entrega de casos de uso apenas para validação do escopo. Outro ponto importante é referenciado por PRESSMAN(2011) “O processo Unificado reconhece a importância da comunicação com o cliente e enfatiza o papel da arquitetura de <i>software</i>”.</p>
 
 ### 3.2 Ciclo Adaptativo
 
-<p align="justify"> &emsp;&emsp; Utilizando novamente as referências de MENDES(2016) sobre ciclo adaptativo e PRESSMAN(2011) sobre metodologia ágil, é definido que este ciclo atende corretamente as necessidades da segunda fase de projeto, se adequa ao alto nível de mudanças, envolvimento contínuo das partes interessadas, iterações muito mais rápidas e requisitos de difícil definição. Outras justificativas para esse uso, podem ser baseadas nas definições de manifesto ágil dadas por (BECK et al, 2001), responder a mudanças é mais importantes que seguir um plano; indivíduos e interações é mais importantes que processos e ferramentas; colaboração com o cliente é mais importantes que negociação de contratos; software em funcionamento é mais importantes que documentação abrangente. Um risco alto que deve ser citado é a necessidades de rápida adaptação de um ciclo para o outro.</p>
+<p align="justify"> &emsp;&emsp; Utilizando novamente as referências de MENDES(2016) sobre ciclo adaptativo e PRESSMAN(2011) sobre metodologia ágil, é definido que este ciclo atende corretamente as necessidades da segunda fase de projeto, se adequa ao alto nível de mudanças, envolvimento contínuo das partes interessadas, iterações muito mais rápidas e requisitos de difícil definição. Outras justificativas para esse uso, podem ser baseadas nas definições de manifesto ágil dadas por (BECK et al, 2001), responder a mudanças é mais importantes que seguir um plano; indivíduos e interações é mais importantes que processos e ferramentas; colaboração com o cliente é mais importantes que negociação de contratos; software em funcionamento é mais importantes que documentação abrangente. Um risco alto que deve ser citado é a necessidade de rápida adaptação de um ciclo para o outro.</p>
 
 ## 4. Adequação do Modelo Proposto pelo PMBOK
 
-<p align="justify"> &emsp;&emsp; Em grande parte o proposto pelo PMBOK será seguido em nosso projeto. A iniciação possuí uma fase curta pois o grupo foi bem definido no início da matéria, evitando o atraso relacionado à organização e formação de grupos que geralmente ocorre na disciplina.</p>
+<p align="justify"> &emsp;&emsp; Em grande parte, o modelo proposto pelo PMBOK será seguido em nosso projeto. A iniciação possui uma fase curta pois o grupo foi bem definido no início da matéria, evitando o atraso relacionado à organização e formação de grupos que geralmente ocorre na disciplina.</p>
 
 <p align="justify"> &emsp;&emsp; Nas fases de Execução e Monitoramento e Controle muitos procedimentos acontecem em paralelo devido ao fato de que o tempo é curto para um grande número de atividades. E observa-se que as Reuniões entram em mais de um processo e são de extrema importância para andamento e monitoramento do projeto.</p>
 
@@ -128,11 +129,11 @@ Para acesso detalhado da [Matriz de Responsabilidade](https://docs.google.com/sp
 
 ## 6. Linha de Base do Cronograma
 
-<p align="justify"> &emsp;&emsp; Na necessidade de haver um documento que controle as atividades de forma cronológica para que as entregas sejam feitas sem atraso, tomou-se como atividade a elaboração de um Cronograma, onde o mesmo foi avaliado e acompanhado pelos membros da equipe. O documento está em acordo com as fases de projeto das duas metodologias adotadas, tradicional e adaptativa, e organizado de forma que acompanhe e integre os dois times de projeto, MDS e GPP, então esta base se encaixa bem como apoio no controle de atividades e mudanças de todo o projeto.</p>
+<p align="justify"> &emsp;&emsp; Na necessidade de haver um documento que controle as atividades de forma cronológica para que as entregas sejam feitas sem atraso, tomou-se como atividade a elaboração de um [Cronograma](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Cronograma-do-Projeto), onde o mesmo foi avaliado e acompanhado pelos membros da equipe. O documento está em acordo com as fases de projeto das duas metodologias adotadas, tradicional e adaptativa, e organizado de forma que acompanhe e integre os dois times de projeto, MDS e GPP, então esta base se encaixa bem como apoio no controle de atividades e mudanças de todo o projeto.</p>
 
 ## 7. Linha de Base de Comunicação
 
-<p align="justify"> &emsp;&emsp; É de suma importância haver alta qualidade nessa gestão, pois esta área é a que mais influencia no bom compreendimento das necessidades das partes envolvidas, para assim, descrever requisitos condizentes com o contexto, no tomada de decisão de atividades críticas e progressos. O detalhamento da gestão se encontra no Plano de Gerenciamento das Comunicações com auxílio estratégico da Matriz de Comunicação.</p>
+<p align="justify"> &emsp;&emsp; É de suma importância haver alta qualidade nessa gestão, pois esta área é a que mais influencia no bom compreendimento das necessidades das partes envolvidas, para assim, descrever requisitos condizentes com o contexto, na tomada de decisão de atividades críticas e progressos. O detalhamento da gestão se encontra no [Plano de Gerenciamento da Comunicação](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o) com auxílio estratégico da Matriz de Comunicação.</p>
 
 ## 8. Manutenção da Integridade das Linhas de Base
 
@@ -142,12 +143,7 @@ Para acesso detalhado da [Matriz de Responsabilidade](https://docs.google.com/sp
 
 ## 9. Como será medido o Progresso do Projeto
 
-<p align="justify"> &emsp;&emsp; Medir o progresso do projeto é a tarefa que mais influência no controle de produtividade em relação a custo e prazo, por isso, está definido que essa medição se dará através do Gerenciamento do valor agregado e de seus indicadores de prazo e custo (SPI e CPI). A tabela abaixo ajudará na avaliação e análise dos indicadores em conjunto com os semáforos para indicar o progresso do projeto.</p>
-
-| Indicador |          Verde         |           Amarelo          |        Vermelho       |
-|:---------:|:----------------------:|:--------------------------:|:---------------------:|
-|   SPI     |         >= 1.0         |        >= 0.9 < 1.0        |          < 0.9        |
-|   CPI     |         >= 1.0         |        >= 0.9 < 1.0        |          < 0.9        |
+<p align="justify"> &emsp;&emsp; Medir o progresso do projeto é a tarefa que mais influência no controle de produtividade em relação a custo e prazo, por isso, está definido que essa medição se dará através do Gerenciamento do valor agregado e de seus indicadores de prazo e custo (SPI e CPI). 
 
 <p align="justify"> &emsp;&emsp; Ao término da fase de iniciação, ou seja, a finalização do planejamento geral, será feito o acompanhamento semanal entre o planejado, dados salvos da primeira fase, com o realizado. Os cálculos dos indicadores, definições gerais, acompanhamentos de dados e visualização de informações mais detalhadas, estão contidas no Plano de Gerenciamento de Custo.</p>
 
@@ -201,9 +197,12 @@ As descrições mais detalhadas serão encontradas no Plano de Gerenciamento de 
 
 <p align="justify"> &emsp;&emsp; No gerenciamento de projetos, é de suma importância definir e controlar o escopo do projeto de maneira apropriada. Geralmente, as mudanças no escopo são adequadas ainda durante a fase de iniciação do ciclo de vida do projeto. Quando implementadas após o fechamento de escopo, o impacto no custo e cronograma será relativamente maior, portanto, é importante que as necessidades e requisitos sejam definidos fielmente antes da mudanças de fase.</p>
 
-<p align="justify"> &emsp;&emsp; Em caso de exigência na mudança do escopo, é necessário analisar. tomando como base as ferramentas e técnicas da gerência de riscos, todos os efeitos causados pela mesma no projeto e garantir que o requerente assine e se responsabilize por escrito por essas mudanças. Deste modo, as mudanças deverão ser solicitadas através do formulário presente no Plano de Gerenciamento do Escopo e entregues aos gerentes do projeto, estes farão sua avaliação e encaminharão para aprovação do patrocinador do projeto. Em casos de mudanças nas funcionalidades propostas, deve-se obter a aprovação do <i>stakeholder</i> também. Deverão ser registradas todas as mudanças, além da sua avaliação e priorização. Todas as solicitações serão armazenadas, mesmo que sejam rejeitadas.</p>
+<p align="justify"> &emsp;&emsp; Em caso de exigência na mudança do escopo, é necessário analisar, tomando como base as ferramentas e técnicas da gerência de riscos, todos os efeitos causados pela mesma no projeto e garantir que o requerente assine e se responsabilize por escrito por essas mudanças. Deste modo, as mudanças deverão ser solicitadas através do formulário presente no [Plano de Gerenciamento do Escopo](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Escopo) e entregues aos gerentes do projeto, estes farão sua avaliação e encaminharão para aprovação do patrocinador do projeto. Em casos de mudanças nas funcionalidades propostas, deve-se obter a aprovação do <i>stakeholder</i> também. Deverão ser registradas todas as mudanças, além da sua avaliação e priorização. Todas as solicitações serão armazenadas, mesmo que sejam rejeitadas.</p>
 
 Basicamente, a gestão da mudança de escopo seguirá os seguintes passos:
+
+![untitled diagram](https://cloud.githubusercontent.com/assets/15203823/24430837/0bc539b4-13ef-11e7-9232-a5e3529836b4.png)
+
 * Registro das solicitações de mudança;
 * Análises necessárias destas solicitações;
 * Garantir o fluxo de informações relativo às mudanças;
