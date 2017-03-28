@@ -51,8 +51,6 @@ Manutenção da EAP
 
 EAP. Este artefato pode ser visualizado com mais detalhes [aqui](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Estrutura-Anal%C3%ADtica-do-Projeto-(EAP)) 
 
-![eap](https://cloud.githubusercontent.com/assets/15203823/24431947/4c7babd6-13f5-11e7-89ac-6a6c8ba3581b.png)
-
 ## 4. Processo de aceitação formal das entregas
 
 <p align="justify"> &emsp;&emsp; Para que as entregas sejam devidamente aceitas, o seguinte processo deve ser seguido: Primeiramente as entregas devem ter seu desenvolvimento concluído conforme definido no <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Cronograma-do-Projeto">Cronograma do Projeto</a>. Feito isso, a equipe de gerência deve validar a entrega e em seguida validar juntamente com o cliente para plena aceitação dos requisitos e com os <i>coaches</i> para devido cumprimento da metodologia. O processo de aceitação formal das entregas pode ser visualizado na imagem abaixo.</p>
