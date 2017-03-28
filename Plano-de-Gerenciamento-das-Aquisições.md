@@ -28,7 +28,6 @@
 
 ## 2. Produtos, serviços ou resultados que serão adquiridos externamente à organização executora
 
-<p align="justify"> &emsp;&emsp; </p>
 |  Item |  Valor unitário |  Quantidade | Justificativa da necessidade  | Fornecedores potenciais  |  Orçamento |
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | Plano de Internet Banda Larga  | R$ 84,90  |  12 | Necessário para pesquisa e integração da equipe e aplicação  |  NET e GVT |  R$ 4.075,20 |
