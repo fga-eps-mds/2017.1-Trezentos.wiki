@@ -24,6 +24,8 @@
 
  >[3.3 Comunicação Externa](#33-comunicação-externa)
 
+[4. Referências](#4-referencias)
+
 ----
 
 ## 1. Objetivo
@@ -67,3 +69,6 @@
 | Professor Ricardo Fragelli | É feita através do messenger para informações rápidas e via <i>hangouts</i> para reuniões virtuais. |
 | Professora Carla Aguiar    | Durante as aulas das disciplinas e artefatos produzidos.                                     |
 | <i>Coaches</i>                    | Durante as monitorias das disciplinas.                                                       |
+
+## 4. Referências
+<p align="justify">PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013. </p>
