@@ -13,9 +13,9 @@
 
 [2. Modelo para desenvolvimento do Cronograma do Projeto](#2-Modelo-para-desenvolvimento-do-cronograma-do-projeto)
 
-[2.1 Detalhamento das atividades do processo](#21-detalhamento-das-atividades-do-processo)
+ >[2.1 Detalhamento das atividades do processo](#21-detalhamento-das-atividades-do-processo)
 
-[2.2 Ferramenta](#22-ferramenta)
+ >[2.2 Ferramenta](#22-ferramenta)
 
 [3. Nível de precisão necessário e unidades de medidas que serão utilizadas](#3-nível-de-precisão-necessário-e-unidades-de-medidas-que-serão-utilizadas)
 
