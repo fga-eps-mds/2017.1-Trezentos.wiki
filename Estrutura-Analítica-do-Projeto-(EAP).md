@@ -1,1 +1,1 @@
-![eap](https://cloud.githubusercontent.com/assets/8144779/24317059/a4a1a930-10d2-11e7-9a94-0f71d3e8b129.png)
+![eap](https://cloud.githubusercontent.com/assets/15203823/24431947/4c7babd6-13f5-11e7-89ac-6a6c8ba3581b.png)
