@@ -3,6 +3,7 @@
 |    Data    | Versão |        Descrição        |       Autor       |
 |:----------:|:------:|:-----------------------:|:-----------------:|
 | 28/03/2017 |   1.0  |   Criação e preenchimento dos tópicos  |    Júlio Xavier    |
+| 28/03/2017 |   1.1  |   Revisão do documento  |    Cecilia Dib    |
 
 ----
 
@@ -48,16 +49,17 @@
 
 <p align="justify"> &emsp;&emsp; O gerenciamento das aquisições será dividido nas fases descritas a seguir. </p>
 
+![untitled diagram 1](https://cloud.githubusercontent.com/assets/15203823/24431573/060067ca-13f3-11e7-9fb2-b3deaed81de0.png)
 
--<b>Planejar o gerenciamento das aquisições:</b> Será analisada a necessidade e a viabilidade da aquisição, de acordo com o orçamento do projeto. Em seguida, será especificada a abordagem (atividade, métricas e avaliação) e identificados fornecedores em potencial.  
+* <b>Planejar o gerenciamento das aquisições:</b> Será analisada a necessidade e a viabilidade da aquisição, de acordo com o orçamento do projeto. Em seguida, será especificada a abordagem (atividade, métricas e avaliação) e identificados fornecedores em potencial.  
 
--<b>Conduzir o gerenciamento das aquisições:</b> Contempla o processo de obtenção de resposta dos fornecedores e seleção de um fornecedor.  
+* <b>Conduzir o gerenciamento das aquisições:</b> Contempla o processo de obtenção de resposta dos fornecedores e seleção de um fornecedor.  
 
--<b>Controlar as aquisições:</b> Monitoramento do desempenho das aquisições e realização de mudanças e correções, caso necessário.  
+* <b>Controlar as aquisições:</b> Monitoramento do desempenho das aquisições e realização de mudanças e correções, caso necessário.  
 
--<b>Encerrar as aquisições:</b> O processo de finalizar cada uma das aquisições do projeto.
+* <b>Encerrar as aquisições:</b> O processo de finalizar cada uma das aquisições do projeto.
 
 
 ## 6. Referências
-<p align="justify"> &emsp;&emsp; PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013. </p>
+<p align="justify">PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013. </p>
 
