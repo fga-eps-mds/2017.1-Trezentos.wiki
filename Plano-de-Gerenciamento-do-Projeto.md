@@ -91,7 +91,7 @@
 
 <p align="justify"> &emsp;&emsp; O acordo do projeto é que se construa uma aplicação mobile, usando do RUP, XP, <i>Scrum</i> e <i>Kanban</i>, para o apoio à utilização da metodologia Trezentos. O aplicativo será desenvolvido de forma nativa para o sistema <i>Android</i> facilitando o acesso para interessados na ideia, o <i>Java</i> é a linguagem padrão para desenvolvimento e o acesso e gerenciamento ao banco será feito com base na linguagem SQL.</p>
 
-<p align="justify"> &emsp;&emsp; Todas as definições mais aprofundadas de gestão e acordos técnicos referentes ao escopo do projeto estão definidos do [Plano de Gerenciamento do Escopo](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Escopo). As definições de tarefas estão listadas na Estrutura Analítica do Projeto ([EAP](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Estrutura-Anal%C3%ADtica-do-Projeto-(EAP))) onde as informações completas e explicativas estão incorporadas no Dicionário da EAP. </p>
+<p align="justify"> &emsp;&emsp; Todas as definições mais aprofundadas de gestão e acordos técnicos referentes ao escopo do projeto estão definidos do <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Escopo">Plano de Gerenciamento do Escopo</a>. As definições de tarefas estão listadas na <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Estrutura-Anal%C3%ADtica-do-Projeto-(EAP)">Estrutura Analítica do Projeto (EAP)</a> onde as informações completas e explicativas estão incorporadas no Dicionário da EAP. </p>
 
 ## 3. Ciclo de Vida do Projeto
 
@@ -129,11 +129,11 @@ Para acesso detalhado da [Matriz de Responsabilidade](https://docs.google.com/sp
 
 ## 6. Linha de Base do Cronograma
 
-<p align="justify"> &emsp;&emsp; Na necessidade de haver um documento que controle as atividades de forma cronológica para que as entregas sejam feitas sem atraso, tomou-se como atividade a elaboração de um [Cronograma](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Cronograma-do-Projeto), onde o mesmo foi avaliado e acompanhado pelos membros da equipe. O documento está em acordo com as fases de projeto das duas metodologias adotadas, tradicional e adaptativa, e organizado de forma que acompanhe e integre os dois times de projeto, MDS e GPP, então esta base se encaixa bem como apoio no controle de atividades e mudanças de todo o projeto.</p>
+<p align="justify"> &emsp;&emsp; Na necessidade de haver um documento que controle as atividades de forma cronológica para que as entregas sejam feitas sem atraso, tomou-se como atividade a elaboração de um <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Cronograma-do-Projeto">Cronograma</a>, onde o mesmo foi avaliado e acompanhado pelos membros da equipe. O documento está em acordo com as fases de projeto das duas metodologias adotadas, tradicional e adaptativa, e organizado de forma que acompanhe e integre os dois times de projeto, MDS e GPP, então esta base se encaixa bem como apoio no controle de atividades e mudanças de todo o projeto.</p>
 
 ## 7. Linha de Base de Comunicação
 
-<p align="justify"> &emsp;&emsp; É de suma importância haver alta qualidade nessa gestão, pois esta área é a que mais influencia no bom compreendimento das necessidades das partes envolvidas, para assim, descrever requisitos condizentes com o contexto, na tomada de decisão de atividades críticas e progressos. O detalhamento da gestão se encontra no [Plano de Gerenciamento da Comunicação](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o) com auxílio estratégico da Matriz de Comunicação.</p>
+<p align="justify"> &emsp;&emsp; É de suma importância haver alta qualidade nessa gestão, pois esta área é a que mais influencia no bom compreendimento das necessidades das partes envolvidas, para assim, descrever requisitos condizentes com o contexto, na tomada de decisão de atividades críticas e progressos. O detalhamento da gestão se encontra no <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o">Plano de Gerenciamento da Comunicação</a> com auxílio estratégico da Matriz de Comunicação.</p>
 
 ## 8. Manutenção da Integridade das Linhas de Base
 
@@ -197,7 +197,7 @@ As descrições mais detalhadas serão encontradas no Plano de Gerenciamento de 
 
 <p align="justify"> &emsp;&emsp; No gerenciamento de projetos, é de suma importância definir e controlar o escopo do projeto de maneira apropriada. Geralmente, as mudanças no escopo são adequadas ainda durante a fase de iniciação do ciclo de vida do projeto. Quando implementadas após o fechamento de escopo, o impacto no custo e cronograma será relativamente maior, portanto, é importante que as necessidades e requisitos sejam definidos fielmente antes da mudanças de fase.</p>
 
-<p align="justify"> &emsp;&emsp; Em caso de exigência na mudança do escopo, é necessário analisar, tomando como base as ferramentas e técnicas da gerência de riscos, todos os efeitos causados pela mesma no projeto e garantir que o requerente assine e se responsabilize por escrito por essas mudanças. Deste modo, as mudanças deverão ser solicitadas através do formulário presente no [Plano de Gerenciamento do Escopo](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Escopo) e entregues aos gerentes do projeto, estes farão sua avaliação e encaminharão para aprovação do patrocinador do projeto. Em casos de mudanças nas funcionalidades propostas, deve-se obter a aprovação do <i>stakeholder</i> também. Deverão ser registradas todas as mudanças, além da sua avaliação e priorização. Todas as solicitações serão armazenadas, mesmo que sejam rejeitadas.</p>
+<p align="justify"> &emsp;&emsp; Em caso de exigência na mudança do escopo, é necessário analisar, tomando como base as ferramentas e técnicas da gerência de riscos, todos os efeitos causados pela mesma no projeto e garantir que o requerente assine e se responsabilize por escrito por essas mudanças. Deste modo, as mudanças deverão ser solicitadas através do formulário presente no <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Escopo">Plano de Gerenciamento do Escopo</a> e entregues aos gerentes do projeto, estes farão sua avaliação e encaminharão para aprovação do patrocinador do projeto. Em casos de mudanças nas funcionalidades propostas, deve-se obter a aprovação do <i>stakeholder</i> também. Deverão ser registradas todas as mudanças, além da sua avaliação e priorização. Todas as solicitações serão armazenadas, mesmo que sejam rejeitadas.</p>
 
 Basicamente, a gestão da mudança de escopo seguirá os seguintes passos:
 
@@ -226,7 +226,7 @@ Planos auxiliares em acordo com as áreas de conhecimento do PMBOK:
 
 * [Plano de Gerenciamento do Escopo](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Escopo) (escopo)
 * [Plano de Gerenciamento do Cronograma](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Cronograma) (tempo)
-* Plano de Gerenciamento das Aquisições (aquisições)
+* <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-das-Aquisi%C3%A7%C3%B5es">Plano de Gerenciamento das Aquisições</a> (aquisições)
 * [Plano de Gerenciamento das Comunicações](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o) (comunicações)
 * Plano de Gerenciamento das Partes Interessadas (partes interessadas)
 * Plano de Gerenciamento dos Requisitos (escopo)
