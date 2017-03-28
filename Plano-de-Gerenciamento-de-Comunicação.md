@@ -48,27 +48,7 @@
 | ![hangouts](https://cloud.githubusercontent.com/assets/15203823/24332140/bacf3a6a-1217-11e7-94b0-b743f8188709.png)  | <i>Hangouts</i> - empregado para reuniões não-presenciais pela equipe de desenvolvimento. |
 | ![github](https://cloud.githubusercontent.com/assets/15203823/24335784/2ceab506-125a-11e7-8b5b-313da8168547.png)    | <i>GitHub</i> - usado para produção dos artefatos e versionamento de código.              |
 
-### 3.2 Comunicação Interna
-
-<p align="justify"> &emsp;&emsp; A comunicação interna envolve os membros ligados diretamente ao projeto, ou seja, os desenvolvedores e os gerentes.</p>
-
-#### 3.2.1 Agenda de reuniões
-
-|        Objetivo        | Envolvidos |     Frequência    |           Horário          |          Meio          |
-|:----------------------:|:----------:|:-----------------:|:--------------------------:|:----------------------:|
-| Reunião gerencial      | GPP        | Semanal           | Não tem horário específico | Presencial ou <i>Hangouts</i> |
-| Reunião MDS            | MDS        | Semanal           | Segunda-feira às 14:00     | Presencial             |
-| Alinhamento dos grupos | GPP/MDS    | Semanal           | Domingo de 10:00 às 15:00             | Presencial             |
-
-### 3.3 Comunicação Externa
-
-<p align="justify"> &emsp;&emsp; A comunicação externa envolve os interessados no projeto mesmo que estes não estejam envolvidos diretamente ao projeto. Portanto, vai desde a equipe de gerência (alunos da disciplina de GPP) e desenvolvimento (alunos da disciplina de MDS), cliente (representado pelo Professor Ricardo Fragelli), a Professora Carla Aguiar (ambas disciplinas) e os coaches dos grupos. A tabela a seguir ilustra como é realizado o contato.</p>
-
-|         Envolvidos         |                                          Comunicação                                         |
-|:--------------------------:|:--------------------------------------------------------------------------------------------:|
-| Professor Ricardo Fragelli | É feita através do messenger para informações rápidas e via <i>hangouts</i> para reuniões virtuais. |
-| Professora Carla Aguiar    | Durante as aulas das disciplinas e artefatos produzidos.                                     |
-| <i>Coaches</i>                    | Durante as monitorias das disciplinas.                                                       |
+O registro das comunicações pode ser acessado através do <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Registro-das-comunica%C3%A7%C3%B5es">link</a>.
 
 ## 4. Referências
 <p align="justify">PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013. </p>
