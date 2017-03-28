@@ -43,7 +43,7 @@
 | ![telegram](https://cloud.githubusercontent.com/assets/15203823/24332192/b6ac008e-1218-11e7-85db-bc56463a3e76.png) | <i>Telegram</i> - utilizado para comunicações rápidas entre a equipe de desenvolvimento.  |
 | ![messenger](https://cloud.githubusercontent.com/assets/15203823/24332137/bab747e8-1217-11e7-8907-d35bf3c4a320.png) | <i>Messenger</i> - utilizado para comunicações rápidas com o cliente.                     |
 | ![drive](https://cloud.githubusercontent.com/assets/15203823/24332139/bacf03f6-1217-11e7-8e28-d8d9f09d2b45.png)     | <i>Google Drive</i> - usado para compartilhar e armazenar documentos e arquivos.          |
-| ![hangouts](https://cloud.githubusercontent.com/assets/15203823/24332140/bacf3a6a-1217-11e7-94b0-b743f8188709.png)  | <i>Hangouts</i> - empregado para reuniões não presenciais pela equipe de desenvolvimento. |
+| ![hangouts](https://cloud.githubusercontent.com/assets/15203823/24332140/bacf3a6a-1217-11e7-94b0-b743f8188709.png)  | <i>Hangouts</i> - empregado para reuniões não-presenciais pela equipe de desenvolvimento. |
 | ![github](https://cloud.githubusercontent.com/assets/15203823/24335784/2ceab506-125a-11e7-8b5b-313da8168547.png)    | <i>GitHub</i> - usado para produção dos artefatos e versionamento de código.              |
 
 ### 3.2 Comunicação Interna
@@ -55,9 +55,8 @@
 |        Objetivo        | Envolvidos |     Frequência    |           Horário          |          Meio          |
 |:----------------------:|:----------:|:-----------------:|:--------------------------:|:----------------------:|
 | Reunião gerencial      | GPP        | Semanal           | Não tem horário específico | Presencial ou <i>Hangouts</i> |
-| Reunião MDS            | MDS        | Segunda-feira     | 14:00                      | Presencial             |
-| Alinhamento dos grupos | GPP/MDS    | Domingo           | 10:00 - 15:00              | Presencial             |
-| Reunião com o cliente  | Todos      | Quando necessário | Não tem horário específico | Presencial ou <i>Hangouts</i> 
+| Reunião MDS            | MDS        | Semanal           | Segunda-feira às 14:00     | Presencial             |
+| Alinhamento dos grupos | GPP/MDS    | Semanal           | Domingo de 10:00 às 15:00             | Presencial             |
 
 ### 3.3 Comunicação Externa
 
