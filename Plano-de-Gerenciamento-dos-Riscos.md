@@ -6,7 +6,7 @@
 | 28/03/2017 |   1.0  |                Estrutura de Tópicos               |          Gabriel Clímaco      |
 | 28/03/2017 |   1.1  | Construção do Documento | Gabriel Clímaco e Cecília Dib |
 | 28/03/2017 |   1.2  |                   Revisão do Documento                   |      Elmar Roberto     |
--->
+
 ----
 
 # Índice
@@ -46,7 +46,7 @@
 [7.2 Riscos Positivos](#72-riscos-positivos)
 
 ----
-
+-->
 # 1. Introdução
 
 <p align="justify">O propósito deste documento é identificar e mapear os riscos e as atividades relacionadas a ele e como estas serão estruturadas e executadas no decorrer do projeto. Essa abordagem se dá por necessária pois, na maioria dos projetos de Desenvolvimento de Software, os riscos são eminentes e devem ser gerenciados e controlados, a fim de garantir o sucesso dos produtos desenvolvidos e minimizar, fortemente, os percentuais de falhas e possíveis fracassos por conta de gestão.</p>
