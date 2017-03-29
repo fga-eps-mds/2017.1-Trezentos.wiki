@@ -13,37 +13,45 @@
 
 [1. Introdução](#1-introdução)
 
-[2. Identificação dos Riscos](#2-identificação-dos-riscos)
+[2. Metodologia]
 
-[2.1 Categoria dos Riscos](#21-categoria-dos-riscos)
+[3. Papéis e Responsabilidade]
 
-[2.1.1 Detalhamento da EAR](#211-detalhamento-da-ear)
+[4. Prazos associados]
 
-[2.1.1.1 Técnico](#2111-técnico)
+[5. Estratégia para gerenciamento dos riscos]
 
-[2.1.1.2 Organizacional](#2112-organizacional)
+[6. Identificação dos Riscos](#2-identificação-dos-riscos)
 
-[2.1.1.3 Gerência](#2113-gerência)
+[6.1 Categoria dos Riscos](#21-categoria-dos-riscos)
 
-[2.1.1.4 Externo](#2114-externo)
+[6.1.1 Detalhamento da EAR](#211-detalhamento-da-ear)
 
-[3. Análise dos Riscos](#3-análise-dos-riscos)
+[6.1.1.1 Técnico](#2111-técnico)
 
-[4. Definições de Probabilidades e impactos de riscos](#4-definições-de-probabilidades-e-impactos-de-riscos)
+[6.1.1.2 Organizacional](#2112-organizacional)
 
-[5. Matriz de Probabilidade e Impacto](#5-matriz-de-probabilidade-e-impacto)
+[6.1.1.3 Gerência](#2113-gerência)
 
-[6. Registro dos Riscos](#6-registro-dos-riscos)
+[6.1.1.4 Externo](#2114-externo)
 
-[6.1 Riscos Negativos](#61-riscos-negativos)
+[7. Análise dos Riscos](#3-análise-dos-riscos)
 
-[6.2 Riscos Positivos](#62-riscos-positivos)
+[8. Definições de Probabilidades e impactos de riscos](#4-definições-de-probabilidades-e-impactos-de-riscos)
 
-[7. Análise e Resposta aos Riscos](#7-análise-e-resposta-aos-riscos)
+[9. Matriz de Probabilidade e Impacto](#5-matriz-de-probabilidade-e-impacto)
 
-[7.1 Riscos Negativos](#71-riscos-negativos)
+[10. Registro dos Riscos](#6-registro-dos-riscos)
 
-[7.2 Riscos Positivos](#72-riscos-positivos)
+[10.1 Riscos Negativos](#61-riscos-negativos)
+
+[10.2 Riscos Positivos](#62-riscos-positivos)
+
+[11. Análise e Resposta aos Riscos](#7-análise-e-resposta-aos-riscos)
+
+[11.1 Riscos Negativos](#71-riscos-negativos)
+
+[11.2 Riscos Positivos](#72-riscos-positivos)
 
 ----
 -->
