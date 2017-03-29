@@ -59,19 +59,27 @@
 
 <p align="justify">O propósito deste documento é identificar e mapear os riscos e as atividades relacionadas a ele e como estas serão estruturadas e executadas no decorrer do projeto. Essa abordagem se dá por necessária pois, na maioria dos projetos de Desenvolvimento de Software, os riscos são eminentes e devem ser gerenciados e controlados, a fim de garantir o sucesso dos produtos desenvolvidos e minimizar, fortemente, os percentuais de falhas e possíveis fracassos por conta de gestão.</p>
 
-# 2. Identificação dos Riscos
+# 2. Metodologia
+
+# 3. Papéis e Responsabilidade
+
+# 4. Prazos associados
+
+# 5. Estratégia para gerenciamento dos riscos
+
+# 6. Identificação dos Riscos
 
 <p align="justify">A identificação dos riscos é o processo pelo qual são identificados quais eventos ou condições podem afetar o projeto e onde são registradas as suas características. Como o projeto é dividido em diversas etapas, o processo de identificação de riscos é contínuo e acompanha toda a construção do produto, onde novos eventos podem ocorrer e se tornar-sem candidatos a riscos positivos e/ou negativos para o projeto.</p>
 
-## 2.1 Categoria dos Riscos
+## 6.1 Categoria dos Riscos
 
 <p align="justify">A divisão dos riscos por meio de categorias facilita a ter uma visão mais ampla dos pontos “fracos” do projeto e que devem possuir uma maior atenção dos gestores. Essa categorização é possível de ser feita utilizando a Estrutura Analítica de Riscos (EAR), a qual ilustra as categorias dos riscos e sua hierarquia.</p>
 
 
 
-### 2.1.1 Detalhamento da EAR
+### 6.1.1 Detalhamento da EAR
 
-# 3. Análise dos Riscos
+# 7. Análise dos Riscos
 
 <p align="justify">Em um Projeto de Software, os riscos podem causar grande impacto caso não sejam bem mapeados e, visto isso, qualquer tipo de risco deve ser identificado e analisado cautelosamente. Devido essa necessidade, foi definido três atributos para analisar os riscos (Probabilidade, Impacto e Interesse).</p>
 
@@ -81,7 +89,7 @@
 
 <p align="justify">Baseando-se nos dois atributos citados acima e nas chances de ocorrer, há o produto entre a Probabilidade e o Impacto, que é o Interesse. Nele é estipulado o interesse da organização em determinado risco, definidos, também, em três níveis diferentes: Baixo. Médio e Alto. O Interesse pode ser observado pela Matriz Probabilidade/Impacto, que pode ser observada  seguir:</p>
 
-# 4. Definições de Probabilidades e impactos de riscos
+# 8. Definições de Probabilidades e impactos de riscos
 
 A tabela abaixo define os intervalos para o peso de cada risco listado.
 
@@ -93,7 +101,7 @@ A tabela abaixo define os intervalos para o peso de cada risco listado.
 |      Alta     |  61% - 80% |   4  |
 |   Muito Alta  | 81% - 100% |   5  |
 
-# 5. Matriz de Probabilidade e Impacto
+# 9. Matriz de Probabilidade e Impacto
 
 Na matriz abaixo é definido a distribuição de pesos para as atribuições de impacto e probabilidade
 
@@ -115,9 +123,9 @@ Com base na matriz elaborada é possível definir a faixa de peso para as priori
 |     Alta    | 16-20 |
 |  Muito Alta | 21-25 |
 <!--
-# 6. Registro dos Riscos
+# 10. Registro dos Riscos
 
-## 6.1 Riscos Negativos
+## 10.1 Riscos Negativos
 
 |                               Causa                               | Risco |                                     Descrição                                     |                                   Impacto                                  |
 |:-----------------------------------------------------------------:|:-----:|:---------------------------------------------------------------------------------:|:--------------------------------------------------------------------------:|
@@ -138,16 +146,16 @@ Com base na matriz elaborada é possível definir a faixa de peso para as priori
 |            Falha na comunicação entre o membros do time           |  RN15 | Equipe com baixa comunicação e assim, baixo entendimento de atividades e processo |                            Projeto mal engajado                            |
 |                        Greve Universitária                        |  RN16 |                           Paralisação do semestre letivo                          |                              Parada do projeto                             |
 
-## 6.2 Riscos Positivos
+## 10.2 Riscos Positivos
 
 |          Causa          | Risco |                       Descrição                      |                         Impacto                         |
 |:-----------------------:|:-----:|:----------------------------------------------------:|:-------------------------------------------------------:|
 | Produto bem estruturado |  RP01 | O sistema atende perfeitamente todas as necessidades |         Cliente desejar continuidade no projeto         |
 |        Motivação        |  RP02 |            Alto rendimento dos integrantes           | Término adiantado de atividades proporcionando revisões |
 
-# 7. Análise e Resposta aos Riscos
+# 11. Análise e Resposta aos Riscos
 
-## 7.1 Riscos Negativos
+## 11.1 Riscos Negativos
 
 | Risco | Probabilidade |   Impacto  |  Prioridade |                            Ação                            |
 |:-----:|:-------------:|:----------:|:-----------:|:----------------------------------------------------------:|
@@ -168,7 +176,7 @@ Com base na matriz elaborada é possível definir a faixa de peso para as priori
 |  RN15 |  Muito Baixa  |    Alto    |     Alto    |      Prevenir - plano de gerenciamento de comunicações     |
 |  RN16 |  Muito Baixa  | Muito Alto | Muito Baixa |                        Independente                        |
 
-## 7.2 Riscos Posistivos
+## 11.2 Riscos Posistivos
 
 | Risco | Probabilidade | Impacto | Prioridade |               Ação               |
 |:-----:|:-------------:|:-------:|:----------:|:--------------------------------:|
