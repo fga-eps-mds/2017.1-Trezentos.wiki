@@ -32,16 +32,16 @@
 |  Item |  Valor unitário |  Quantidade | Justificativa da necessidade  | Fornecedores potenciais  |  Orçamento |
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | Plano de Internet Banda Larga  | R$ 84,90  |  12 | Necessário para pesquisa e integração da equipe e aplicação  |  NET e GVT |  R$ 4.075,20 |
-|  Pacote com 4 unidades de post-its com 100 folhas cada |  R$ 10,70 | 1  | Necessário para o kanban, presente na segunda parte do projeto.  |  Kalunga |   R$ 10,70 |
-| Pacote com 10 cartolinas  | R$ 5,80  |  1 | Necessário para o kanban, presente na segunda parte do projeto.  | Kalunga  |  R$ 5,80 |
-|  Fita adesiva transparente | R$ 3,90  |  1 |  Necessário para o kanban, presente na segunda parte do projeto. | Valejet  | R$ 3,90  |
+|  Pacote com 4 unidades de post-its com 100 folhas cada |  R$ 10,70 | 1  | Necessário para o <i>kanban</i>, presente na segunda parte do projeto.  |  Kalunga |   R$ 10,70 |
+| Pacote com 10 cartolinas  | R$ 5,80  |  1 | Necessário para o <i>kanban</i>, presente na segunda parte do projeto.  | Kalunga  |  R$ 5,80 |
+|  Fita adesiva transparente | R$ 3,90  |  1 |  Necessário para o <i>kanban</i>, presente na segunda parte do projeto. | Valejet  | R$ 3,90  |
 
 ## 3. Ações que a equipe de gerenciamento do projeto pode adotar unilateralmente
-<p align="justify"> &emsp;&emsp; A equipe de gerenciamento do projeto tem a tarefa de pesquisar e buscar dentre os produtos ou serviços externos que precisam ser adquiridos aquele que apresenta um melhor custo-benefício, procurando diminuir custos do projeto avaliando o orçamento em questão e a justificativa da compra.
+<p align="justify"> &emsp;&emsp; A equipe de gerenciamento do projeto tem a tarefa de pesquisar e buscar, dentre os produtos ou serviços externos que precisam ser adquiridos, aquele que apresenta um melhor custo-benefício, procurando diminuir custos do projeto avaliando o orçamento em questão e a justificativa da compra.
 	As aquisições do cliente são de competências externas à equipe, sendo de responsabilidade do mesmo.</p>
 
 ## 4. Gerenciamento de mudanças
-<p align="justify"> &emsp;&emsp; A abordagem do gerenciamento de mudanças depende diretamente se a solicitação de mudança parte da própria equipe de gerência ou do stakeholder. Caso parta da própria equipe de gerência, é necessária uma discussão entre os membros para analisar a justificativa da mudança. Já se a proposição partir do stakeholder, a mesma deve ser acatada.
+<p align="justify"> &emsp;&emsp; A abordagem do gerenciamento de mudanças depende diretamente se a solicitação de mudança parte da própria equipe de gerência ou do <i>stakeholder</i>. Caso parta da própria equipe de gerência, é necessária uma discussão entre os membros para analisar a justificativa da mudança. Já se a proposição partir do <i>stakeholder</i>, a mesma deve ser acatada.
 	Assim que decidida a execução da mudança, faz-se necessário a análise da mudança no orçamento do projeto e a viabilidade da aquisição, logo, replanejando os custos. </p>
 
 
@@ -61,5 +61,5 @@
 
 
 ## 6. Referências
-<p align="justify">PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013. </p>
+<p align="justify">PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: <i>Project Management Institute</i>, 2013. </p>
 
