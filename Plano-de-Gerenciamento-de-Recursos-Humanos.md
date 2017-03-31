@@ -43,9 +43,10 @@
 <p align="justify"> &emsp;&emsp; Com base nas disciplinas envolvidas, Gestão de Portfólio e Projeto de Software (GPP) e Métodos de Desenvolvimento de Software (MDS), foi estabelecido um papel específico para cada equipe: gerente e desenvolvedor, respectivamente.</p>
 
 ### 4.1 Equipe de Gerenciamento
-|    Cecilia Dib    | Gerente | Planejar o projeto, monitorar e controlar as atividades executadas.|
+
 |    Nome    | Papel | Responsabildiade |
 |:----------:|:------:| :---------------:|
+|    Cecilia Dib    | Gerente | Planejar o projeto, monitorar e controlar as atividades executadas.|
 |    Gabriel Clímaco | Gerente | Planejar o projeto, monitorar e controlar as atividades executadas.|
 |    Elmar Roberto| Gerente | Planejar o projeto, monitorar e controlar as atividades executadas.|
 |    Júlio Xavier| Gerente | Planejar o projeto, monitorar e controlar as atividades executadas.|
