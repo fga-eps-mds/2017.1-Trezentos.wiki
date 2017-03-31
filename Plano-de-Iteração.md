@@ -147,6 +147,7 @@
 |    Cecilia Dib    | Gerente de Projeto |
 |    Gabriel Clímaco    | Gerente de Projeto |
 |    Elmar Roberto   | Gerente de Projeto |
+|    Júlio Xavier   | Gerente de Projeto |
 |    Maria Carolina    | Gerente de Projeto |
 |    Ana Carolina    | Desenvolvedor |
 |    Arthur Diniz    | Desenvolvedor |
@@ -218,6 +219,7 @@
 |    Cecilia Dib    | Gerente de Projeto |
 |    Gabriel Clímaco    | Gerente de Projeto |
 |    Elmar Roberto   | Gerente de Projeto |
+|    Júlio Xavier   | Gerente de Projeto |
 |    Maria Carolina    | Gerente de Projeto |
 |    Ana Carolina    | Desenvolvedor |
 |    Arthur Diniz    | Desenvolvedor |
@@ -272,6 +274,7 @@
 |    Cecilia Dib    | Gerente de Projeto |
 |    Gabriel Clímaco    | Gerente de Projeto |
 |    Elmar Roberto   | Gerente de Projeto |
+|    Júlio Xavier   | Gerente de Projeto |
 |    Maria Carolina    | Gerente de Projeto |
 |    Ana Carolina    | Desenvolvedor |
 |    Arthur Diniz    | Desenvolvedor |
@@ -306,6 +309,7 @@ Nessa iteração serão implementados dois Casos de Uso:
 |    Cecilia Dib    | Gerente de Projeto |
 |    Gabriel Clímaco    | Gerente de Projeto |
 |    Elmar Roberto   | Gerente de Projeto |
+|    Júlio Xavier   | Gerente de Projeto |
 |    Maria Carolina    | Gerente de Projeto |
 |    Ana Carolina    | Desenvolvedor |
 |    Arthur Diniz    | Desenvolvedor |
@@ -340,6 +344,7 @@ Realizar testes;
 |    Cecilia Dib    | Gerente de Projeto |
 |    Gabriel Clímaco    | Gerente de Projeto |
 |    Elmar Roberto   | Gerente de Projeto |
+|    Júlio Xavier   | Gerente de Projeto |
 |    Maria Carolina    | Gerente de Projeto |
 |    Ana Carolina    | Desenvolvedor |
 |    Arthur Diniz    | Desenvolvedor |
