@@ -12,11 +12,16 @@
 
 [2. Plano de Iteração](#2-plano-de-iteração)
 > [2.1 Iteração 0](#21-iteração-0)
-> [2.1.1 Atividades da Iteração](#211-atividades-iteração-0)
-> [2.1.2 Recursos](#212-recursos-iteração-0)
-> [2.1.3 Casos de Uso](#213-casos-de-uso-iteração-0)
-> [2.1.4 Critérios de Avaliação](#214-citérios-iteração-0)
-> [2.1.5 Planejamento da Próxima Iteração](#215-planejamento-próxima-iteração-0)
+
+>> [2.1.1 Atividades da Iteração](#211-atividades-iteração-0)
+
+>> [2.1.2 Recursos](#212-recursos-iteração-0)
+
+>> [2.1.3 Casos de Uso](#213-casos-de-uso-iteração-0)
+
+>> [2.1.4 Critérios de Avaliação](#214-citérios-iteração-0)
+
+>> [2.1.5 Planejamento da Próxima Iteração](#215-planejamento-próxima-iteração-0)
 
 > [2.2 Iteração 1](#22-iteração-1)
 > [2.2.1 Atividades da Iteração](#221-atividades-iteração-1)
