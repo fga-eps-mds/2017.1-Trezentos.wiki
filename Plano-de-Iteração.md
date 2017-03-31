@@ -92,9 +92,9 @@
 ### 2.1 Iteração 0 (16/02/2017 a 17/02/2017)
 #### 2.1.1 Atividades da Iteração
 * Definição do Escopo do Projeto:
-** Entendimento sobre o Trezentos: Para definição do escopo do projeto é necessário o entendimento de como a Metodologia Trezentos funciona como um todo.
+ * Entendimento sobre o Trezentos: Para definição do escopo do projeto é necessário o entendimento de como a Metodologia Trezentos funciona como um todo.
 
-** Levantar as Necessidades: As necessidades serão levantadas após a equipe estar alinhada com o tema do projeto.
+ * Levantar as Necessidades: As necessidades serão levantadas após a equipe estar alinhada com o tema do projeto.
 
 
 
