@@ -1,4 +1,4 @@
-Histórico de Revisão
+# Histórico de Revisão
 
 |    Data    | Versão |                                         Modificação                                        |                Autor                |
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:-----------------------------------:|
@@ -197,6 +197,7 @@ Os principais artefatos que o Aplicativo Trezentos propõe é a maior agilidade 
 | Equipe de Gestão de Portfólios e Projetos de Software 	| Estudantes da disciplina de Gestão de Portfólios e Projetos de Software ministrada na Universidade do Gama (FGA - UnB). 	| Gerenciamento da equipe de desenvolvimento do software, identificando problemas e indicando possíveis soluções Além de desenvolver o Software. 	|
 | Cliente 	| Professor da UnB, criador do método dos Trezentos e idealizador do aplicativo descrito no documento. 	| Esclarecer as aplicações do software.  	|
 | Patrocinador 	| Professora na Universidade de Brasília, no campus Faculdade Gama (FGA - UnB), atual professora das disciplinas Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software. 	| Orientar as equipe de desenvolvimento e gestão em eventuais dúvidas. 	|
+| <i>Coach</i>  | Estudante e monitor que auxilia os estudantes da disciplina de Métodos de Desenvolvimento de Software ministrada na Universidade do Gama (FGA - UnB). 	| Ajudar ambas equipes de gerência e desenvolvimento com dicas e tirar eventuais dúvidas técnicas. 	|
 
 ## 3.3 Resumo dos Usuários
 
@@ -509,7 +510,8 @@ O aplicativo tem como objetivo ensinar e ajudar o professor que deseja aplicar o
 # 5 Recursos do Produto
 A aplicação Trezentos oferece as seguintes funcionalidades:
 
-* Criar e gerenciar futuros/integrantes da sala;
+* Criar e gerenciar salas.
+* Criar e gerenciar futuros integrantes da sala;
 * Sortear os grupos de estudo;
 * Fazer uma avaliação pessoal e do grupo, caso seja o tipo de usuário Aluno;
 * Gerenciar o desempenho dos alunos, para usuários do tipo Professor;
@@ -518,19 +520,19 @@ A aplicação Trezentos oferece as seguintes funcionalidades:
 
 # 6 Requisitos Funcionais
 
-| ID   | Descrição                     	| Prioridade | Dependência              	|
-|------|-----------------------------------|------------|------------------------------|
-| RF01 | Cadastrar usuário             	| Alta   	| -                        	|
-| RF02 | Realizar login                	| Alta   	| RF01                     	|
-| RF03 | Gerenciar salas               	| Alta   	| RF02                     	|
-| RF04 | Afiliação de alunos na turma  	| Alta   	| RF02, RF03               	|
-| RF05 | Definir grupos de estudo      	| Alta   	| RF04, RF02               	|
-| RF06 | Definir valores dos acréscimos	| Alta   	| RF02, RF03               	|
-| RF07 | Atualização de notas dos ajudados | Alta   	| RF02, RF04               	|
-| RF08 | Feedback                      	| Alta   	| RF02, RF04, RF05         	|
-| RF09 | Atualização dos ajudantes     	| Alta   	| RF02, RF03, RF04, RF07, RF08 |
-| RF10 | Mostrar resultados da turma   	| Baixa  	| RF02, RF04, RF07, RF09   	|
-| RF11 | Disponibilizar material       	| Média  	| RF02                     	|
+| ID   | Descrição                     	| Prioridade |
+|------|-----------------------------------|------------|
+| RF01 | Cadastrar usuário             	| Alta   	| 
+| RF02 | Realizar login                	| Alta   	| 
+| RF03 | Gerenciar salas               	| Alta   	| 
+| RF04 | Afiliação de alunos na turma  	| Alta   	| 
+| RF05 | Definir grupos de estudo      	| Alta   	| 
+| RF06 | Definir valores dos acréscimos	| Alta   	| 
+| RF07 | Atualização de notas dos ajudados | Alta   	| 
+| RF08 | Feedback                      	| Alta   	| 
+| RF09 | Atualização dos ajudantes     	| Alta   	| 
+| RF10 | Mostrar resultados da turma   	| Baixa  	| 
+| RF11 | Disponibilizar material       	| Média  	| 
 
 
 # 7 Restrições
@@ -552,7 +554,7 @@ A composição deste software será feita de maneira a tornar sua utilização a
 
 # 8.4 Requisitos de Portabilidade
 
-O sistema será responsivo, exclusivamente para celulares com a plataforma Android API 15 ou superiores, sendo disponibilizado na loja online Google Play.
+O sistema será, exclusivamente, para celulares com a plataforma Android API 15 ou superiores, sendo disponibilizado na loja online Google Play.
 
 # 8.5 Requisitos de Confiança
 A aplicação obriga-se a mostrar as informações relativas à disciplina inscrita, o perfil acessado e caso seja administrador de uma matéria, os resultados parciais e finais dos usuários Aluno. 
