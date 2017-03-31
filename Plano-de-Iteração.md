@@ -11,11 +11,11 @@
 [1. Objetivo](#1-objetivo)
 
 [2. Plano de Iteração](#2-plano-de-iteração)
-> [2.1 Iteração 0](#21-iteração-0)
+ > [2.1 Iteração 0](#21-iteração-0)
 
->> [2.1.1 Atividades da Iteração](#211-atividades-iteração-0)
+  > [2.1.1 Atividades da Iteração](#211-atividades-iteração-0)
 
->> [2.1.2 Recursos](#212-recursos-iteração-0)
+  > [2.1.2 Recursos](#212-recursos-iteração-0)
 
 >> [2.1.3 Casos de Uso](#213-casos-de-uso-iteração-0)
 
