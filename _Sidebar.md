@@ -16,7 +16,7 @@
   * :white_check_mark: <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Registro-das-comunica%C3%A7%C3%B5es">Registro de comunicações</a>
 * :white_check_mark: [Plano de Gerenciamento das Aquisições](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-das-Aquisi%C3%A7%C3%B5es)
   * :ballot_box_with_check: [Registro das Aquisições]()
-* :ballot_box_with_check: [Plano de Iteração]()
+* :white_check_mark: [Plano de Iteração](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/plano_iteracao)
 * :ballot_box_with_check: [Plano de Integração]()
 * :ballot_box_with_check: [Plano de Gerenciamento dos Requisitos]()
 * :ballot_box_with_check: [Plano de Gerenciamento dos Riscos]()
