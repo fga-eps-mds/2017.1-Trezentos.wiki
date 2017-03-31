@@ -119,7 +119,7 @@
 
 ### 2.2 Iteração 1 (13/03/2017 a 21/03/2017)
 #### 2.2.1 Atividades da Iteração
- * **Definir do Escopo do Projeto:**
+* **Definir do Escopo do Projeto:**
   * **Definir requisitos:** Serão definidos os requisitos do projeto de acordo com o entendimento prévio do contexto para um refinamento do escopo.
 
   * **Definir restrições:** Serão definidas as restrições do projeto de acordo com o entendimento prévio do contexto para um refinamento do escopo.
@@ -178,7 +178,7 @@
 
 ### 2.3 Iteração 2 (21/03/2017 a 27/03/2017)
 #### 2.3.1 Atividades da Iteração
- * **Documentação:**
+* **Documentação:**
   * **Revisar EAP:** Será feita a revisão da EAP junto a equipe para que o refinamento da mesma seja feito.
 
   * **Elaborar Plano de Gerenciamento de Escopo:** Será  redigido usando a EAP para delimitar o escopo do projeto.
