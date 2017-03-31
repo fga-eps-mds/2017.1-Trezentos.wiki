@@ -14,7 +14,7 @@
 | 18/03/2017 |   2.0  | Inclusão de informações no tópico 3.8                                                    | Bruna Pinos e Guilherme Augusto     |
 | 19/03/2017 |   2.1  | Alterações nos tópicos 2.2, 3.2 e 3.5.3                                                  | Ícaro Pereira                       |
 | 19/03/2017 |   2.2  | Alteração do tópico 7 para o 8, criação do tópico 7 - Restrições e Revisão do Documento  | Todos                               |
-
+| 30/03/2017 |   2.3  | Inclusão do <i>Coach</i> no tópico 3.2 - Resumo dos envolvidos e adaptação de informações | Guilherme Augusto e Weyler Almeida  | 
 ***
 
 # Sumário
@@ -100,18 +100,18 @@ Sendo assim, esta aplicação dá suporte para a realização das tarefas atrav�
 * UnB - Universidade de Brasília
 * MDS - Métodos de Desenvolvimento de Software
 * GPP - Gestão de Portfólios e Projetos
-* MVC - Model View Controller
+* MVC - <i>Model View Controller</i>
 * DAO - Data Access Object: padrão de persistência de dados 
 * MongoDB - Banco de dados baseado em NoSQL
 
 ## 1.4 Referências
->IBM Knowledge Center - Documento de Visão: A estrutura de tópicos do documento de visão. Disponível em: <a href="https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.htm" target="_blank">https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.htm</a>. Acesso em: .17 mar. 2017;
+><i>IBM Knowledge Center</i> - Documento de Visão: A estrutura de tópicos do documento de visão. Disponível em: <a href="https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.htm" target="_blank">https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.htm</a>. Acesso em: .17 mar. 2017;
 
 >FREIRE, Thiago; OLIVEIRA, Rodrigo; MORENO, Augusto; NASCIMENTO, Josué; AUGUSTO, Marcelo. Projeto WikiLegis: Documento de Visão. Disponível em: <a href="https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki" target="_blank">https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki</a>. Acesso em 15 mar. 2017;
 
 >JEFREY, Allan; ALVES, Hugo; GABRIEL, Igor; PAULO, João; LENKE, Roger; HENRIQUE, Ronyell. Missão Nascente: Documento de Visão. Disponível em: <a href="https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Documento-de-Vis%C3%A3o" target="_blank">https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Documento-de-Vis%C3%A3o</a>. Acesso em: 15 mar. 2017;
 
->ACADEMY, Khan. Khan Academy: Sobre. Disponível em: <a href="https://pt.khanacademy.org/about" target="_blank">https://pt.khanacademy.org/about</a>. Acesso em: 18 mar. 2017;
+><i>ACADEMY, Khan</i>. Khan Academy: Sobre. Disponível em: <a href="https://pt.khanacademy.org/about" target="_blank">https://pt.khanacademy.org/about</a>. Acesso em: 18 mar. 2017;
 
 >INFO, Mob7. Clube de Estudos. Disponível em: <a href="https://play.google.com/store/apps/details?id=br.com.mob7.inssquiz" target="_blank">https://play.google.com/store/apps/details?id=br.com.mob7.inssquiz</a>. Acesso em 18 mar. 2017;
 
@@ -170,7 +170,7 @@ O aplicativo oferecerá o serviço automatizado do que já é realizado e possib
   </tr>
   <tr>
     <td class="tg-s6z2">Diferente de</td>
-    <td class="tg-031e">Clube de Estudos e Khan Academy                                                                                 </td>
+    <td class="tg-031e">Clube de Estudos e <i>Khan Academy</i>                                                                                 </td>
   </tr>
   <tr>
     <td class="tg-s6z2">Nosso produto</td>
@@ -209,7 +209,7 @@ Os principais artefatos que o Aplicativo Trezentos propõe é a maior agilidade 
 
 ## 3.4 Principais Necessidades dos Usuários e dos Envolvidos
 
-Os usuários utilizarão a aplicação em seu celular com o sistema operacional Android API 15 ou superior durante o período da matéria ministrada ou enquanto necessitarem das informações contidas no software.
+Os usuários utilizarão a aplicação em seu celular com o sistema operacional <i>Android API 15</i> ou superior durante o período da matéria ministrada ou enquanto necessitarem das informações contidas no software.
 
 ## 3.5 Perfis dos Envolvidos
 
@@ -386,7 +386,7 @@ Os usuários utilizarão a aplicação em seu celular com o sistema operacional 
     <td class="tg-031e">Estudantes.</td>
   </tr>
   <tr>
-    <td class="tg-s6z2">Descriçao</td>
+    <td class="tg-s6z2">Descrição</td>
     <td class="tg-031e">Pessoa que busca um melhor desempenho na matéria e entendimento do conteúdo.</td>
   </tr>
   <tr>
@@ -407,7 +407,7 @@ Os usuários utilizarão a aplicação em seu celular com o sistema operacional 
   </tr>
   <tr>
     <td class="tg-baqh">Problemas/Comentários</td>
-    <td class="tg-yw4l">Não possuir um smartphone com sistema operacional Android. Não ter conexão com a internet.</td>
+    <td class="tg-yw4l">Não possuir um <i>smartphone</i> com sistema operacional <i>Android</i>. Não ter conexão com a internet.</td>
   </tr>
 </table>
 
@@ -419,7 +419,7 @@ Os usuários utilizarão a aplicação em seu celular com o sistema operacional 
     <th class="tg-031e">Professores.</th>
   </tr>
   <tr>
-    <td class="tg-s6z2">Descriçao</td>
+    <td class="tg-s6z2">Descrição</td>
     <td class="tg-031e">Usuário que busca por meio do método melhorar o rendimento da turma e automatizar o trabalho.</td>
   </tr>
   <tr>
@@ -452,7 +452,7 @@ Os usuários utilizarão a aplicação em seu celular com o sistema operacional 
     <th class="tg-031e">Monitores.</th>
   </tr>
   <tr>
-    <td class="tg-s6z2">Descriçao</td>
+    <td class="tg-s6z2">Descrição</td>
     <td class="tg-031e">Usuário designado pelo professor para auxiliá-lo na aplicação da metodologia via aplicativo. </td>
   </tr>
   <tr>
@@ -481,15 +481,15 @@ Os usuários utilizarão a aplicação em seu celular com o sistema operacional 
 
 | Necessidade                                  	| Prioridade 	| Preocupação                                                                                                              	| Solução Proposta                                                                                    	| Solução Atual                          	|
 |----------------------------------------------	|------------	|--------------------------------------------------------------------------------------------------------------------------	|-----------------------------------------------------------------------------------------------------	|----------------------------------------	|
-| Automatizar e digitalizar o trabalho manual. 	| Alta       	| Inacessibilidade ao aplicativo por parte de alguns alunos por não possuir um smartphone com Sistema Operacional Android. 	| Aplicação por meio de um dispositivo móvel, que será responsável por automatizar o trabalho manual. 	| Uso de documentos impressos.           	|
-| Maior interação entre o professor e o aluno. 	| Alta       	| Falta de comunicação por ambas as partes.                                                                                	| Funcionalidade para disponibilização de feedbacks.                                                  	| Conversar diretamente com o professor. 	|
+| Automatizar e digitalizar o trabalho manual. 	| Alta       	| Inacessibilidade ao aplicativo por parte de alguns alunos por não possuir um <i>smartphone</i> com Sistema Operacional <i>Android</i>. 	| Aplicação por meio de um dispositivo móvel, que será responsável por automatizar o trabalho manual. 	| Uso de documentos impressos.           	|
+| Maior interação entre o professor e o aluno. 	| Alta       	| Falta de comunicação por ambas as partes.                                                                                	| Funcionalidade para disponibilização de <i>feedbacks</i>.                                                  	| Conversar diretamente com o professor. 	|
 
 
 ## 3.8 Alternativas e Concorrências
 
 ### 3.8.1 Khan Academy
 
-A aplicação web Khan Academy possui cerca de 150000 exercícios em diversas áreas do conhecimento, desde do Jardim de Infância à matérias avançadas como Cálculo 1.  A possibilidade de um tutor criar uma sala, adicionar alunos e acompanhar seu rendimento é o que se assemelha ao software proposto, Trezentos, mas este foca na agilidade do uso do método Trezentos criado pelo professor Ricardo Ramos Fragelli.
+A aplicação web <i>Khan Academy</i> possui cerca de 150.000 exercícios em diversas áreas do conhecimento, desde do Jardim de Infância à matérias avançadas como Cálculo 1.  A possibilidade de um tutor criar uma sala, adicionar alunos e acompanhar seu rendimento é o que se assemelha ao software proposto, Trezentos, mas este foca na agilidade do uso do método Trezentos criado pelo professor Ricardo Ramos Fragelli.
 
 ### 3.8.2 Clube de Estudos
 Aplicativo com o intuito de compartilhar conhecimentos e tirar dúvidas com demais usuários a respeito de provas de concursos e do ENEM.  Apesar de ser um aplicativo viável para a criação de grupos específicos para cada estudo, diferente dele, o aplicativo Trezentos foca em uma melhor gerência e praticidade de grupos, podendo organizar os integrantes e acompanhar seus rendimentos.
@@ -529,7 +529,7 @@ A aplicação Trezentos oferece as seguintes funcionalidades:
 | RF05 | Definir grupos de estudo      	| Alta   	| 
 | RF06 | Definir valores dos acréscimos	| Alta   	| 
 | RF07 | Atualização de notas dos ajudados | Alta   	| 
-| RF08 | Feedback                      	| Alta   	| 
+| RF08 | <i>Feedback</i>                      	| Alta   	| 
 | RF09 | Atualização dos ajudantes     	| Alta   	| 
 | RF10 | Mostrar resultados da turma   	| Baixa  	| 
 | RF11 | Disponibilizar material       	| Média  	| 
@@ -544,17 +544,17 @@ A aplicação Trezentos oferece as seguintes funcionalidades:
 
 # 8.1 Requisitos de Implementação
 
-Para a implementação do projeto em plataforma Android com a linguagem Java, será utilizado o modelo arquitetural Model-View-Controller (MVC), empregando o padrão Data Access Object (DAO) de persistência de dados e o banco de dados MongoDB.
+Para a implementação do projeto em plataforma <i>Android</i> com a linguagem <i>Java</i>, será utilizado o modelo arquitetural <i>Model-View-Controller</i> (MVC), empregando o padrão <i>Data Access Object</i> (DAO) de persistência de dados e o banco de dados <i>MongoDB</i>.
 # 8.2 Requisitos de sistema 
 
-Esta aplicação deverá ser acessada através de um dispositivo mobile em que o sistema operacional é o Android API 15 ou versões superiores.
+Esta aplicação deverá ser acessada através de um dispositivo mobile em que o sistema operacional é o <i>Android API 15</i> ou versões superiores.
 # 8.3 Requisitos de Design
 
 A composição deste software será feita de maneira a tornar sua utilização autoexplicativa e fácil, para acesso em tempo real, ou seja, atendendo todas as especificações de boas práticas referentes à experiência de usuário. 
 
 # 8.4 Requisitos de Portabilidade
 
-O sistema será, exclusivamente, para celulares com a plataforma Android API 15 ou superiores, sendo disponibilizado na loja online Google Play.
+O sistema será, exclusivamente, para celulares com a plataforma <i>Android API 15</i> ou superiores, sendo disponibilizado na loja online Google Play.
 
 # 8.5 Requisitos de Confiança
 A aplicação obriga-se a mostrar as informações relativas à disciplina inscrita, o perfil acessado e caso seja administrador de uma matéria, os resultados parciais e finais dos usuários Aluno. 
