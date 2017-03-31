@@ -85,10 +85,10 @@
 
 ----
 
-## 1. Obejtivo
+## 1. Objetivo
 <p align="justify"> &emsp;&emsp; Este plano tem como objetivo detalhar as tarefas e atividades a serem realizadas em cada iteração do projeto, de acordo com a metodologia RUP. A iteração 0 se inicia em 16 de fevereiro e a última finaliza em 17 de abril, a duração média das iterações são variáveis. </p>
 
 ## 2. Plano de Iteração
 ### 2.1 Iteração 0 (16/02/2017 a 17/02/2017)
-
+#### 2.1.1 Atividades da Iteração
 
