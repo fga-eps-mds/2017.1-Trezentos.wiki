@@ -336,9 +336,11 @@ O professor deve estar cadastrado (UC-01), logado (UC-02) no sistema, ter criado
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
-| P-01  |
-| P-01  |
-| P-01  |
+| P-01  | O professor ou monitor solicita a atualização da nota de um aluno. |
+| P-02  | O sistema pede a nova nota do aluno.|
+| P-03  | O professor ou monitor digita a nova nota do aluno e aperta no botão de atualizar. |
+| P-04  | O sistema valida a nova nota. |
+| P-05  | O sistema atualiza no banco de dados a nota do aluno e mostra na tela as notas atualizadas. |
 
 #### Fluxo alternativo
 
@@ -349,6 +351,8 @@ O professor deve estar cadastrado (UC-01), logado (UC-02) no sistema, ter criado
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
+| P-01  | O sistema identifica dados inválidos no P-04 do Fluxo básico. |
+| P-02  | O sistema volta para o P-02 do Fluxo básico. |
 
 ### Regras de negócio
 
@@ -373,7 +377,7 @@ Este caso de uso tem como finalidade de, por meio de uma senha, o aluno entrar n
 
 ### Pré-Condições
 
-O usuário professor tem que estar logado (UC-02), tem que ter criado a sala para gerenciá-la (UC-04).
+O usuário professor tem que estar logado e tem que ter criado a sala para gerenciá-la.
 
 ### Fluxo de Eventos
 
@@ -381,20 +385,25 @@ O usuário professor tem que estar logado (UC-02), tem que ter criado a sala par
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
+| P-01  | Professor cria a sala com uma senha e passa para os alunos. |
+| P-02  | O aluno procura a sala e afilia-se à turma com a senha. |
+| P-03  | O professor aceita ou não os alunos que filiaram-se à sala. |
+| P-04  | O sistema aceita os alunos aceitos pelo professor. |
 
 #### Fluxo alternativo
 
-| Passo | Descrição | Referências |
-|:-----:|:---------:|:-----------:|
+Não se aplica.
 
 #### Fluxo de exceção
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
+| P-01  | O sistema identifica que a senha inserida é inválida. |
+| P-02  | O sistema retorna para o P-02 do Fluxo básico. | P-02 do Fluxo básico |
 
 ### Regras de negócio
 
-
+Não se aplica
 
 ### Pós-Condições
 
@@ -423,11 +432,15 @@ O professor deve criar uma sala (UC-04) e adicionar alunos (UC-06) a ela.
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
+| P-01  | O sistema irá fazer uma sugestão de grupos com base nas notas dos alunos. |
+| P-02  | O professor tem a liberdade de alterar ou não o grupo sugerido. Podendo aceitar a sugestão do sistema. | FA01 |
 
 #### Fluxo alternativo
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
+| P-01  | O professor seleciona um aluno para trocá-lo para um outro grupo. |
+| P-02  | O sistema valida e atualiza a troca do aluno nos grupos. |
 
 #### Fluxo de exceção
 
@@ -464,20 +477,27 @@ O usuário deve ter uma conta criada (UC-01) e deve estar logado no aplicativo (
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
+| P-01  | Aluno é notificado para realizar o feedback a respeito dos integrantes ajudantes de seu grupo. |
+| P-02  | Aluno avalia os demais integrantes ajudantes e submete o feedback ao sistema. |
 
 #### Fluxo alternativo
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
+| P-01  | Professor ou o monitor realiza o login. |
+| P-02  | Professor ou o monitor seleciona o aluno que não conseguiu ou não pode fazer o feedback. |
+| P-03  | Professor ou o monitor realiza o feedback em que o aluno optou em relação aos integrantes ajudantes do seu grupo. |
 
 #### Fluxo de exceção
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
+| P-01  | Aluno realiza o login. |
+| P-02  | Aluno ignora o aviso de feedback e finaliza o aplicativo. |
 
 ### Regras de negócio
 
-
+Não se aplica.
 
 ### Pós-Condições
 
@@ -505,20 +525,29 @@ Usuário deve ter o aplicativo Trezentos instalado em algum dispositivo Android 
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
+| P-01  | Usuário inicia o aplicativo. |
+| P-02  | Usuário visualiza dados a respeito do método Trezentos sem necessidade de login. | RN01 |
 
 #### Fluxo alternativo
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
+| P-01  | Usuário inicia o aplicativo. |
+| P-02  | Usuário efetua login. |
+| P-03  | Usuário visualiza dados a respeito do método Trezentos. | RN02 |
 
 #### Fluxo de exceção
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
+| P-01  | Usuário não conectado na internet para a visualização de todo o conteúdo do método Trezentos. |
 
 ### Regras de negócio
 
-
+|  ID  | Descrição | Passo do Fluxo Associado |
+|:----:|:---------:|:------------------------:|
+| RN01 | Deve ser iniciado o aplicativo para mostrar os dados fornecidos em formato de vídeo e em documentação escrita. | P-01 do Fluxo básico |
+| RN02 | Feito o login, poderá ser visualizado conteúdos a respeito do método Trezentos em formato de vídeo e documentação escrita. | P-02 do Fluxo alternativo |
 
 ### Pós-Condições
 
@@ -547,20 +576,35 @@ O aluno ajudado que vai avaliar o aluno ajudante, tem que ter feito a prova corr
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
+| P-01  | Professor entrará na sala desejada. |
+| P-02  | Professor entrará em cada grupo e fará a alteração das notas dos ajudados, fazendo com que consequentemente, seguindo o sistema de acréscimo predefinido, a nota dos ajudantes também se altere. |
 
 #### Fluxo alternativo
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
+| P-01  | Monitor entrará na sala desejada. |
+| P-02  | Monitor entrará em cada grupo e fará a alteração das notas dos ajudados, fazendo com que consequentemente, seguindo o sistema de acréscimo predefinido, a nota dos ajudantes também se altere. |
 
 #### Fluxo de exceção
 
+FE01 - Professor atualizando as notas
+
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
+| P-01  | Professor entrará na sala desejada. |
+| P-02  | Professor entrará em cada grupo e fará a alteração das notas, porém, talvez, por inexperiência com o aplicativo, pode alterar a nota de um outro aluno que não corresponde a nota que devia ser alterada mantendo a nota incorreta. |
+
+FE02 - Monitor atualizando as notas
+
+| Passo | Descrição | Referências |
+|:-----:|:---------:|:-----------:|
+| P-01  | Monitor entrará na sala desejada. |
+| P-02  | Monitor entrará em cada grupo e fará a alteração das notas, porém, talvez, por inexperiência com o aplicativo, pode alterar a nota de um outro aluno que não corresponde a nota que devia ser alterada mantendo a nota incorreta. |
 
 ### Regras de negócio
 
-
+Não se aplica.
 
 ### Pós-Condições
 
