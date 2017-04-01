@@ -1,11 +1,12 @@
-<!--
 # Histórico de Revisão
 
-|    Data    | Versão |                     Descrição                     |             Autor             |
-|:----------:|:------:|:-------------------------------------------------:|:-----------------------------:|
-| 28/03/2017 |   1.0  |                Estrutura de Tópicos               |          Gabriel Clímaco      |
-| 28/03/2017 |   1.1  | Construção do Documento | Gabriel Clímaco e Cecília Dib |
-| 28/03/2017 |   1.2  |                   Revisão do Documento                   |      Elmar Roberto     |
+|    Data    | Versão |        Descrição        |       Autor     |
+|:----------:|:------:|:-----------------------:|:---------------:|
+| 28/03/2017 |  1.0   |  Estrutura de Tópicos   | Gabriel Clímaco |
+| 28/03/2017 |  1.1   | Tópicos 1 e 7 | Gabriel Clímaco e Cecília Dib |
+|29/03/2017|1.2|Adicionando tópicos; Tópicos 2, 3, 4 e 5|Elmar Roberto  |
+| 30/03/2017 |   1.3  |  Tópicos 6 e 8   |  Elmar Roberto  |
+| 01/04/2017 |   1.4  |  Tópicos 6, 7, 8, 9 e 10 |  Elmar Roberto  |
 
 ----
 
@@ -13,172 +14,209 @@
 
 [1. Introdução](#1-introdução)
 
-[2. Metodologia]
+[2. Metodologia](#2-metodologia)
 
-[3. Papéis e Responsabilidade]
+[3. Processo de Gerência de Riscos](#3-processo-de-gerência-de-riscos)
 
-[4. Prazos associados]
+[4. Papéis e Responsabilidades](4#-papéis-e-responsabilidades)
 
-[5. Estratégia para gerenciamento dos riscos]
+[5. Prazos associados](5#-prazos-associados)
 
-[6. Identificação dos Riscos](#2-identificação-dos-riscos)
+[6. Categoria de Riscos](#6-categoria-dos-riscos)
 
-[6.1 Categoria dos Riscos](#21-categoria-dos-riscos)
+[6.1 Detalhamento da EAR](#61-detalhamento-da-ear)
 
-[6.1.1 Detalhamento da EAR](#211-detalhamento-da-ear)
+[6.1.1 Interno](#611-interno)
 
-[6.1.1.1 Técnico](#2111-técnico)
+[6.1.2 Externo](#612-externo)
 
-[6.1.1.2 Organizacional](#2112-organizacional)
+[7. Análise dos Riscos](#7-análise-dos-riscos)
 
-[6.1.1.3 Gerência](#2113-gerência)
+[8. Definições de Probabilidades e Impactos de Riscos](#8-definições-de-probabilidades-e-impactos-de-riscos)
 
-[6.1.1.4 Externo](#2114-externo)
+[9. Matriz de Probabilidade e Impacto](#9-matriz-de-probabilidade-e-impacto)
 
-[7. Análise dos Riscos](#3-análise-dos-riscos)
+[10. Controle e Rastreabilidade](#10-controle-e-rastreabilidade)
 
-[8. Definições de Probabilidades e impactos de riscos](#4-definições-de-probabilidades-e-impactos-de-riscos)
-
-[9. Matriz de Probabilidade e Impacto](#5-matriz-de-probabilidade-e-impacto)
-
-[10. Registro dos Riscos](#6-registro-dos-riscos)
-
-[10.1 Riscos Negativos](#61-riscos-negativos)
-
-[10.2 Riscos Positivos](#62-riscos-positivos)
-
-[11. Análise e Resposta aos Riscos](#7-análise-e-resposta-aos-riscos)
-
-[11.1 Riscos Negativos](#71-riscos-negativos)
-
-[11.2 Riscos Positivos](#72-riscos-positivos)
-
-----
--->
 # 1. Introdução
 
 <p align="justify">O propósito deste documento é identificar e mapear os riscos e as atividades relacionadas a ele e como estas serão estruturadas e executadas no decorrer do projeto. Essa abordagem se dá por necessária pois, na maioria dos projetos de Desenvolvimento de Software, os riscos são eminentes e devem ser gerenciados e controlados, a fim de garantir o sucesso dos produtos desenvolvidos e minimizar, fortemente, os percentuais de falhas e possíveis fracassos por conta de gestão.</p>
 
 # 2. Metodologia
+<p align="justify">&emsp;&emsp;A metodologia para o gerenciamento dos riscos será baseada no modelo espiral definido por Boehm em 2004, onde a cada ciclo da espiral, é feito uma análise de riscos para validação. Neste projeto, será feito uma adaptação do modelo, tanto para a parte inicial quanto para a final do projeto. Na parte inicial, as análises serão realizadas ao final de cada iteração e na parte final, as análises serão feitas ao final de cada sprint. 
+As ferramentas que serão utilizadas para a gerência dos riscos seguem uma ordem de apoio bem sincronizada: What if, “é uma técnica qualitativa de cunho geral, de simples aplicação e muito útil como primeira abordagem, na identificação e detecção de riscos, em qualquer fase do projeto ou processo.”[2], Checklist, “Trata-se de uma ferramenta de contribuição, uma vez que precisa que os riscos já tenham sido identificados anteriormente em outros processos. Serve para verificar a aplicação das medidas recomendadas em processos de análise de risco anteriores. ”[4], e as outras ferramentas de identificação listadas no PmBok, na visão geral do gerenciamento do tempo do projeto dentro de gerenciamento de riscos, serão detalhadas dentro do processo no tópico seguinte.
+Todos os dados que serão utilizados para gerenciar os riscos, são vindos do estudo feito por Cláudio Bezerra e Denis [5], onde no periódico deles é listado riscos comuns em projetos de software baseado no estudo de grandes nomes na área e também em pesquisas feitas por eles próprios e do PmBok, que é o guia central do projeto.</p>
 
-# 3. Papéis e Responsabilidade
+# 3. Processo de Gerência de Riscos
+<p align="justify">&emsp;&emsp;É definido, ainda no PMBOK, como será realizada a gerência, ou seja,a sequência de atividades que possibilitará o monitoramento dos riscos. Abaixo se encontra um diagrama que demonstra o processo que envolve este plano e logo em seguida é explicado cada etapa e sua associação com as ferramentas e fontes de dados escolhidos. O planejamento da gerência não é listado, pois já está fazendo parte da elaboração deste documento.</p>
 
-# 4. Prazos associados
+![etapasRiscos](https://cloud.githubusercontent.com/assets/18271197/24564316/d793807a-1627-11e7-829f-7f1d1ff5ea19.png)
 
-# 5. Estratégia para gerenciamento dos riscos
+* **Planejar o Gerenciamento dos Riscos**
+    * <u>Objetivo:</u> Nesta fase** é definido como as atividades de gerenciamento dos riscos serão dirigidas ao longo do projeto [1].
+    * <u>Ferramentas e técnicas:</u> Reuniões e opinião especializada.
+ 
+* **Identificar Riscos**
+    * <u>Objetivo:</u> O processo de determinação dos riscos que podem afetar o projeto e de documentação das suas características [1]. 
+    * <u>Ferramentas e técnicas:</u> What If, periódico de Cláudio Bezerra e Denis [5], análise de premissas e SWOT.
 
-# 6. Identificação dos Riscos
+* **Analisar Qualitativamente**
+    * <u>Objetivo:</u> O processo de priorização de riscos para análise ou ação posterior através da avaliação e combinação de sua probabilidade de ocorrência e impacto [1]. 
+    * <u>Ferramentas e técnicas:</u> Checklist, Avaliação de probabilidade e impacto dos riscos, matriz de probabilidade e impacto.
 
-<p align="justify">A identificação dos riscos é o processo pelo qual são identificados quais eventos ou condições podem afetar o projeto e onde são registradas as suas características. Como o projeto é dividido em diversas etapas, o processo de identificação de riscos é contínuo e acompanha toda a construção do produto, onde novos eventos podem ocorrer e se tornar-sem candidatos a riscos positivos e/ou negativos para o projeto.</p>
+* **Analisar Quantitativamente**
+    * <u>Objetivo:</u> O processo de analisar numericamente o efeito dos riscos identificados nos objetivos gerais do projeto.
+    * <u>Ferramentas e técnicas:</u> Técnica de coleta e apresentação de dados e opinião especializada.
 
-## 6.1 Categoria dos Riscos
+* **Planejar Respostas**
+    * <u>Objetivo:</u> O processo de desenvolvimento de opções e ações para aumentar as oportunidades e reduzir as ameaças aos objetivos do projeto.
+    * <u>Ferramentas:</u> Estratégias para riscos negativos ou ameaças, estratégias para riscos positivos ou oportunidades e estratégias de respostas de contingência.
 
-<p align="justify">A divisão dos riscos por meio de categorias facilita a ter uma visão mais ampla dos pontos “fracos” do projeto e que devem possuir uma maior atenção dos gestores. Essa categorização é possível de ser feita utilizando a Estrutura Analítica de Riscos (EAR), a qual ilustra as categorias dos riscos e sua hierarquia.</p>
+* **Monitorar**
+    * <u>Objetivo:</u> O processo de implementar planos de respostas aos riscos, acompanhar os riscos identificados, monitorar riscos residuais, identificar novos riscos e avaliar a eficácia do processo de gerenciamento dos riscos durante todo o projeto.
+    * <u>Ferramentas:</u> Reavaliação de riscos, revisão técnico em pares e reuniões.
 
+# 4. Papéis e Responsabilidades
+<p align="justify">&emsp;&emsp;Os papéis e responsabilidades do projeto foram determinadas de forma que todos os membro do time de gerência participem em conjunto do processo, nas áreas de identificação, no planejamento de respostas e no monitoramento colocando em prática as ferramentas escolhidas. Apenas no graus de análise qualitativa e quantitativa, o grupo será dividido para realizar essa atividade e assim, deixar partes da equipe para desenvolvimento de outras responsabilidades.</p>
 
+* **Planejar o Gerenciamento dos Riscos**
+    * **Papéis** 
+        * <u>Líder:</u> Elmar Roberto.
+        * <u>Apoio:</u> PmBok.
+        * <u>Membros de atividades:</u> Time de gerência. 
+    * **Responsabilidades** 
+        * <u>Líder:</u> Elaborar o plano de gerenciamento de riscos e liderar a reunião.
+        * <u>Apoio:</u> Fornecer embasamento para a atividade.
+        * <u>Membros de atividades:</u> Colocar em funcionamento e manter a prática das ferramentas em ótimo funcionamento.
+ 
+* **Identificar Riscos**
+    * **Papéis** 
+        * <u>Líder:</u> Elmar Roberto.
+        * <u>Apoio:</u> PmBok, periódico [5], What If, patrocinadora, cliente e time de gerência.
+        * <u>Membros de atividades:</u> Time de gerência. 
+    * **Responsabilidades** 
+        * <u>Líder:</u> Coordenar e validar a identificação e documentação dos riscos.
+        * <u>Apoio:</u> Fornecer embasamento para a atividade, gerar opinião especializada e apoio para identificação e realizar a análise das premissas e do SWOT.
+        * <u>Membros de atividades:</u> Elaborar o registro dos riscos.
 
-### 6.1.1 Detalhamento da EAR
+* **Analisar Qualitativamente**
+    * **Papéis** 
+        * <u>Líder:</u> Variável.
+        * <u>Apoio:</u> Registro dos riscos, Checklist e matriz de probabilidade e impacto.
+        * <u>Membros de atividades:</u> Variável.
+    * **Responsabilidades**
+        * <u>Líder:</u> Realizar toda a análise.
+        * <u>Apoio:</u> Fornecer embasamento para as atividades.
+        * <u>Membros de atividades:</u> Atualizar documentos.
+
+* **Analisar Quantitativamente**
+    * **Papéis**
+        * <u>Líder:</u> Variável.
+        * <u>Apoio:</u> Registro dos riscos, Checklist e patrocinadora.
+        * <u>Membros de atividades:</u> Variável.
+    * **Responsabilidades** 
+        * <u>Líder:</u> Realizar toda a análise.
+        * <u>Apoio:</u> Fornecer embasamento para as atividades.
+        * <u>Membros de atividades:</u> Atualizar documentos.
+
+* **Planejar Respostas**
+    * **Papéis**
+        * <u>Líder:</u> Variável.
+        * <u>Apoio:</u> Registro dos riscos e estratégias para os riscos.
+        * <u>Membros de atividades:</u> Time de gerência.
+    * **Responsabilidades** 
+        * <u>Líder:</u> Liderar planejamento.
+        * <u>Apoio:</u> Fornecer informações de registro e ações contrárias aos riscos.
+        * <u>Membros de atividades:</u> Planejar respostas e atualizar documentos.
+
+* **Monitorar**
+    * **Papéis**
+        * <u>Líder:</u> Variável.
+        * <u>Apoio:</u> Registro dos riscos.
+        * <u>Membros de atividades:</u> Time de gerência.
+    * **Responsabilidades**
+        * <u>Líder:</u> Coordenar monitoramento.
+        * <u>Apoio:</u> Fornecer informações de registro dos riscos.
+        * <u>Membros de atividades:</u> Relatar desempenho do trabalho, solicitar mudanças e atualizar documentos.
+
+# 5. Prazos associados
+<p align="justify">&emsp;&emsp;Como foi definido no tópico de metodologia, ao final de cada iteração ou sprint será realizada a análise e o planejamento das respostas. O monitoramento será feito ao longo de todo o processo. Mais precisamente, dois dias do final do tempo de iteração ou sprint, começará a gerência daquele ciclo de trabalho, no primeiro dia acontecerão as análises e planejamentos e no segundo dia terá e reavaliação para mudanças, pedido formal (volátil) e atualização de documentos (volátil).</p>
+
+# 6. Categoria de Riscos
+<p align="justify">&emsp;&emsp;O trabalho de Cláudio Bezerra e Denis [5] visa apresentar uma classificação alternativa de fatores abrangentes de risco com base em análise fatorial exploratória, utilizando o método PCA (Principal Component Analysis), na área de desenvolvimento de software. Com essa pesquisa, foram encontrados 7 fatores que podem aparecer potenciais riscos, onde 6 são relacionados internamente e um externamente. Para complementar os fatores externos, foi utilizado o PmBok que fornece um exemplo de EAR com algumas colocações externas.</p> 
+<p align="justify">&emsp;&emsp;A escolha da montagem da EAR veio pelo fato de dividir os riscos por meio de categorias facilita a ter uma visão mais ampla dos pontos “fracos” do projeto e que devem possuir uma maior atenção dos gestores. Essa categorização é possível de ser feita utilizando esse modelo, a qual ilustra bem as categorias dos riscos e sua hierarquia.</p>
+
+## 6.1 Destalhamento da EAR
+
+![ear](https://cloud.githubusercontent.com/assets/18271197/24579485/fd56b6ce-16cc-11e7-8368-9d597ecc51ac.png)
+
+### 6.1.1 Interno
+<p align="justify">&emsp;&emsp;Fatores internos são atribuições que podem afetar o projeto de dentro do contexto da equipe. São inerentes ao projeto, controlado pelo líder, que utiliza ações e atividades diretas para mitiga-los.[6]</p>
+<p align="justify">&emsp;&emsp;Tópicos definidos pela equipe para análise e controle dos riscos: Gerenciamento de Projetos, Equipe de Desenvolvimento, Técnico e Organizacional</p>
+
+### 6.1.2 Externo
+
+<p align="justify">&emsp;&emsp;Fatores externos são atribuições que podem afetar o projeto de fora do contexto da equipe. Podem ser influciados pelo líder, mas não é possível controlá-los [6]. Sendo assim, são colocadas formas de preveção contra esses tipos de riscos.</p>
+<p align="justify">&emsp;&emsp;Tópicos definidos pela equipe para análise e prevenção dos riscos: Cliente, Patrocinador, Mercado, Disciplinas Acadêmicas e Valor/Importância Atribuidos ao Projeto.</p>
 
 # 7. Análise dos Riscos
+<p align="justify">&emsp;&emsp;Em um Projeto de Software, os riscos podem causar grande impacto caso não sejam bem mapeados e, visto isso, qualquer tipo de risco deve ser identificado e analisado cautelosamente. Devido essa necessidade, foi definido quatro atributos para analisar os riscos (Probabilidade, Impacto, Objetivos e Prioridade).</p>
 
-<p align="justify">Em um Projeto de Software, os riscos podem causar grande impacto caso não sejam bem mapeados e, visto isso, qualquer tipo de risco deve ser identificado e analisado cautelosamente. Devido essa necessidade, foi definido três atributos para analisar os riscos (Probabilidade, Impacto e Interesse).</p>
+<p align="justify">Relacionado às possibilidades e chances de acontecer o risco, quantificando o efeito potencial sobre o risco no projeto, comumente relacionados a escopo, custo, qualidade e tempo e definindo as prioridades, foram classificados sete níveis distintos: Insignificante, Muito Baixa, Baixa, Média, Alta, Muito Alta e Crítica.</p>
 
-<p align="justify">Relacionado às possibilidades e chances do de acontecer o risco, a probabilidade pode ser classificada em três níveis distintos: Baixa, Média e Alta.</p>
+# 8. Definições de Probabilidades e Impactos de Riscos
 
-<p align="justify">Quantificando o efeito potencial sobre o risco no projeto, comumente relacionados a escopo, custo e tempo, o impacto pode ser classificado em três: Baixo, Médio e Alto.</p>
+<p align="justify">&emsp;&emsp;Dentro do planejamento do projeto deve-se haver algum tipo de medição para definir o peso dos riscos encontrados. Logo abaixo, se encontra as tabelas de probabilidade e de condições para impactos no projeto. Os intervalos e pesos foram definidos pela equipe por meio de reunião.</p>
 
-<p align="justify">Baseando-se nos dois atributos citados acima e nas chances de ocorrer, há o produto entre a Probabilidade e o Impacto, que é o Interesse. Nele é estipulado o interesse da organização em determinado risco, definidos, também, em três níveis diferentes: Baixo. Médio e Alto. O Interesse pode ser observado pela Matriz Probabilidade/Impacto, que pode ser observada  seguir:</p>
+Tabela 1 - Relação entre Probabilidades e Pesos
+|   Probabilidade    | Intervalo  | Peso (P)  |
+|--------------------|:----------:|:---------:|
+| **Insignificante** | 1% - 5%    |    0,1    |
+|  **Muito Baixa**   | 6% - 10%   |    0,2    |
+|     **Baixa**      | 11% - 15%  |    0,3    |
+|     **Média**      | 16% - 25%  |    0,5    |
+|      **Alta**      | 26% - 40%  |    0,8    |
+|  **Muito Alta**    | 41% - 60%  |    1,2    |
+|   **Crítica**      | 61% - 100% |     2     |
 
-# 8. Definições de Probabilidades e impactos de riscos
+<p align="justify">&emsp;&emsp;Os objetivos da tabela abaixo foram escolhidos com base na visão dos gerentes de projeto resumindo de forma significativa a estrutura analítica construída.</p>
 
-A tabela abaixo define os intervalos para o peso de cada risco listado.
-
-| Probabilidade |  Intervalo | Peso |
-|:-------------:|:----------:|:----:|
-|  Muito Baixa  |  1% - 20%  |   1  |
-|     Baixa     |  21% - 40% |   2  |
-|     Média     |  41% - 60% |   3  |
-|      Alta     |  61% - 80% |   4  |
-|   Muito Alta  | 81% - 100% |   5  |
+TAbela 2 - Condições e Tolerâncias para as Escalas de Impacto de um Risco
+|Escalas/Objetivos|Custo|Tempo|Escopo|Qualidade|
+|--|:--:|:--:|:--:|:--:|
+|**Insignificante**|Aumento insignificante|Aumento insignificante|Diminuição insignificante|Degradação insignificante|
+|  **Muito Baixa**   |Aumento negociável|Aumento dentro do esperado|Diminuição dentro do esperado|Somente aplicações muito exigentes são afetadas|
+|     **Baixa**      |> 11% - 15% do custo|Aumento negociável|Diminuição negociável|Redução da qualidade requer aprovação do patrocinador|
+|     **Média**      |> 16% - 25% do custo|> 16% - 25% do tempo|Áreas secundárias do escopo afetadas|Redução do escopo inaceitável para o patrocinador|
+|      **Alta**      |Aumento de mais da metade de recursos previstos|> 26% - 40% do tempo|Áreas principais do escopo afetadas|Produto final do projeto é efetivamente inútil|
+|  **Muito Alta**    |Recursos com falhas ou defeitos|Trabalho extremamente lento|Redução do escopo inaceitável para o patrocinador|=|
+|   **Crítica**      |Recursos inúteis|Estouro de tempo de transição rentável|Produto final do projeto é efetivamente inútil|=|
 
 # 9. Matriz de Probabilidade e Impacto
 
-Na matriz abaixo é definido a distribuição de pesos para as atribuições de impacto e probabilidade
+<p align="justify">&emsp;&emsp;Na matriz abaixo é definido as distribuições de pesos para relação entre impacto e probabilidade.</p>
 
-| Probabilidade\Impacto | Muito Baixo | Baixo | Médio | Alto | Muito Alto |
-|:---------------------:|:-----------:|:-----:|:-----:|:----:|:----------:|
-|      Muito Baixa      |      1      |   2   |   3   |   4  |      5     |
-|         Baixa         |      2      |   4   |   6   |   8  |     10     |
-|         Média         |      3      |   6   |   9   |  12  |     15     |
-|          Alta         |      4      |   8   |   12  |  16  |     20     |
-|       Muito Alta      |      5      |   10  |   15  |  20  |     25     |
+|Probabilidade\Impacto|  I  |  MB |  B  |  M  |  A  |  MA |  C  |
+|:-------------------:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|**Insignificante(I)**| 0,1 | 0,2 | 0,3 | 0,5 | 0,8 | 1,2 |  2  |
+| **Muito Baixa(MB)** | 0,2 | 0,3 | 0,5 | 0,8 | 1,2 |  2  | 2,5 |
+|    **Baixa(B)**     | 0,3 | 0,5 | 0,8 | 1,2 |  2  | 2,5 |  3  |
+|    **Média(M)**     | 0,5 | 0,8 | 1,2 |  2  | 2,5 |  3  | 3,5 |
+|    **Alta(A)**      | 0,8 | 1,2 |  2  | 2,5 |  3  | 3,5 |  4  |
+| **Muito Alta(MA)**  | 1,2 |  2  | 2,5 |  3  | 3,5 |  4  | 4,5 |
+|   **Crítica(C)**    |  2  | 2,5 |  3  | 3,5 |  4  | 4,5 |  5  |
 
 Com base na matriz elaborada é possível definir a faixa de peso para as prioridades.
 
-|  Prioridade |  Peso |
-|:-----------:|:-----:|
-| Muito Baixa |  1-5  |
-|    Baixa    |  6-10 |
-|    Média    | 11-15 |
-|     Alta    | 16-20 |
-|  Muito Alta | 21-25 |
-<!--
-# 10. Registro dos Riscos
+|     Prioridade   |     Peso    |
+|:----------------:|:-----------:|
+|**Insignificante**|  0,1 - 0,2  |
+|  **Muito Baixa** |  0,3 - 0,5  |
+|     **Média**    |  0,8 - 1,2  |
+|      **Alta**    |   2 - 2,5   |
+|  **Muito Alta**  |   3 - 3,5   |
+|  **Muito Alta**  |   4 - 4,5   |
+|    **Crítica**   |      5      |
 
-## 10.1 Riscos Negativos
-
-|                               Causa                               | Risco |                                     Descrição                                     |                                   Impacto                                  |
-|:-----------------------------------------------------------------:|:-----:|:---------------------------------------------------------------------------------:|:--------------------------------------------------------------------------:|
-|                   Inexperiência com a linguagem                   |  RN01 |                   Dificuldades na implementação e na arquitetura                  |                     Produtividade e entrega do sistema                     |
-|           Falha na percepção de restrições tecnológicas           |  RN02 |                Não saber o que pode realizar futuramente no projeto               |                         Empacar e atrasar a entrega                        |
-|       Baixo engajamento por parte dos envolvidos no projeto       |  RN03 |                      Pouco trabalho realizado por integrantes                     |                           Trabalho sobrecarregado                          |
-|       Partes envolvidas não cientes dos desafios do projeto       |  RN04 |      Deixar as atividades para o final do tempo por não saber a complexidade      |                      Não conseguir entregar o sistema                      |
-|       Responsabilidades da equipe de projeto não delineadas       |  RN05 |                 Atividades sem responsáveis definidos formalmente                 |                       Partes incompletas do trabalho                       |
-|                Cancelamento ou Suspensão do projeto               |  RN06 |                        Cancelar o projeto por algum motivo                        |                           Não entregar o sistema                           |
-|                        Escopo mal planejado                       |  RN07 |                         Não definir corretamente o escopo                         |                    Mudança de escopo e atraso no projeto                   |
-|                   Pouca disponibilidade de tempo                  |  RN08 |               Integrantes com pouco tempo disponível para trabalhar               |         Atraso nos tempos do projeto ou atividades sobrecarregadas         |
-|                       Falha no planejamento                       |  RN09 |                  Planejar o projeto de forma ociosa ou desatenta                  |                    Entregas erradas e atraso na entrega                    |
-| Falha na comunicação com o cliente e na elicitação dos requisitos |  RN10 |                   Produto não atender as expectativas do cliente                  |                   Produto não ser utilizado pelo cliente                   |
-|                            Desmotivação                           |  RN11 |                          Baixo rendimento dos integrantes                         |                         Atraso nas datas cronograma                        |
-|                            Desistência                            |  RN12 |                    Integrantes da equipe desistirem da matéria                    | Atividades sobrecarregadas, mudança de planejamento e atraso no cronograma |
-|                      Complexidade da solução                      |  RN13 |              Integrantes da equipe não entenderem a lógica da solução             |                      O não cumprimento dos requisitos                      |
-|                    Integração do Banco de Dados                   |  RN14 |          Equipe não conseguir integrar o banco da ERP ao sistema proposto         |  A não aquisição dos principais,dados para que o sistema proposto funcione |
-|            Falha na comunicação entre o membros do time           |  RN15 | Equipe com baixa comunicação e assim, baixo entendimento de atividades e processo |                            Projeto mal engajado                            |
-|                        Greve Universitária                        |  RN16 |                           Paralisação do semestre letivo                          |                              Parada do projeto                             |
-
-## 10.2 Riscos Positivos
-
-|          Causa          | Risco |                       Descrição                      |                         Impacto                         |
-|:-----------------------:|:-----:|:----------------------------------------------------:|:-------------------------------------------------------:|
-| Produto bem estruturado |  RP01 | O sistema atende perfeitamente todas as necessidades |         Cliente desejar continuidade no projeto         |
-|        Motivação        |  RP02 |            Alto rendimento dos integrantes           | Término adiantado de atividades proporcionando revisões |
-
-# 11. Análise e Resposta aos Riscos
-
-## 11.1 Riscos Negativos
-
-| Risco | Probabilidade |   Impacto  |  Prioridade |                            Ação                            |
-|:-----:|:-------------:|:----------:|:-----------:|:----------------------------------------------------------:|
-|  RN01 |   Muito Alta  |    Médio   |  Muito Alta |                 Mitigar - estudo controlado                |
-|  RN02 |   Muito Alta  |    Baixo   |  Muito Alta |                 Mitigar - estudo controlado                |
-|  RN03 |   Muito Alta  |    Alto    |  Muito Alta |               Mitigar - técnicas de motivação              |
-|  RN04 |   Muito Alta  |    Médio   |  Muito Alta |            Prevenir - estudar projetos parecidos           |
-|  RN05 |      Alta     |    Alto    |    Médio    |                Mitigar - Separar atividades                |
-|  RN06 |  Muito Baixa  | Muito Alto |  Muito Alta |                          Independe                         |
-|  RN07 |      Alta     | Muito Alto |  Muito Alta |              Prevenir - planejar rigorosamente             |
-|  RN08 |     Média     |    Alto    |    Média    |            Mitigar - definir tempos de trabalho            |
-|  RN09 |   Muito Alta  | Muito Alto |  Muito Alta |              Prevenir - planejar rigorosamente             |
-|  RN10 |     Baixa     | Muito Alto |  Muito Alta |             Prevenir - reuniões bem planejadas             |
-|  RN11 |      Alta     | Muito Alto |    Média    |               Mitigar - técnicas de motivação              |
-|  RN12 |      Alta     | Muito Alto |    Média    | Prevenir - procurar sempre ajudar membros com dificuldades |
-|  RN13 |   Muito Alta  | Muito Alto |  Muito Alta |         Mitigar - realizar treinamentos em conjunto        |
-|  RN14 |      Alta     | Muito Alto |  Muito Alta |            Mitigar - estudo continuo e rigoroso            |
-|  RN15 |  Muito Baixa  |    Alto    |     Alto    |      Prevenir - plano de gerenciamento de comunicações     |
-|  RN16 |  Muito Baixa  | Muito Alto | Muito Baixa |                        Independente                        |
-
-## 11.2 Riscos Posistivos
-
-| Risco | Probabilidade | Impacto | Prioridade |               Ação               |
-|:-----:|:-------------:|:-------:|:----------:|:--------------------------------:|
-|  RN01 |     Média     |   Alto  |    Alta    |   Maximizar - empenho de todos   |
-|  RN02 |     Média     |   Alto  |    Média   | Explorar - técnicas de motivação | -->
+# 10. Controle e Rastreabilidade
+<p align="justify">&emsp;&emsp;Utilizando este documento como base, é possível elaborar o Registro dos Riscos (RR) para se ter noção de todos os riscos que podem afetar o projeto de forma negativa ou positiva. Os riscos sendo mapeados no RR, é possível ter a noção da prioridade e forma de controle de cada um criando assim, a rastreabilidade de todos. Para garantir a qualidade das atividades de controle sobre os riscos, serão feitas inspeções informais ao final de toda iteração ou sprint elaborando assim, um relatório de controle com situação de combate, prioridade e pedidos de mudanças sobre os riscos monitorados.</p>
