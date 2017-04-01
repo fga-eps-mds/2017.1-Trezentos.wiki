@@ -253,21 +253,57 @@ O aplicativo deve ser iniciado, o professor deve estar cadastrado (UC-01) e loga
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
-| P-01  |
-| P-01  |
-| P-01  |
-| P-01  |
-| P-01  |
+| P-01  | O professor solicita a criação de uma nova sala. |
+| P-02  | É solicitado a inserção do nome da sala, o número de alunos por grupo. |
+| P-03  | O sistema valida os dados e cria a sala. |
+| P-04  | O professor pode criar novas provas. | FA02 |
+| P-05  | O professor pode editar informações das provas. | FA03 |
+| P-06  | O professor pode editar as informações da sala. | FA01 |
+| P-07  | O professor pode excluir a sala. | FA04 |
 
 #### Fluxo alternativo
 
+FA01 - Edição de informações da sala
+
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
+| P-01  | O professor solicita a edição de informações da sala. |
+| P-02  | Uma página de edição com as informações da sala é aberta. |
+| P-03  | O professor realiza as devidas modificações. |
+| P-04  | O sistema valida as modificações. |
+
+FA02 - Criação de novas prova
+
+| Passo | Descrição | Referências |
+|:-----:|:---------:|:-----------:|
+| P-01  | O professor solicita a criação de uma nova prova para a sala. |
+| P-02  | É solicitado a inserção do nome da prova, a nota de corte e a nota de acréscimo. |
+| P-03  | O sistema valida os dados e cria a prova. |
+
+FA03 - Edição de informações da prova
+
+| Passo | Descrição | Referências |
+|:-----:|:---------:|:-----------:|
+| P-01  | O professor solicita a edição de informações da prova. |
+| P-02  | Uma página de edição com as informações da prova é aberta. |
+| P-03  | O professor realiza as devidas modificações. |
+| P-04  | O sistema valida as modificações. |
+
+FA04 - Exclusão da sala
+
+| Passo | Descrição | Referências |
+|:-----:|:---------:|:-----------:|
+| P-01  | O professor solicita para que o sistema exclua  sua sala. |
+| P-02  | O sistema pede a confirmação da ação. |
+| P-03  | O professor confirma a ação. |
+| P-04  | O sistema exclui a sala. |
 
 #### Fluxo de exceção
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
+| P-01  | O sistema verifica que os dados inseridos para a criação da sala são inválidos ou insuficientes. |
+| P-02  | O sistema volta para o P-02 do fluxo básico. |
 
 ### Regras de negócio
 
@@ -300,6 +336,9 @@ O professor deve estar cadastrado (UC-01), logado (UC-02) no sistema, ter criado
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
+| P-01  |
+| P-01  |
+| P-01  |
 
 #### Fluxo alternativo
 
