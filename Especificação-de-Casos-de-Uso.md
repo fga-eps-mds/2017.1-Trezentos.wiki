@@ -2,7 +2,14 @@
 
 |    Data    | Versão |                                         Modificação                                        |                Autor                |
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:-----------------------------------:|
-
+| 23/03/2017 | 1.0 | Criação do documento e finalização do tópico 1 e início do tópico 4 | Guilherme Augusto |
+| 24/03/2017 | 1.1 | Inclusão de informações no primeiro e segundo Caso de Uso | Arthur Diniz |
+| 24/03/2017 | 1.2 | Inclusão de informações no quarto Caso de Uso | Weyler Almeida |
+| 25/03/2017 | 1.3 | Finalização do nono Caso de Uso | Guilherme Augusto |
+| 25/03/2017 | 1.4 | Finalização do primeiro Caso de Uso e inclusão de informações nos casos 5, 7 e 10 | Arthur Diniz, Guilherme Augusto, Guilherme Lacerda, Weyler Almeida |
+| 26/03/2017 | 1.5 | Finalização do tópico 2 e 4 nos casos de uso de 1 a 9 | Todos |
+| 31/03/2017 | 1.6 | Finalização do tópico 4 e inclusão do diagrama de casos de uso | Guilherme Augusto | 
+| 31/03/2017 | 1.7 | Revisão do documento e adaptação de dados incorretos | Guilherme Augusto, Bruna Pinos |
 
 # Sumário
 
