@@ -61,14 +61,14 @@
 
 # Referências
 
-MELO, Thalisson; ALVES, Álax; MARTINS, Lucas; RICHARD, Matheus; BERNARDO, Matheus de Sousa; Joranhezon. Owla: Documento de especificação de casos de uso.
+> MELO, Thalisson; ALVES, Álax; MARTINS, Lucas; RICHARD, Matheus; BERNARDO, Matheus de Sousa; Joranhezon. Owla: Documento de especificação de casos de uso.
 Disponível em: <https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso>. Acesso em: 26 mar. 2017.
 
-SANT’ANA, Guilherme; SALES, Pedro. Cidade Democrática: Documento de especificação de casos de uso. Disponível em: <https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso>. Acesso em: 26 mar. 2017.
+> SANT’ANA, Guilherme; SALES, Pedro. Cidade Democrática: Documento de especificação de casos de uso. Disponível em: <https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso>. Acesso em: 26 mar. 2017.
 
-Universidade Federal do Paraná, FUNPAR. RUP - Especificação de Casos de Uso: Template base para construção do documento de especificação de casos de uso. Disponível em: <http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/req/rup_ucspec.htm>. Acesso em: 26 mar. 2017.
+> Universidade Federal do Paraná, FUNPAR. RUP - Especificação de Casos de Uso: Template base para construção do documento de especificação de casos de uso. Disponível em: <http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/req/rup_ucspec.htm>. Acesso em: 26 mar. 2017.
 
-Universidade Federal do Paraná, FUNPAR. RUP - Diretrizes: Regras de Negócios.
+> Universidade Federal do Paraná, FUNPAR. RUP - Diretrizes: Regras de Negócios.
 Disponível em: <http://www.funpar.ufpr.br:8080/rup/process/modguide/md_brule.htm>. Acesso em: 26 mar. 2017.
 
 # Diagrama de Casos de Uso
