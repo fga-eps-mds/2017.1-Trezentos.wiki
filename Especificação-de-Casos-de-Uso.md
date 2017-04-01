@@ -45,6 +45,7 @@
 ***
 
 # Introdução
+<p align="justify"> &emsp;&emsp;Este documento tem como objetivo apresentar, detalhadamente, cada processo das funcionalidades do aplicativo Trezentos. Para isso, será utilizado os métodos de descrição de caso de uso, que irá descrever todo o comportamento do sistema de acordo com as interações dos usuários.</p> 
 
 # Referências
 
@@ -68,7 +69,7 @@ Disponível em: <http://www.funpar.ufpr.br:8080/rup/process/modguide/md_brule.ht
 
 ### Descrição
 
-Este Caso de Uso tem como finalidade cadastrar qualquer tipo de usuário, permitindo o acesso às funcionalidades do aplicativo Trezentos, exigindo dados básicos como nome completo, e-mail, senha e confirmação da senha, para ser efetuado o registro dos dados no banco de dados.
+<p align="justify"> &emsp;&emsp;Este Caso de Uso tem como finalidade cadastrar qualquer tipo de usuário, permitindo o acesso às funcionalidades do aplicativo Trezentos, exigindo dados básicos como nome completo, e-mail, senha e confirmação da senha, para ser efetuado o registro dos dados no banco de dados.</p>
 
 ### Atores
 
@@ -128,7 +129,7 @@ O usuário está cadastrado.
 
 ### Descrição
 
-Este Caso de Uso tem como finalidade gerenciar o login do usuário. Nesse processo, será feita a solicitação do e-mail cadastrado e da senha correspondente ao e-mail. A questão de gerenciamento de login dá-se apenas a verificação dos dados do e-mail e da senha com os conteúdos do banco de dados.
+<p align="justify"> &emsp;&emsp;Este Caso de Uso gerencia o login do usuário. Nesse processo, será feita a solicitação do e-mail cadastrado e da senha correspondente ao e-mail. A questão de gerenciamento de login dá-se apenas a verificação dos dados do e-mail e da senha com os conteúdos do banco de dados.</p>
 
 ### Atores
 
@@ -179,7 +180,7 @@ O usuário é redirecionado para a tela principal do aplicativo.
 
 ### Descrição
 
-Este caso de uso tem a finalidade de permitir o usuário visualizar os dados das salas referente a permissão de cada tipo de usuário. Para o Aluno, os dados da sala serão apenas os nomes e notas dos integrantes correspondentes ao seu grupo, já, para o Professor e o Monitor, os dados de todos os grupos serão mostrados, incluindo a nota e o nome dos integrantes da sala. 
+<p align="justify"> &emsp;&emsp;Este caso de uso deve permitir o usuário visualizar os dados das salas referente a permissão de cada tipo de usuário. Para o Aluno, os dados da sala serão apenas os nomes e notas dos integrantes correspondentes ao seu grupo, já, para o Professor e o Monitor, os dados de todos os grupos serão mostrados, incluindo a nota e o nome dos integrantes da sala.</p> 
 
 ### Atores
 
@@ -221,7 +222,7 @@ O usuário visualiza os dados da sala.
 
 ### Descrição
 
-Este caso de uso tem por finalidade realizar a gestão de uma sala, ou seja, criá-la, editá-la ou excluí-la. Na criação de uma sala, será solicitado nome e o número de alunos por grupo, e além disso, contém um sistema de ordenação de provas, para a ocorrência de várias avaliações em uma única disciplina. Neste sistema de ordenação, o professor elabora um campo prova, onde decide a nota de corte e à ser acrescida, que pode ser modifica a necessidade.
+<p align="justify"> &emsp;&emsp;Neste caso de uso ocorre a gerência de uma sala, ou seja, criá-la, editá-la ou excluí-la. Na criação de uma sala, será solicitado nome e o número de alunos por grupo, e além disso, contém um sistema de ordenação de provas, para a ocorrência de várias avaliações em uma única disciplina. Neste sistema de ordenação, o professor elabora um campo prova, onde decide a nota de corte e à ser acrescida, que pode ser modifica a necessidade.</p>
 
 ### Atores
 
@@ -304,7 +305,7 @@ A sala é criada, podendo ser editada ou excluída.
 
 ### Descrição
 
-Este caso de uso tem por finalidade a atualização das notas de estudantes  que foram ajudados após a realização do método trezentos. Após pelo menos uma prova efetuada com as notas lançadas e o método aplicado, uma segunda prova será aplicada pelo professor que logo após irá atualizar a nota da primeira prova lançada.
+<p align="justify"> &emsp;&emsp;Este caso de uso tem como propósito a atualização das notas de estudantes  que foram ajudados após a realização do método trezentos. Após pelo menos uma prova efetuada com as notas lançadas e o método aplicado, uma segunda prova será aplicada pelo professor que logo após irá atualizar a nota da primeira prova lançada.</p>
 
 ### Atores
 
@@ -353,7 +354,8 @@ As notas serão atualizadas.
 
 ### Descrição
 
-Este caso de uso tem como finalidade de, por meio de uma senha, o aluno entrar na sala criada pelo professor com ele confirmando sua entrada.
+
+<p align="justify"> &emsp;&emsp;Neste caso de uso, por meio de uma senha, o aluno entra na sala criada pelo Professor e este confirma a entrada.</p>
 
 ### Atores
 
@@ -400,7 +402,8 @@ Os alunos serão aceitos/cadastrados a partir da senha fornecida pelo professor.
 
 ### Descrição
 
-Este caso de uso tem por finalidade dividir os alunos em grupos de estudo para que seja aplicado o método Trezentos. Em primeira instância o sistema irá fazer uma sugestão de grupos, podendo ser modificados depois pelo professor.
+
+<p align="justify"> &emsp;&emsp;Este caso de uso detem o intuito de dividir os alunos em grupos de estudo para que seja aplicado o método Trezentos. Em primeira instância o sistema irá fazer uma sugestão de grupos, podendo ser modificados depois pelo professor.</p>
 
 ### Atores
 
@@ -445,7 +448,8 @@ Os grupos para a aplicação do método são criados.
 
 ### Descrição
 
-Neste Caso de Uso os alunos integrados a sala e respectivamente em seus grupos realizam uma avaliação para cada ajudante ou ajudado integrante no grupo. Os alunos que receberam ajuda avaliam seus tutores, da mesma forma os tutores fazem uma auto-avaliação. Dessa forma, os tutores receberão uma nota de acordo com o feedback.
+
+<p align="justify"> &emsp;&emsp;Neste Caso de Uso os alunos integrados a sala e respectivamente em seus grupos realizam uma avaliação para cada ajudante ou ajudado integrante no grupo. Os alunos que receberam ajuda avaliam seus tutores, da mesma forma os tutores fazem uma auto-avaliação. Dessa forma, os tutores receberão uma nota de acordo com o <i>feedback</i>.</p>
 
 ### Atores
 
@@ -494,7 +498,8 @@ As variáveis para o cálculo estão definidas.
 
 ### Descrição
 
-Este Caso de Uso tem como finalidade mostrar os documentos e vídeos a respeito do método dos Trezentos. Para visualizar, o usuário não tem a necessidade de realizar o cadastro, porém, mesmo com o cadastro e o login feito, os dados relacionados ao método poderão ser visualizados.
+
+<p align="justify"> &emsp;&emsp;Este Caso de Uso possui o objetivo de mostrar os documentos e vídeos a respeito do método dos Trezentos. Para visualizar, o usuário não tem a necessidade de realizar o cadastro, porém, mesmo com o cadastro e o login feito, os dados relacionados ao método poderão ser visualizados.</p>
 
 ### Atores
 
@@ -544,7 +549,8 @@ Continuar mantendo o aplicativo aberto e a conexão de internet.
 
 ### Descrição
 
-Este caso de uso representa a atualização final das notas dos alunos, após a prova e o feedback feito pelos integrantes de todos os grupos. Sua finalidade é atualizar as notas com os acréscimos aos alunos ajudantes de acordo com o rendimento e o feedback dados por parte dos ajudados.
+
+<p align="justify"> &emsp;&emsp;Este caso de uso representa a atualização final das notas dos alunos, após a prova e o feedback feito pelos integrantes de todos os grupos. Sua finalidade é atualizar as notas com os acréscimos aos alunos ajudantes de acordo com o rendimento e o <i>feedback</i> dados por parte dos ajudados.</p>
 
 ### Atores
 
