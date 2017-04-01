@@ -22,7 +22,7 @@
 
 [5. Prazos associados](5#-prazos-associados)
 
-[6. Categoria de Riscos](#6-categoria-dos-riscos)
+[6. Categoria de Riscos](#6-categoria-de-riscos)
 
 [6.1 Detalhamento da EAR](#61-detalhamento-da-ear)
 
