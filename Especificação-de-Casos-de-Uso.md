@@ -16,26 +16,6 @@
 
  >[4.1 UC01 - Cadastrar Usuário](#41-UC01---cadastrar-usuário)
 
-  >>[4.1.1 Descrição](#411-descrição)
-
-  >>[4.1.2 Atores](#412-atores)
-
-  >>[4.1.3 Pré-Condições](#413-pré-condições)
-
-  >>[4.1.4 Fluxo de eventos](#414-fluxo-de-eventos)
-
-
-   >>>[4.1.4.1 Fluxo básico](#4141-fluxo-básico)
-
-   >>>[4.1.4.2 Fluxo alternativo](#4142-fluxo-alternativo)
-
-   >>>[4.1.4.3 Fluxo de exceção](#4143-fluxo-de-exceção)
-
- 
-  >>[4.1.5 Regras de negócio](#415-regras-de-negócio)
-
-  >>[4.1.6 Pós-Condições](#416-pós-condições)
-
  >[4.2 UC02 - Gerenciar login](#42-UC02---gerenciar-login)
 
  >[4.3 UC03 - Visualizar dados da sala](#43-UC03---visualizar-dados-da-sala)
