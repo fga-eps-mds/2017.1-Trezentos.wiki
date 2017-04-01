@@ -169,6 +169,7 @@ Todos os dados que serão utilizados para gerenciar os riscos, são vindos do es
 <p align="justify">&emsp;&emsp;Dentro do planejamento do projeto deve-se haver algum tipo de medição para definir o peso dos riscos encontrados. Logo abaixo, se encontra as tabelas de probabilidade e de condições para impactos no projeto. Os intervalos e pesos foram definidos pela equipe por meio de reunião.</p>
 
 Tabela 1 - Relação entre Probabilidades e Pesos
+
 |   Probabilidade    | Intervalo  | Peso (P)  |
 |--------------------|:----------:|:---------:|
 | **Insignificante** | 1% - 5%    |    0,1    |
@@ -182,6 +183,7 @@ Tabela 1 - Relação entre Probabilidades e Pesos
 <p align="justify">&emsp;&emsp;Os objetivos da tabela abaixo foram escolhidos com base na visão dos gerentes de projeto resumindo de forma significativa a estrutura analítica construída.</p>
 
 TAbela 2 - Condições e Tolerâncias para as Escalas de Impacto de um Risco
+
 |Escalas/Objetivos|Custo|Tempo|Escopo|Qualidade|
 |--|:--:|:--:|:--:|:--:|
 |**Insignificante**|Aumento insignificante|Aumento insignificante|Diminuição insignificante|Degradação insignificante|
