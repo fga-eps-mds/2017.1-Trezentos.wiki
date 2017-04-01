@@ -47,19 +47,19 @@
 
 # 1 Introdução
 
-O objetivo deste documento é especificar a arquitetura de software utilizada no desenvolvimento do aplicativo dos Trezentos, implicando em um melhor entendimento dos requisitos e da estrutura por parte dos desenvolvedores.
+<p align="justify"> &emsp;&emsp;O objetivo deste documento é especificar a arquitetura de software utilizada no desenvolvimento do aplicativo dos Trezentos, implicando em um melhor entendimento dos requisitos e da estrutura por parte dos desenvolvedores.</p>
 
 ## 1.1 Finalidade
 
-Este documento apresenta uma visão abrangente da arquitetura do sistema e utiliza uma série de visões arquiteturais diferentes para ilustrar os diversos aspectos do sistema. Sua intenção é capturar e transmitir as decisões significativas do ponto de vista da arquitetura que foram tomadas em relação ao sistema.
+<p align="justify"> &emsp;&emsp;Este documento apresenta uma visão abrangente da arquitetura do sistema e ilustrar os diversos aspectos deste. Sua intenção é capturar e transmitir as decisões significativas do ponto de vista da arquitetura que foram tomadas em relação ao sistema.</p>
 
 ## 1.2 Escopo
 
-O aplicativo dos Trezentos é um software projetado para automatização e digitalização da metodologia dos Trezentos, idealizada pelo professor Ricardo Fragelli. A arquitetura utilizada no projeto será especificada neste documento, o qual auxiliará nas decisões e maximizará a objetividade do desenvolvimento.
+<p align="justify"> &emsp;&emsp;O aplicativo dos Trezentos é um software projetado para automatização e digitalização da metodologia dos Trezentos, idealizada pelo professor Ricardo Fragelli. A arquitetura utilizada no projeto será especificada neste documento, o qual auxiliará nas decisões e maximizará a objetividade do desenvolvimento.</p>
 
 ## 1.3 Visão Geral
 
-O documento trará em seu escopo, uma abordagem mais detalhada sobre os requisitos e sobre a arquitetura utilizados e declaradas no software. Esclarecendo as dúvidas, assim, facilitando o desenvolvimento.
+<p align="justify"> &emsp;&emsp;O documento trará em seu escopo, uma abordagem mais detalhada sobre os requisitos e sobre a arquitetura utilizados e declaradas no software. Esclarecendo as dúvidas, assim, facilitando o desenvolvimento.</p>
 
 Segue a estrutura do documento:
 
@@ -104,7 +104,7 @@ As restrições de arquitetura do projeto são:
  * Disponibilizar o aplicativo para plataforma <i>Android API 15</i>;
  * Conexão com a internet necessária.
 
-As metas do projeto são: 
+As metas do projeto são:
 
  * Disponibilizar uma interface que seja intuitiva, minimalista e ágil.
  * Utilizar  a arquitetura MVC para promover uma boa organização na parte da construção do código, adaptando para uma melhor manutenibilidade durante e após o desenvolvimento.
@@ -147,21 +147,21 @@ As metas do projeto são:
 
 ![diagrama de pacotes](https://cloud.githubusercontent.com/assets/26308278/24575617/81346186-1681-11e7-8e9e-22b94584f9d9.jpg)
 
-O modelo MVC pode ser claramente visualizado no pacote <i>java/fga/mds/gpp/trezentos</i>, no qual percebe-se os pacotes <i>Model, View, Controller e DAO</i>. Para melhor esclarecimento, será explicitado os pacotes representados no diagrama de pacotes:
+<p align="justify"> &emsp;&emsp;O modelo MVC pode ser claramente visualizado no pacote <i>java/fga/mds/gpp/trezentos</i>, no qual percebe-se os pacotes <i>Model, View, Controller e DAO</i>. Para melhor esclarecimento, será explicitado os pacotes representados no diagrama de pacotes:</p>
 
-O pacote <i>Model</i> apresentará as classes que servirão como modelo para as entidades da aplicação.
+* O pacote <i>Model</i> apresentará as classes que servirão como modelo para as entidades da aplicação.
 
-No pacote <i>View</i>, serão apresentadas as classes responsáveis por abranger em códigos os elementos visuais.
+* No pacote <i>View</i>, serão apresentadas as classes responsáveis por abranger em códigos os elementos visuais.
 
-No <i>Controller</i> temos as classes que definem as regras de negócio do aplicativo, além de fazer uma ligação entre a <i>Model</i> e a <i>View</i>.
+* No <i>Controller</i>, temos as classes que definem as regras de negócio do aplicativo, além de fazer uma ligação entre a <i>Model</i> e a <i>View</i>.
 
-Na DAO temos as classes responsáveis por fazer a ligação entre a aplicação e o banco de dados/API. Realizando funções como <i>requester</i> (sincronização de dados) e <i>persister</i> (persistência de dados).
+* Contém na DAO as classes responsáveis por fazer a ligação entre a aplicação e o banco de dados/API. Realizando funções como <i>requester</i> (sincronização de dados) e <i>persister</i> (persistência de dados).
 
-No pacote res temos os recursos de visualização utilizados pela aplicação.
+* No pacote res temos os recursos de visualização utilizados pela aplicação.
 
-O pacote <i>androidTest</i> apresenta as classes para o teste instrumental.
+* O pacote <i>androidTest</i> apresenta as classes para o teste instrumental.
 
-Já o pacote <i>test</i> apresenta as classes para o teste unitário.
+* Já o pacote <i>test</i> apresenta as classes para o teste unitário.
 
 ## 5.2 Pacotes de <i>Design</i> Significativos do Ponto de Vista de Arquitetura
 
