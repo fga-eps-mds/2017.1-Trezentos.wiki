@@ -58,7 +58,7 @@
  
 * **Identificar Riscos**
     * <u>Objetivo:</u> O processo de determinação dos riscos que podem afetar o projeto e de documentação das suas características [1]. 
-    * <u>Ferramentas e técnicas:</u> What If, periódico de Cláudio Bezerra e Denis [5], análise de premissas e SWOT.
+    * <u>Ferramentas e técnicas:</u> What If, riscos levantados no periódico de Cláudio Bezerra e Denis [5], análise de premissas e SWOT.
 
 * **Analisar Qualitativamente**
     * <u>Objetivo:</u> O processo de priorização de riscos para análise ou ação posterior através da avaliação e combinação de sua probabilidade de ocorrência e impacto [1]. 
