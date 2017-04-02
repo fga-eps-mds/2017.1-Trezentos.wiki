@@ -51,7 +51,7 @@ O aplicativo deve ser iniciado, o professor deve estar cadastrado (UC-01) e loga
 
 ## 4.2 Fluxo alternativo
 
- > FA01 - Edição de informações da sala
+FA01 - Edição de informações da sala
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
@@ -60,7 +60,7 @@ O aplicativo deve ser iniciado, o professor deve estar cadastrado (UC-01) e loga
 | P-03  | O professor realiza as devidas modificações. |
 | P-04  | O sistema valida as modificações. |
 
- > FA02 - Criação de novas prova
+FA02 - Criação de novas prova
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
@@ -68,7 +68,7 @@ O aplicativo deve ser iniciado, o professor deve estar cadastrado (UC-01) e loga
 | P-02  | É solicitado a inserção do nome da prova, a nota de corte e a nota de acréscimo. |
 | P-03  | O sistema valida os dados e cria a prova. |
 
- > FA03 - Edição de informações da prova
+FA03 - Edição de informações da prova
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
@@ -77,7 +77,7 @@ O aplicativo deve ser iniciado, o professor deve estar cadastrado (UC-01) e loga
 | P-03  | O professor realiza as devidas modificações. |
 | P-04  | O sistema valida as modificações. |
 
- > FA04 - Exclusão da sala
+FA04 - Exclusão da sala
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
