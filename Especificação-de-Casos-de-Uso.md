@@ -50,18 +50,18 @@ Disponível em: <http://www.funpar.ufpr.br:8080/rup/process/modguide/md_brule.ht
 
  >[4.2 UC02 - Gerenciar login](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/UC02-Gerenciar-Login)
 
- >[4.3 UC03 - Visualizar dados da sala]()
+ >[4.3 UC03 - Visualizar dados da sala](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/UC03-Visualizar-dados-da-sala)
 
- >[4.4 UC04 - Gerenciar salas]()
+ >[4.4 UC04 - Gerenciar salas](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/UC04-Gerenciar-salas)
 
- >[4.5 UC05 - Atualização de notas dos ajudados]()
+ >[4.5 UC05 - Atualização de notas dos ajudados](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/UC05-Atualiza%C3%A7%C3%A3o-de-notas-dos-ajudados)
 
- >[4.6 UC06 - Afiliação de alunos na turma]()
+ >[4.6 UC06 - Afiliação de alunos na turma](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/UC06-Afilia%C3%A7%C3%A3o-de-alunos-na-turma)
 
- >[4.7 UC07 - Definir grupos de estudo]()
+ >[4.7 UC07 - Definir grupos de estudo](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/UC07-Definir-grupos-de-estudo)
 
- >[4.8 UC08 - Avaliação da ajuda]()
+ >[4.8 UC08 - Avaliação da ajuda](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/UC08-Avalia%C3%A7%C3%A3o-da-ajuda)
 
- >[4.9 UC09 - Visualizar informações da metodologia Trezentos]()
+ >[4.9 UC09 - Visualizar informações da metodologia Trezentos](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/UC09-Visualizar-informa%C3%A7%C3%B5es-da-metodologia-Trezentos)
 
- >[4.10 UC10 - Atualização da nota dos ajudantes]()
+ >[4.10 UC10 - Atualização da nota dos ajudantes](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/UC10-Atualiza%C3%A7%C3%A3o-da-nota-dos-ajudantes)
