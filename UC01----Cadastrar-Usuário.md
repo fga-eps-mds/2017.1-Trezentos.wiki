@@ -22,11 +22,7 @@
 
  >[4.2 Fluxo alternativo](#42-fluxo-alternativo)
 
-  >>[FA01 - Conexão via <i>Facebook</i>](#FA01---conexão-via-facebook)
-
  >[4.3 Fluxo de exceção](#33-fluxo-de-exceção)
-
-  >>[FE01 - Cadastro inválido](#FE01---cadastro-inválido)
 
 [5 Regras de negócio](#4-regras-de-negócio)
 
