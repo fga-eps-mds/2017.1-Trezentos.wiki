@@ -8,7 +8,7 @@
  
  >[1.2 Escopo](#12-escopo) 
  
- >[1.3 Definições, Acrônimos e Abreviações](#13-definições,-acrônimos-e-abreviações)
+ >[1.3 Definições, Acrônimos e Abreviações](#13-definições-acrônimos-e-abreviações)
  
  >[1.4 Referências](#14-referências)
  
