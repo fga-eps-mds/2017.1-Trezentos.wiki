@@ -20,11 +20,11 @@
 
  >[4.2 Fluxo alternativo](#42-fluxo-alternativo)
 
- >[4.3 Fluxo de exceção](#33-fluxo-de-exceção)
+ >[4.3 Fluxo de exceção](#43-fluxo-de-exceção)
 
-[5 Regras de negócio](#4-regras-de-negócio)
+[5 Regras de negócio](#5-regras-de-negócio)
 
-[6 Pós-condições](#5-pós-condições) 
+[6 Pós-condições](#6-pós-condições) 
 
 ***
 
