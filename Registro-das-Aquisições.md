@@ -19,7 +19,7 @@
 
 ## 1. Introdução
 
-<p align="justify"> &emsp;&emsp; O objetivo deste documento é registrar os meios de comunicação utilizados entre as partes envolvidas no projeto Trezentos previstos no <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o">Plano de Gerenciamento de Comunicação</a>.</p>
+<p align="justify"> &emsp;&emsp; O objetivo deste documento é registrar as aquisições realizadas no projeto Trezentos de acordo com o direcionamento previsto no <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-das-Aquisi%C3%A7%C3%B5es">Plano de Gerenciamento das Aquisições</a>.</p>
 
 ## 2. Produtos, serviços ou resultados que serão adquiridos externamente à organização executora
 
