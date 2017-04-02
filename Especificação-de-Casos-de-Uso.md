@@ -41,7 +41,7 @@
 
  >[4.9 UC09 - Visualizar sobre os Trezentos](#49-UC09---visualizar-sobre-os-trezentos)
 
- >[4.10 UC10 - Atualização dos estudantes](#410-UC10---Atualização-da-nota-dos-ajudantes)
+ >[4.10 UC10 - Atualização da nota dos ajudantes](#410-UC10---Atualização-da-nota-dos-ajudantes)
 
 
 ***
