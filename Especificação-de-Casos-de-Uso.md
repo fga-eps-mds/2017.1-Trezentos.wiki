@@ -46,10 +46,10 @@
 
 ***
 
-# Introdução
+# 1 Introdução
 <p align="justify"> &emsp;&emsp;Este documento tem como objetivo apresentar, detalhadamente, cada processo das funcionalidades do aplicativo Trezentos. Para isso, será utilizado os métodos de descrição de caso de uso, que irá descrever todo o comportamento do sistema de acordo com as interações dos usuários.</p> 
 
-# Referências
+# 2 Referências
 
 > MELO, Thalisson; ALVES, Álax; MARTINS, Lucas; RICHARD, Matheus; BERNARDO, Matheus de Sousa; Joranhezon. Owla: Documento de especificação de casos de uso.
 Disponível em: <https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso>. Acesso em: 26 mar. 2017.
@@ -61,13 +61,13 @@ Disponível em: <https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Especifica%C3%A
 > Universidade Federal do Paraná, FUNPAR. RUP - Diretrizes: Regras de Negócios.
 Disponível em: <http://www.funpar.ufpr.br:8080/rup/process/modguide/md_brule.htm>. Acesso em: 26 mar. 2017.
 
-# Diagrama de Casos de Uso
+# 3 Diagrama de Casos de Uso
 
 ![diagrama de casos de uso](https://cloud.githubusercontent.com/assets/21064965/24587774/e99e3564-1792-11e7-8dcd-5ab546a97d3d.jpg)
 
-# Especificação de Caso de Uso
+# 4 Especificação de Caso de Uso
 
-## UC01 - Cadastrar Usuário
+## 4.1 UC01 - Cadastrar Usuário
 
 ### Descrição
 
@@ -127,7 +127,7 @@ FA02 - Cadastro inválido
 
 O usuário está cadastrado.
 
-## UC02 - Gerenciar login
+## 4.2 UC02 - Gerenciar login
 
 ### Descrição
 
@@ -178,7 +178,7 @@ Não se aplica
 
 O usuário é redirecionado para a tela principal do aplicativo.
 
-## UC03 - Visualizar dados da sala
+## 4.3 UC03 - Visualizar dados da sala
 
 ### Descrição
 
@@ -220,7 +220,7 @@ Não se aplica.
 
 O usuário visualiza os dados da sala.
 
-## UC04 - Gerenciar salas
+## 4.4 UC04 - Gerenciar salas
 
 ### Descrição
 
@@ -303,7 +303,7 @@ Não se aplica.
 
 A sala é criada, podendo ser editada ou excluída.
 
-## UC05 - Atualização de notas dos ajudados
+## 4.5 UC05 - Atualização de notas dos ajudados
 
 ### Descrição
 
@@ -352,7 +352,7 @@ Não se aplica.
 
 As notas serão atualizadas.
 
-## UC06 - Afiliação de alunos na turma
+## 4.6 UC06 - Afiliação de alunos na turma
 
 ### Descrição
 
@@ -400,7 +400,7 @@ Não se aplica
 
 Os alunos serão aceitos/cadastrados a partir da senha fornecida pelo professor.
 
-## UC07 - Definir grupos de estudo
+## 4.7 UC07 - Definir grupos de estudo
 
 ### Descrição
 
@@ -446,7 +446,7 @@ Não se aplica.
 
 Os grupos para a aplicação do método são criados.
 
-## UC08 - <i>Feedback</i>
+## 4.8 UC08 - Avaliação da ajuda
 
 ### Descrição
 
@@ -496,7 +496,7 @@ Não se aplica.
 
 As variáveis para o cálculo estão definidas.
 
-## UC09 - Visualizar sobre os Trezentos
+## 4.9 UC09 - Visualizar sobre os Trezentos
 
 ### Descrição
 
@@ -547,7 +547,7 @@ Usuário deve ter o aplicativo Trezentos instalado em algum dispositivo Android 
 
 Continuar mantendo o aplicativo aberto e a conexão de internet.
 
-## UC10 - Atualização dos estudantes
+## 4.10 UC10 - Atualização da nota dos ajudantes
 
 ### Descrição
 
