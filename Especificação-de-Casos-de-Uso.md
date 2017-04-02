@@ -39,9 +39,9 @@
 
  >[4.8 UC08 - Avaliação da ajuda](#48-UC08---Avaliação-da-ajuda)
 
- >[4.9 UC09 - Visualizar sobre os Trezentos](#49-UC09---visualizar-sobre-os-trezentos)
+ >[4.9 UC09 - Visualizar informações da metodologia Trezentos](#49-UC09---visualizar-informações-da-metodologia-trezentos)
 
- >[4.10 UC10 - Atualização da nota dos ajudantes](#410-UC10---Atualização-da-nota-dos-ajudantes)
+ >[4.10 UC10 - Atualização da nota dos ajudantes](#410-UC10---atualização-da-nota-dos-ajudantes)
 
 
 ***
