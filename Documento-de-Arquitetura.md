@@ -149,7 +149,7 @@ As metas do projeto são:
 
 <p align="justify"> &emsp;&emsp;O modelo MVC pode ser claramente visualizado no pacote <i>java/fga/mds/gpp/trezentos</i>, no qual percebe-se os pacotes <i>Model, View, Controller e DAO</i>. Para melhor esclarecimento, será explicitado os pacotes representados no diagrama de pacotes:</p>
 
-* O pacote <i>Model</i> apresentará as classes que servirão como modelo para as entidades da aplicação.
+* O pacote <i>Model</i> apresentará as classes que servirão como modelo para as entidades da aplicação e suas respectivas regras de negócio.
 
 * No pacote <i>View</i>, serão apresentadas as classes responsáveis por abranger em códigos os elementos visuais.
 
