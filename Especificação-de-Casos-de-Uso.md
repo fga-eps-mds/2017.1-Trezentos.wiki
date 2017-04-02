@@ -11,6 +11,8 @@
 | 31/03/2017 | 1.6 | Finalização do tópico 4 e inclusão do diagrama de casos de uso | Guilherme Augusto | 
 | 31/03/2017 | 1.7 | Revisão do documento e adaptação de dados incorretos | Guilherme Augusto, Bruna Pinos |
 
+***
+
 # Sumário
 
 [1 Introdução](#1-introdução)
