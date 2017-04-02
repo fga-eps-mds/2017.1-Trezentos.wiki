@@ -37,11 +37,11 @@
 
  >[4.7 UC07 - Definir grupos de estudo](#47-UC07---definir-grupos-de-estudo)
 
- >[4.8 UC08 - <i>Feedback</i>](#48-UC08---feedback)
+ >[4.8 UC08 - <i>Feedback</i>](#48-UC08---Avaliação-da-ajuda)
 
  >[4.9 UC09 - Visualizar sobre os Trezentos](#49-UC09---visualizar-sobre-os-trezentos)
 
- >[4.10 UC10 - Atualização dos estudantes](#410-UC10---atualização-dos-estudantes)
+ >[4.10 UC10 - Atualização dos estudantes](#410-UC10---Atualização-da-nota-dos-ajudantes)
 
 
 ***
