@@ -61,7 +61,7 @@ Disponível em: <http://www.funpar.ufpr.br:8080/rup/process/modguide/md_brule.ht
 
 # Diagrama de Casos de Uso
 
-![diagrama de casos de uso](https://cloud.githubusercontent.com/assets/26308278/24573232/1958aa6a-1657-11e7-9e6b-50170310d3cf.jpg)
+![diagrama de casos de uso](https://cloud.githubusercontent.com/assets/21064965/24587774/e99e3564-1792-11e7-8dcd-5ab546a97d3d.jpg)
 
 # Especificação de Caso de Uso
 
