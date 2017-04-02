@@ -37,7 +37,7 @@
 
  >[4.7 UC07 - Definir grupos de estudo](#47-UC07---definir-grupos-de-estudo)
 
- >[4.8 UC08 - <i>Feedback</i>](#48-UC08---Avaliação-da-ajuda)
+ >[4.8 UC08 - Avaliação da ajuda](#48-UC08---Avaliação-da-ajuda)
 
  >[4.9 UC09 - Visualizar sobre os Trezentos](#49-UC09---visualizar-sobre-os-trezentos)
 
