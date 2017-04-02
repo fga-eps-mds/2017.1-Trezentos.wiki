@@ -25,7 +25,7 @@
 
 |  Item |  Valor unitário |  Quantidade | Justificativa da necessidade  | Fornecedores potenciais  |  Orçamento |
 |:-:|:-:|:-:|:-:|:-:|:-:|
-| Plano de Internet Banda Larga  | R$ 84,90  |  12 | Necessário para pesquisa e integração da equipe e aplicação  |  NET e GVT |  R$ 4.075,20 |
-|  Pacote com 4 unidades de post-its com 100 folhas cada |  R$ 10,70 | 1  | Necessário para o <i>kanban</i>, presente na segunda parte do projeto.  |  Kalunga |   R$ 10,70 |
-| Pacote com 10 cartolinas  | R$ 5,80  |  1 | Necessário para o <i>kanban</i>, presente na segunda parte do projeto.  | Kalunga  |  R$ 5,80 |
-|  Fita adesiva transparente | R$ 3,90  |  1 |  Necessário para o <i>kanban</i>, presente na segunda parte do projeto. | Valejet  | R$ 3,90  |
+| Plano de Internet Banda Larga  | R$ 84,90  |  12 | Necessário para pesquisa e integração da equipe e aplicação  |  NET e GVT |  R$ 4.075,20|
+|  Pacote com 4 unidades de post-its com 100 folhas cada |  R$ 10,70 | 1  | Necessário para o <i>kanban</i>, presente na segunda parte do projeto.  |  Kalunga |   R$ 10,70|
+| Pacote com 10 cartolinas  | R$ 5,80  |  1 | Necessário para o <i>kanban</i>, presente na segunda parte do projeto.  | Kalunga  |  R$ 5,80|
+|  Fita adesiva transparente | R$ 3,90  |  1 |  Necessário para o <i>kanban</i>, presente na segunda parte do projeto. | Valejet  | R$ 3,90|
