@@ -21,7 +21,7 @@
 
 [3 Diagrama de Casos de Uso](#3-diagrama-de-casos-de-uso)
 
-[4 Especificação dos Casos de Uso](#4-especificação-de-casos-de-uso)
+[4 Especificação de Casos de Uso](#4-especificação-de-casos-de-uso)
 
  >[4.1 UC01 - Cadastrar Usuário](#41-UC01---cadastrar-usuário)
 
@@ -65,7 +65,7 @@ Disponível em: <http://www.funpar.ufpr.br:8080/rup/process/modguide/md_brule.ht
 
 ![diagrama de casos de uso](https://cloud.githubusercontent.com/assets/21064965/24587774/e99e3564-1792-11e7-8dcd-5ab546a97d3d.jpg)
 
-# 4 Especificação de Caso de Uso
+# 4 Especificação de Casos de Uso
 
 ## 4.1 UC01 - Cadastrar Usuário
 
