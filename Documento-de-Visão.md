@@ -529,7 +529,7 @@ A aplicação Trezentos oferece as seguintes funcionalidades:
 | RF05 | Definir grupos de estudo      	| Alta   	| 
 | RF06 | Definir valores dos acréscimos	| Alta   	| 
 | RF07 | Atualização de notas dos ajudados | Alta   	| 
-| RF08 | <i>Feedback</i>                      	| Alta   	| 
+| RF08 | Avaliação da ajuda          	| Alta   	| 
 | RF09 | Atualização dos ajudantes     	| Alta   	| 
 | RF10 | Mostrar resultados da turma   	| Baixa  	| 
 | RF11 | Disponibilizar material       	| Média  	| 
