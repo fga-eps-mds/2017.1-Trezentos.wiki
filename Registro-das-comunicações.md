@@ -11,11 +11,11 @@
 
 [1. Introdução](#1-introdução)
 
-[2. Comunicação Interna](#32-comunicação-interna)
+[2. Comunicação Interna](#2-comunicação-interna)
 
- >[2.1 Agenda de reuniões](#321-agenda-de-reuniões)
+ >[2.1 Agenda de reuniões](#21-agenda-de-reuniões)
 
-[3. Comunicação Externa](#33-comunicação-externa)
+[3. Comunicação Externa](#3-comunicação-externa)
 
 
 ----

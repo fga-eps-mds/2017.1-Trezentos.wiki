@@ -192,15 +192,7 @@
     public String convertStudentToJson(Student studentToSave) {
         JSONStringer studentJson = new JSONStringer();
         try {
-            studentJson.object()
-                .key("id").value(studentToSave.getId())
-                .key("name").value(studentToSave.getName())
-                .key("institution").value(studentToSave.getInstitution())
-                .key("rate").value(studentToSave.getRate())
-                .key("group").value(studentToSave.getGroup())
-                .key("class").value(studentToSave.getClass())
-                .key("photoPath").value(studentToSave.getPhotoPath())
-                .endObject();
+            studentJson.object().key("id").value(studentToSave.getId()).key("name").value(studentToSave.getName()).key("institution").value(studentToSave.getInstitution()).key("rate").value(studentToSave.getRate()).key("group").value(studentToSave.getGroup()).key("class").value(studentToSave.getClass()).key("photoPath").value(studentToSave.getPhotoPath()).endObject();
         } catch (JSONException e) {
             e.printStackTrace();
         }
