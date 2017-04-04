@@ -3,6 +3,7 @@
 | Data |      Versão     |    Descrição    |Autor|
 |:----:|:---------------:|:---------------:|:-------:|
 | 02/04/2017 | 1.0 | Definição do template|Maria Carolina|
+|04/04/2017 | 1.1 | Revisão e preenchimento de riscos negativos | Júlio Xavier|
 
 ----
 ## Índice
@@ -40,9 +41,9 @@
 
 |ID|Causa| Descrição |Impacto|
 |:-----:|:--------:|:--------:|:------------:|
-| RP01 |
-| RP02 |
-| RP03 |
+| RP01 | Engajamento | Membros da equipe engajados com o projeto | Projeto com melhor qualidade e mais adequado às expectativas
+| RP02 | Alta produtividade da equipe | Equipe produzindo mais que o esperado e se adiantando ao cronograma previsto | Possibilidade de mudanças no cronograma e aumento do escopo do projeto
+| RP03 | Boa comunicação com o cliente | Alto grau de entendimento entre membros e cliente, possibilitando uma maior troca de informações do projeto | Alinhamento do projeto às expectativas e/ou problemas propostos
 | RP04 |
 | RP05 |
 
