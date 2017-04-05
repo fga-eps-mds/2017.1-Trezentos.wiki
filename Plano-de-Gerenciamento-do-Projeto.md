@@ -125,7 +125,7 @@ Para maior detalhamento: [Adequação do Modelo Proposto pelo PMBOK](https://doc
 
 Para acesso detalhado da [Matriz de Responsabilidade](https://docs.google.com/spreadsheets/d/1K8e1t2TIM0yB01UtJYzKu9iPy2GAtSUaRRoWyxQjON4/edit?usp=drive_web).
 
-<p align="justify"> &emsp;&emsp; Para maior detalhamento da organização e responsabilidades do projeto: Plano de Gerenciamento do Escopo, EAP, Dicionário da EAP e Plano de Gerenciamento das Partes Interessadas.</p>
+<p align="justify"> &emsp;&emsp; Para maior detalhamento da organização e responsabilidades do projeto: [Plano de Gerenciamento do Escopo](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Escopo), EAP, Dicionário da [EAP](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Estrutura-Anal%C3%ADtica-do-Projeto-(EAP)) e Plano de Gerenciamento das Partes Interessadas.</p>
 
 ## 6. Linha de Base do Cronograma
 
