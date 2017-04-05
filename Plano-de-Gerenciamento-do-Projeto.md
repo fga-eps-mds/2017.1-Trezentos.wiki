@@ -125,7 +125,7 @@ Para maior detalhamento: [Adequação do Modelo Proposto pelo PMBOK](https://doc
 
 Para acesso detalhado da [Matriz de Responsabilidade](https://docs.google.com/spreadsheets/d/1K8e1t2TIM0yB01UtJYzKu9iPy2GAtSUaRRoWyxQjON4/edit?usp=drive_web).
 
-<p align="justify"> &emsp;&emsp; Para maior detalhamento da organização e responsabilidades do projeto: Plano de Gerenciamento do Escopo, EAP, Dicionário da EAP e Plano de Gerenciamento das Partes Interessadas.</p>
+<p align="justify"> &emsp;&emsp; Para maior detalhamento da organização e responsabilidades do projeto: <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Escopo">Plano de Gerenciamento do Escopo</a>, <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Estrutura-Anal%C3%ADtica-do-Projeto-(EAP)">EAP</a>, Dicionário da EAP e Plano de Gerenciamento das Partes Interessadas.</p>
 
 ## 6. Linha de Base do Cronograma
 
@@ -218,7 +218,7 @@ Basicamente, a gestão da mudança de escopo seguirá os seguintes passos:
 
 <p align="justify"> &emsp;&emsp; De acordo com o PMBOK, o plano de gerenciamento de riscos considera as entradas, ferramentas e técnicas e as saídas do processo, além de obter acordo e apoio das partes interessadas, o que resulta em uma execução efetiva neste processo.</p>
 
-<p align="justify"> &emsp;&emsp; Visando evitar perdas e falhas no projeto, a equipe de gestão construirá um plano completo para gerência de riscos, baseando-se nas etapas centrais definidas no PMBOK: planejamento, identificação, análise qualitativa e quantitativa, planejamento de respostas, monitoramento e controle de riscos de um projeto. Portanto, as informações serão detalhadas neste documento chamado Plano de Gerenciamento dos Riscos.</p>
+<p align="justify"> &emsp;&emsp; Visando evitar perdas e falhas no projeto, a equipe de gestão construirá um plano completo para gerência de riscos, baseando-se nas etapas centrais definidas no PMBOK: planejamento, identificação, análise qualitativa e quantitativa, planejamento de respostas, monitoramento e controle de riscos de um projeto. Portanto, as informações serão detalhadas neste documento chamado <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-dos-Riscos">Plano de Gerenciamento dos Riscos</a>.</p>
 
 ## 13. Planos de Gerenciamento
 
@@ -230,8 +230,8 @@ Planos auxiliares em acordo com as áreas de conhecimento do PMBOK:
 * [Plano de Gerenciamento das Comunicações](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o) (comunicações)
 * Plano de Gerenciamento das Partes Interessadas (partes interessadas)
 * Plano de Gerenciamento dos Requisitos (escopo)
-* Plano de Gerenciamento dos Riscos (risco)
-* Plano de Gerenciamento dos Recursos Humanos (recursos humanos)
+* <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-dos-Riscos">Plano de Gerenciamento dos Riscos</a> (risco)
+* <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos">Plano de Gerenciamento dos Recursos Humanos</a> (recursos humanos)
 * Plano de Gerenciamento de Configuração de Software (qualidade)
 * Plano de Melhoria de Processos (qualidade)
 * Plano de Gerenciamento da Qualidade (qualidade)

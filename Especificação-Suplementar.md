@@ -1,5 +1,10 @@
 # Histórico de Revisão
 
+|    Data    | Versão |                                         Modificação                                        |                Autor                |
+|:----------:|:------:|:----------------------------------------------------------------------------------------:|:-----------------------------------:|
+| 05/04/2017 |   1.0  | Alteração no formato textual e inclusão de informações no tópico 1.3                                   | Bruna Pinos e Guilherme Lacerda |
+***
+
 # Sumário
 
 [1 Introdução](#1-introdução)
@@ -77,6 +82,7 @@ As especificações apresentadas neste documento referem-se ao projeto Trezentos
  * UnB - Universidade de Brasília;
  * MDS - Métodos de Desenvolvimento de <i>Software</i>;
  * GPP - Gestão de Portfólios e Projetos;
+ * API - <i>Application Programming Interface</i>: 
  * DAO - <i>Data Access Object</i>: padrão de persistência de dados; 
  * MongoDB - Banco de dados baseado em <i>NoSQL</i>.
 
@@ -166,7 +172,7 @@ Esta funcionalidade tem como proposta disponibilizar materiais sobre a metodolog
 
 O software será desenvolvido exclusivamente para o sistema operacional Android versão API 15 e superiores, tendo como linguagem de programação Java JDK 8, voltada para a criação de aplicações similares a proposta. 
 Sua elaboração deve ser feita em IDEs com ferramentas específicas para a geração de aplicativos Android, tais como Eclipse e Android Studio.
-A arquitetura restrita para essa aplicação foi a MVC (Model - View - Controller) com o emprego do padrão Data Access Object (DAO) de persistência de dados e o banco de dados MongoDB.
+A arquitetura restrita para essa aplicação foi a MVC (<i>Model - View - Controller</i>) com o emprego do padrão <i>Data Access Object (DAO) de persistência de dados e o banco de dados MongoDB.
 
 # 7 Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
 
@@ -174,7 +180,7 @@ O software contará com um tutorial com o intuito de ajudar o usuário na utiliz
 
 # 8 Interfaces
 
-# 8.1 Interfaces de Usuário
+## 8.1 Interfaces de Usuário
 
  * Interface de Login : Caso o usuário já tenha se cadastrado no aplicativo, essa tela o permite acessar as demais aplicações disponibilizadas na plataforma, via seu login. Caso contrário, terá a opção de se cadastrar no aplicativo, ou via Facebook;
  * Interface de Cadastramento : Permite o cadastro de um novo usuário;
@@ -183,16 +189,16 @@ O software contará com um tutorial com o intuito de ajudar o usuário na utiliz
  * Tela Inicial : Visualização dos grupos em que o usuário está participando, como professor, monitor ou aluno.
 
 
-# 8.2 Interfaces de <i>Hardware</i>
+## 8.2 Interfaces de <i>Hardware</i>
 
  * <i>Smartphone</i>.
 
-# 8.3 Interfaces de Software
+## 8.3 Interfaces de Software
 
  * Facebook;
  * Servidor Fragelli.
 
-# 8.4 Interfaces de Comunicação
+## 8.4 Interfaces de Comunicação
 
  * Wi-Fi;
  * Rede móvel.

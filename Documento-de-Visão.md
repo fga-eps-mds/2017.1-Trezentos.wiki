@@ -15,11 +15,12 @@
 | 19/03/2017 |   2.1  | Alterações nos tópicos 2.2, 3.2 e 3.5.3                                                  | Ícaro Pereira                       |
 | 19/03/2017 |   2.2  | Alteração do tópico 7 para o 8, criação do tópico 7 - Restrições e Revisão do Documento  | Todos                               |
 | 30/03/2017 |   2.3  | Inclusão do <i>Coach</i> no tópico 3.2 - Resumo dos envolvidos e adaptação de informações | Guilherme Augusto e Weyler Almeida  | 
+| 04/04/2017 |   2.4  | Alteração no formato textual | Bruna Pinos e Guilherme Lacerda  | 
 ***
 
 # Sumário
 
-[1 Introdução](#1-introdução)
+[1. Introdução](#1-introdução)
 
  >[1.1 Finalidade](#11-finalidade)
 
@@ -31,7 +32,7 @@
 
  >[1.5 Visão Geral do Documento](#15-visão-geral-do-documento)
 
-[2 Posicionamento](#2-posicionamento)
+[2. Posicionamento](#2-posicionamento)
 
  >[2.1 Oportunidade de Negócios](#21-oportunidade-de-negócios)
 
@@ -39,7 +40,7 @@
 
  >[2.3 Sentença de Posição do Produto](#23-sentença-de-posição-do-produto)
 
-[3 Partes Envolvidas](#3-partes-envolvidas)
+[3. Partes Envolvidas](#3-partes-envolvidas)
 
  >[3.1 Demografia dos Mercados](#31-demografia-dos-mercados)
 
@@ -57,7 +58,7 @@
 
  >[3.8	Alternativas e Concorrência](#38-alternativas-e-concorrência)
 
-[4 Descrição da Solução](#4-descrição-da-solução)
+[4. Descrição da Solução](#4-descrição-da-solução)
 
   >[4.1	Perspectiva do Produto](#41-perspectiva-do-produto)
 
@@ -65,35 +66,47 @@
 
   >[4.3	Suposições e Dependências](#43-suposições-e-dependências)
 
-[5 Recursos do Produto](#5-recursos-do-produto)
+[5. Recursos do Produto](#5-recursos-do-produto)
 
-[6 Restrições do Projeto](#6-restrições-do-projeto)
+[6. Restrições do Projeto](#6-requisitos-funcionais)
 
-[7 Intervalos de Qualidade](#7-intervalos-de-qualidade)
+[7. Intervalos de Qualidade](#7-restrições)
 
-[8 Outros Requisitos do Sistema](#8-outros-requisitos-do-sistema)
+[8. Outros Requisitos do Sistema](#8-intervalos-de-qualidade)
+
+ >[8.1 Requisitos de Implementação](#81-requisitos-de-implementação)
+
+ >[8.2 Requisitos de Sistema](#82-requisitos-de-sistema)
+
+ >[8.3 Requisitos de Design](#83-requisitos-de-design)
+
+ >[8.4 Requisitos de Portabilidade](#84-requisitos-de-portabilidade)
+
+ >[8.5 Requisitos de Confiança](#85-requisitos-de-confiança)
+
+ >[8.6 Requisitos de Privacidade](#85-requisitos-de-privacidade)
 
 
 ***
 
-# 1 Introdução
+# 1. Introdução
 
 O documento de visão define o escopo de alto nível e o propósito do programa a ser desenvolvido. Este visa estabelecer as expectativas e reduzir os riscos do produto protegendo o cliente e os desenvolvedores do projeto.
 
 ## 1.1 Finalidade
 
-O documento presente tem, por finalidade, apresentar e estabelecer uma visão ampla sobre o aplicativo Trezentos de modo que deixe claro a proposta, as características e utilidade do aplicativo.
+<p align="justify"> &emsp;&emsp;O documento presente tem, por finalidade, apresentar e estabelecer uma visão ampla sobre o aplicativo Trezentos de modo que deixe claro a proposta, as características e utilidade do aplicativo.</p>
 
 
 ## 1.2 Escopo
 
-O Trezentos: aprendizagem ativa e colaborativa é um projeto desenvolvido pelo professor-adjunto Ricardo Fragelli, Faculdade UnB Gama (FGA) da Universidade de Brasília (UnB). 
+<p align="justify"> &emsp;&emsp;O Trezentos: aprendizagem ativa e colaborativa é um projeto desenvolvido pelo professor-adjunto Ricardo Fragelli, Faculdade UnB Gama (FGA) da Universidade de Brasília (UnB).</p>
 
-Esta metodologia e projeto criada pelo professor em 2013, inspirada no filme Trezentos, já foi vencedora de diversas premiações, como o Prêmio Guia do Estudante desenvolvido pelo Santander Universidades e iniciou-se na disciplina de Cálculo 1. A proposta vem com a necessidade de incentivo a colaboração entre os discentes, visando a queda do índice de reprovação na matéria.
+<p align="justify"> &emsp;&emsp;Esta metodologia e projeto criada pelo professor em 2013, inspirada no filme Trezentos, já foi vencedora de diversas premiações, como o Prêmio Guia do Estudante desenvolvido pelo Santander Universidades e iniciou-se na disciplina de Cálculo 1. A proposta vem com a necessidade de incentivo a colaboração entre os discentes, visando a queda do índice de reprovação na matéria.</p>
 
-O método funciona da seguinte maneira: após a realização da prova da disciplina e a divulgação das notas, o professor mescla os alunos com notas altas e notas baixas. Para cada grupo montado, o aluno com a maior nota torna-se líder e tem como função auxiliar aqueles abaixo da média estipulada. Ao mesmo tempo, os alunos de baixo rendimento estudam para uma segunda avaliação, que substituirá a nota anterior. Ao final da aplicação da segunda prova, os discentes irão se avaliar e com base neste relatório é acrescido uma nota ao aluno ajudante.
+<p align="justify"> &emsp;&emsp;O método funciona da seguinte maneira: após a realização da prova da disciplina e a divulgação das notas, o professor mescla os alunos com notas altas e notas baixas. Para cada grupo montado, o aluno com a maior nota torna-se líder e tem como função auxiliar aqueles abaixo da média estipulada. Ao mesmo tempo, os alunos de baixo rendimento estudam para uma segunda avaliação, que substituirá a nota anterior. Ao final da aplicação da segunda prova, os discentes irão se avaliar e com base neste relatório é acrescido uma nota ao aluno ajudante.</p>
 
-Sendo assim, esta aplicação dá suporte para a realização das tarefas através dessa. O professor cria uma turma, onde os alunos serão inscritos, e disponibilizará as notas da prova, o aplicativo formará os grupos seguindo o critério de distribuição da metodologia e, após as atividades, o mesmo será capaz de calcular novas notas de acordo com o desempenho da equipe.
+<p align="justify"> &emsp;&emsp;Sendo assim, esta aplicação dá suporte para a realização das tarefas através dessa. O professor cria uma turma, onde os alunos serão inscritos, e disponibilizará as notas da prova, o aplicativo formará os grupos seguindo o critério de distribuição da metodologia e, após as atividades, o mesmo será capaz de calcular novas notas de acordo com o desempenho da equipe.</p>
 
 ## 1.3 Definições, Acrônimos e Abreviações
 
@@ -119,14 +132,15 @@ Sendo assim, esta aplicação dá suporte para a realização das tarefas atrav�
 
 ## 1.5 Visão Geral do documento
 
-Neste documento de visão estão descritos os detalhes do planejamento e construção do software proposto. O documento apresentará os motivos que levaram o desenvolvimento do aplicativo que dará apoio ao projeto Trezentos, apresentando a problemática, bem como quem está envolvido, desenvolvedores e usuários, e as funções do produto.
+<p align="justify"> &emsp;&emsp;Neste documento de visão estão descritos os detalhes do planejamento e construção do software proposto. O documento apresentará os motivos que levaram o desenvolvimento do aplicativo que dará apoio ao projeto Trezentos, apresentando a problemática, bem como quem está envolvido, desenvolvedores e usuários, e as funções do produto.</p>
 
 
 # 2. Posicionamento
 ## 2.1 Oportunidade de Negócio
 
-Atualmente, a metodologia é aplicada e totalmente organizada pelo professor. Ele é responsável tanto pelas notas como pela distribuição dos alunos nas equipes. Após as atividades e a nova prova, o professor realiza um novo cálculo que gera novas pontuações para todos os alunos envolvidos, o que requer muito tempo e muito serviço manual.
-O aplicativo oferecerá o serviço automatizado do que já é realizado e possibilitará que outros professores e outras instituições conheçam e utilizem a metodologia dos Trezentos por meio dessa, sem a demanda de tempo ser  tão grande quanto a realização da tarefa manualmente.  
+<p align="justify"> &emsp;&emsp;Atualmente, a metodologia é aplicada e totalmente organizada pelo professor. Ele é responsável tanto pelas notas como pela distribuição dos alunos nas equipes. Após as atividades e a nova prova, o professor realiza um novo cálculo que gera novas pontuações para todos os alunos envolvidos, o que requer muito tempo e muito serviço manual.</p>
+
+<p align="justify"> &emsp;&emsp;O aplicativo oferecerá o serviço automatizado do que já é realizado e possibilitará que outros professores e outras instituições conheçam e utilizem a metodologia dos Trezentos por meio dessa, sem a demanda de tempo ser  tão grande quanto a realização da tarefa manualmente.</p>  
 
 ## 2.2 Descrição do Problema
 
@@ -179,13 +193,13 @@ O aplicativo oferecerá o serviço automatizado do que já é realizado e possib
 
 </table>
 
-# 3 Descrições dos Envolvidos e dos Usuários
+# 3. Descrições dos Envolvidos e dos Usuários
 
-Os principais Envolvidos neste projeto serão por parte da equipe de desenvolvimento, programadores, gestores, monitores e clientes, sendo que esses não necessariamente irão ser usuários do aplicativo.
+<p align="justify"> &emsp;&emsp;Os principais Envolvidos neste projeto serão por parte da equipe de desenvolvimento, programadores, gestores, monitores e clientes, sendo que esses não necessariamente irão ser usuários do aplicativo.</p>
 
-Já os usuários que irão interagir são professores, de qualquer formação ou instituição de ensino, e também seus alunos.
+<p align="justify"> &emsp;&emsp;Já os usuários que irão interagir são professores, de qualquer formação ou instituição de ensino, e também seus alunos.</p>
 
-Os principais artefatos que o Aplicativo Trezentos propõe é a maior agilidade e automatização na montagem de grupos aplicada no método Trezentos, e o aumento da interação entre alunos e professores.
+<p align="justify"> &emsp;&emsp;Os principais artefatos que o Aplicativo Trezentos propõe é a maior agilidade e automatização na montagem de grupos aplicada no método Trezentos, e o aumento da interação entre alunos e professores.</p>
 
 ## 3.1 Demografia dos Mercados
 
@@ -209,7 +223,7 @@ Os principais artefatos que o Aplicativo Trezentos propõe é a maior agilidade 
 
 ## 3.4 Principais Necessidades dos Usuários e dos Envolvidos
 
-Os usuários utilizarão a aplicação em seu celular com o sistema operacional <i>Android API 15</i> ou superior durante o período da matéria ministrada ou enquanto necessitarem das informações contidas no software.
+<p align="justify"> &emsp;&emsp;Os usuários utilizarão a aplicação em seu celular com o sistema operacional <i>Android API 15</i> ou superior durante o período da matéria ministrada ou enquanto necessitarem das informações contidas no software.</p>
 
 ## 3.5 Perfis dos Envolvidos
 
@@ -489,16 +503,17 @@ Os usuários utilizarão a aplicação em seu celular com o sistema operacional 
 
 ### 3.8.1 Khan Academy
 
-A aplicação web <i>Khan Academy</i> possui cerca de 150.000 exercícios em diversas áreas do conhecimento, desde do Jardim de Infância à matérias avançadas como Cálculo 1.  A possibilidade de um tutor criar uma sala, adicionar alunos e acompanhar seu rendimento é o que se assemelha ao software proposto, Trezentos, mas este foca na agilidade do uso do método Trezentos criado pelo professor Ricardo Ramos Fragelli.
+<p align="justify"> &emsp;&emsp;A aplicação web <i>Khan Academy</i> possui cerca de 150.000 exercícios em diversas áreas do conhecimento, desde do Jardim de Infância à matérias avançadas como Cálculo 1.  A possibilidade de um tutor criar uma sala, adicionar alunos e acompanhar seu rendimento é o que se assemelha ao software proposto, Trezentos, mas este foca na agilidade do uso do método Trezentos criado pelo professor Ricardo Ramos Fragelli.</p>
 
 ### 3.8.2 Clube de Estudos
-Aplicativo com o intuito de compartilhar conhecimentos e tirar dúvidas com demais usuários a respeito de provas de concursos e do ENEM.  Apesar de ser um aplicativo viável para a criação de grupos específicos para cada estudo, diferente dele, o aplicativo Trezentos foca em uma melhor gerência e praticidade de grupos, podendo organizar os integrantes e acompanhar seus rendimentos.
 
-# 4 Descrição da Solução
+<p align="justify"> &emsp;&emsp;Aplicativo com o intuito de compartilhar conhecimentos e tirar dúvidas com demais usuários a respeito de provas de concursos e do ENEM.  Apesar de ser um aplicativo viável para a criação de grupos específicos para cada estudo, diferente dele, o aplicativo Trezentos foca em uma melhor gerência e praticidade de grupos, podendo organizar os integrantes e acompanhar seus rendimentos.</p>
+
+# 4. Descrição da Solução
 
 ## 4.1 Perspectiva do Produto
 
-O aplicativo tem como objetivo ensinar e ajudar o professor que deseja aplicar o método do Trezentos, facilitando a divulgação das notas, automatizando a construção dos grupos de estudo a partir da mesma e calculando também as novas notas a partir do novo rendimento.
+<p align="justify"> &emsp;&emsp;O aplicativo tem como objetivo ensinar e ajudar o professor que deseja aplicar o método do Trezentos, facilitando a divulgação das notas, automatizando a construção dos grupos de estudo a partir da mesma e calculando também as novas notas a partir do novo rendimento.</p>
 
 ## 4.2 Resumo dos Recursos
 
@@ -508,6 +523,7 @@ O aplicativo tem como objetivo ensinar e ajudar o professor que deseja aplicar o
 | Monitora o desempenho do aluno          	| As novas notas são geradas a partir da aplicação.                                                                                     	|
 
 # 5 Recursos do Produto
+
 A aplicação Trezentos oferece as seguintes funcionalidades:
 
 * Criar e gerenciar salas.
@@ -535,36 +551,39 @@ A aplicação Trezentos oferece as seguintes funcionalidades:
 | RF11 | Disponibilizar material       	| Média  	| 
 
 
-# 7 Restrições
+# 7. Restrições
 * Uso da Internet.
 * Projeto deve ser finalizado até 22/06/2017.
 * Conhecimento básico da língua Portuguesa.
 
-# 8 Intervalos de Qualidade
+# 8. Intervalos de Qualidade
 
-# 8.1 Requisitos de Implementação
+## 8.1 Requisitos de Implementação
 
-Para a implementação do projeto em plataforma <i>Android</i> com a linguagem <i>Java</i>, será utilizado o modelo arquitetural <i>Model-View-Controller</i> (MVC), empregando o padrão <i>Data Access Object</i> (DAO) de persistência de dados e o banco de dados <i>MongoDB</i>.
-# 8.2 Requisitos de sistema 
+<p align="justify"> &emsp;&emsp;Para a implementação do projeto em plataforma <i>Android</i> com a linguagem <i>Java</i>, será utilizado o modelo arquitetural <i>Model-View-Controller</i> (MVC), empregando o padrão <i>Data Access Object</i> (DAO) de persistência de dados e o banco de dados <i>MongoDB</i>.</p>
 
-Esta aplicação deverá ser acessada através de um dispositivo mobile em que o sistema operacional é o <i>Android API 15</i> ou versões superiores.
-# 8.3 Requisitos de Design
+## 8.2 Requisitos de Sistema 
 
-A composição deste software será feita de maneira a tornar sua utilização autoexplicativa e fácil, para acesso em tempo real, ou seja, atendendo todas as especificações de boas práticas referentes à experiência de usuário. 
+<p align="justify"> &emsp;&emsp;Esta aplicação deverá ser acessada através de um dispositivo mobile em que o sistema operacional é o <i>Android API 15</i> ou versões superiores.</p>
 
-# 8.4 Requisitos de Portabilidade
+## 8.3 Requisitos de Design
 
-O sistema será, exclusivamente, para celulares com a plataforma <i>Android API 15</i> ou superiores, sendo disponibilizado na loja online Google Play.
+<p align="justify"> &emsp;&emsp;A composição deste software será feita de maneira a tornar sua utilização autoexplicativa e fácil, para acesso em tempo real, ou seja, atendendo todas as especificações de boas práticas referentes à experiência de usuário.</p>
 
-# 8.5 Requisitos de Confiança
-A aplicação obriga-se a mostrar as informações relativas à disciplina inscrita, o perfil acessado e caso seja administrador de uma matéria, os resultados parciais e finais dos usuários Aluno. 
+## 8.4 Requisitos de Portabilidade
 
-# 8.6  Requisitos de Privacidade
+<p align="justify"> &emsp;&emsp;O sistema será, exclusivamente, para celulares com a plataforma <i>Android API 15</i> ou superiores, sendo disponibilizado na loja online Google Play.</p>
 
-O professor moderador da sala terá acesso a todas as informações disponibilizadas pelos alunos e estes só terão informações dos grupos em que estão e a realização das avaliações.
+## 8.5 Requisitos de Confiança
 
-Todos os dados serão arquivados no servidor do solicitante do projeto, prof. Ricardo Ramos Fragelli, sendo de inteira responsabilidade do usuário a disponibilidade destes. 
+<p align="justify"> &emsp;&emsp;A aplicação obriga-se a mostrar as informações relativas à disciplina inscrita, o perfil acessado e caso seja administrador de uma matéria, os resultados parciais e finais dos usuários Aluno.</p> 
 
-Informações pessoais não serão disponibilizadas para acesso público.
+## 8.6  Requisitos de Privacidade
+
+<p align="justify"> &emsp;&emsp;O professor moderador da sala terá acesso a todas as informações disponibilizadas pelos alunos e estes só terão informações dos grupos em que estão e a realização das avaliações.</p>
+
+<p align="justify"> &emsp;&emsp;Todos os dados serão arquivados no servidor do solicitante do projeto, prof. Ricardo Ramos Fragelli, sendo de inteira responsabilidade do usuário a disponibilidade destes.</p> 
+
+<p align="justify"> &emsp;&emsp;Informações pessoais não serão disponibilizadas para acesso público.</p>
 
 
