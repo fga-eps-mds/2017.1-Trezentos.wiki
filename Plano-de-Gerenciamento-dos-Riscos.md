@@ -27,9 +27,9 @@
 
 [6.1 Detalhamento da EAR](#61-detalhamento-da-ear)
 
-[6.1.1 Interno](#611-interno)
+>[6.1.1 Interno](#611-interno)
 
-[6.1.2 Externo](#612-externo)
+>[6.1.2 Externo](#612-externo)
 
 [7. Análise dos Riscos](#7-análise-dos-riscos)
 
@@ -201,6 +201,7 @@ Tabela 2 - Condições e Tolerâncias para as Escalas de Impacto de um Risco
 Probabilidade = P; Impacto = I;
 
 Tabela 3 - Pesos dos Riscos
+
 |P / I  |0.05|0.10|0.20|0.40|0.80| 
 |:-----:|:--:|:--:|:--:|:--:|:--:| 
 |**0.2**|0.01|0.02|0.04|0.08|0.16| 
