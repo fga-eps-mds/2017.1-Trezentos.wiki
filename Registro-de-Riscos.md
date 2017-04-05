@@ -43,12 +43,29 @@
 |:-----:|:--------:|:--------:|:------------:|
 | RP01 | Engajamento | Membros da equipe engajados com o projeto | Projeto com melhor qualidade e mais adequado às expectativas
 | RP02 | Alta produtividade da equipe | Equipe produzindo mais que o esperado e se adiantando ao cronograma previsto | Possibilidade de mudanças no cronograma e aumento do escopo do projeto
-| RP03 | Boa comunicação com o cliente | Alto grau de entendimento entre membros e cliente, possibilitando uma maior troca de informações do projeto | Alinhamento do projeto às expectativas e/ou problemas propostos
-| RP04 |
-| RP05 |
+| RP03 | Boa comunicação com o cliente | Alto grau de entendimento entre membros e cliente, possibilitando uma maior troca de informações do projeto | Alinhamento do projeto às expectativas e/ou problemas propostos|
 
 # 2. Análise e resposta aos riscos
 ## 2.1 Riscos negativos
+
+|Risco|Probabilidade|Impacto|Prioridade|Ação|
+|:---:|:------------:|:-----:|:--------:|:---:|
+|RN01| Muito Alta | - | - | - |
+|RN02| Muito Baixa | - | - | - |
+|RN03| Alta | - | - | - |
+|RN04| Média | - | - | - |
+|RN05| Muito Alta | - | - | - |
+|RN06| Média | - | - | - |
+|RN07| Alta | - | - | - |
+|RN08| Alta | - | - | - |
+|RN09| Muito Baixa | - | - | - |
+|RN10| Muito Alta | - | - | - |
 ## 2.2 Riscos positivos
+
+|Risco|Probabilidade|Impacto|Prioridade|Ação|
+|:---:|:------------:|:-----:|:--------:|:---:|
+|RN01| | | | |
+|RN02| | | | |
+|RN03| | | | |
 
 # 3. Referências Bibliográficas
