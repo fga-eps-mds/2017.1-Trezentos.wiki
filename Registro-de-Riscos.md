@@ -50,16 +50,16 @@
 
 |Risco|Probabilidade|Impacto|Prioridade|Ação|
 |:---:|:------------:|:-----:|:--------:|:---:|
-|RN01| Muito Alta | - | - | - |
-|RN02| Muito Baixa | - | - | - |
-|RN03| Alta | - | - | - |
-|RN04| Média | - | - | - |
-|RN05| Muito Alta | - | - | - |
-|RN06| Média | - | - | - |
-|RN07| Alta | - | - | - |
-|RN08| Alta | - | - | - |
-|RN09| Muito Baixa | - | - | - |
-|RN10| Muito Alta | - | - | - |
+|RN01| - | Menor | - | - |
+|RN02| - | Moderado | - | - |
+|RN03| - | Moderado | - | - |
+|RN04| - | Maior | - | - |
+|RN05| - | Menor | - | - |
+|RN06| - | Morderado | - | - |
+|RN07| - | Catastrófico | - | - |
+|RN08| - | Maior | - | - |
+|RN09| - | Maior | - | - |
+|RN10| - | Menor | - | - |
 ## 2.2 Riscos positivos
 
 |Risco|Probabilidade|Impacto|Prioridade|Ação|
