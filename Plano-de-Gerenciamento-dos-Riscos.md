@@ -8,6 +8,7 @@
 | 30/03/2017 |   1.3  |  Tópicos 6 e 8   |  Elmar Roberto  |
 | 01/04/2017 |   1.4  |  Tópicos 6, 7, 8, 9 e 10 |  Elmar Roberto  |
 | 02/04/2017 |   1.5  |  Trocando definições de níveis |  Elmar Roberto  |
+| 05/04/2017 |   1.6  |  Modificando tópicos 8 e 9 |  Elmar Roberto  |
 
 ----
 
