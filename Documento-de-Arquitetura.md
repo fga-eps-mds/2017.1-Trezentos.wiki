@@ -9,6 +9,7 @@
 | 31/03/2017 | 1.4 | Inclusão do Diagrama de pacotes respectivo ao tópico 5 | Weyler Almeida |
 | 31/03/2017 | 1.5 | Inclusão da descrição do Diagrama de pacotes do tópico 5 | Weyler Almeida |
 | 01/04/2017 | 1.6 | Finalização do tópico 1.5 | Bruna Pinos, Weyler Almeida, Guilherme Augusto |
+| 04/04/2017 | 1.7 | Alterando o Diagrama de Arquitetura e modificando o tópico 3 | Guilherme Guimarães Lacerda |
 
 # Sumário
 
@@ -94,20 +95,19 @@ O padrão arquitetural é o MVC <i>(Model-View-Controller)</i>, também será ut
  * <i>Controller</i> é a camada encarregada de tratar as entradas fornecidas pelo usuário em ações previamente estabelecidas pelo sistema. Ela também terá a principal ação no gerenciamento das <i>models</i>, sendo a precursora ao fazer as comunicações da model com a DAO.
  * DAO (<i>Data Access Object</i>)  é um padrão de projeto onde um objeto provê de uma interface que abstrai e encapsula os mecanismos de acesso a dados escondendo os detalhes de sua origem dos dados.
 
-![untitled diagram](https://cloud.githubusercontent.com/assets/26308278/24573271/b3031678-1657-11e7-99d6-8cdeb9b6313b.jpg)
+![untitled diagram](https://cloud.githubusercontent.com/assets/26297247/24684355/ba82a1f8-197b-11e7-8b85-564ba019cdf5.jpg)
 
 # 3 Metas e Restrições de Arquitetura
 
 As restrições de arquitetura do projeto são:
 
- * Utilizar a linguagem de programação <i>Java JDK 8</i>;
- * Disponibilizar o aplicativo para plataforma <i>Android API 15</i>;
+ * Utilizar  a arquitetura <i>MVC</i> para promover uma boa organização na parte da construção do código, adaptando para uma melhor manutenibilidade durante e após o desenvolvimento.
+ * Utilização de um Banco de Dados <i>NoSQL</i>, <i>MONGODB</i>.
  * Conexão com a internet necessária.
 
 As metas do projeto são:
 
  * Disponibilizar uma interface que seja intuitiva, minimalista e ágil.
- * Utilizar  a arquitetura MVC para promover uma boa organização na parte da construção do código, adaptando para uma melhor manutenibilidade durante e após o desenvolvimento.
  * Automatizar a metodologia dos Trezentos e gerar grupos automaticamente, sua visualização e o gerenciamento das notas e salas.
  * Disponibilizar o sistema 24 horas por dia, durante 7 dias na semana. 
 
