@@ -7,6 +7,7 @@
 |29/03/2017|1.2|Adicionando tópicos; Tópicos 2, 3, 4 e 5|Elmar Roberto  |
 | 30/03/2017 |   1.3  |  Tópicos 6 e 8   |  Elmar Roberto  |
 | 01/04/2017 |   1.4  |  Tópicos 6, 7, 8, 9 e 10 |  Elmar Roberto  |
+| 02/04/2017 |   1.5  |  Trocando definições de níveis |  Elmar Roberto  |
 
 ----
 
@@ -26,9 +27,9 @@
 
 [6.1 Detalhamento da EAR](#61-detalhamento-da-ear)
 
-[6.1.1 Interno](#611-interno)
+>[6.1.1 Interno](#611-interno)
 
-[6.1.2 Externo](#612-externo)
+>[6.1.2 Externo](#612-externo)
 
 [7. Análise dos Riscos](#7-análise-dos-riscos)
 
@@ -160,65 +161,72 @@
 <p align="justify">&emsp;&emsp;Tópicos definidos pela equipe para análise e prevenção dos riscos: Cliente, Patrocinador, Mercado, Disciplinas Acadêmicas e Valor/Importância Atribuidos ao Projeto.</p>
 
 # 7. Análise dos Riscos
-<p align="justify">&emsp;&emsp;Em um Projeto de Software, os riscos podem causar grande impacto caso não sejam bem mapeados e, visto isso, qualquer tipo de risco deve ser identificado e analisado cautelosamente. Devido essa necessidade, foi definido quatro atributos para analisar os riscos (Probabilidade, Impacto, Objetivos e Prioridade).</p>
+<p align="justify">&emsp;&emsp;Em um Projeto de Software, os riscos podem causar grande impacto caso não sejam bem mapeados e, visto isso, qualquer tipo de risco deve ser identificado e analisado cautelosamente. Devido essa necessidade, foi definido quatro atributos para analisar os riscos (Probabilidade, Impacto, Peso e Prioridade).</p>
 
-<p align="justify">Relacionado às possibilidades e chances de acontecer o risco, quantificando o efeito potencial sobre o risco no projeto, comumente relacionados a escopo, custo, qualidade e tempo e definindo as prioridades, foram classificados sete níveis distintos: Insignificante, Muito Baixa, Baixa, Média, Alta, Muito Alta e Crítica.</p>
+<p align="justify">&emsp;&emsp;Relacionado às possibilidades e chances de acontecer o risco, foram de classificados 5 níveis: Raro, Improvável, Moderado, Provável e Quase Certo. Em relação à impacto e quantificando o efeito potencial sobre o risco no projeto, comumente relacionados a escopo, custo, qualidade e tempo foram definidos outros 5 níveis distintos: Insignificante, Minimo, Moderado, Grande e Catastrófico.</p>
+<p align="justify">&emsp;&emsp; Logo após todas as definições, é realizada as de  prioridades, onde foram classificados três níveis distintos: Prevenir, Controlar e Mitigar .</p>
 
 # 8. Definições de Probabilidades e Impactos de Riscos
 
-<p align="justify">&emsp;&emsp;Dentro do planejamento do projeto deve-se haver algum tipo de medição para definir o peso dos riscos encontrados. Logo abaixo, se encontra as tabelas de probabilidade e de condições para impactos no projeto. Os intervalos e pesos foram definidos pela equipe por meio de reunião.</p>
+<p align="justify">&emsp;&emsp;Dentro do planejamento do projeto deve-se haver algum tipo de medição para definir o peso dos riscos encontrados. Logo abaixo, se encontra as tabelas de avaliação de riscos e de condições para impactos no projeto.</p>
 
-Tabela 1 - Relação entre Probabilidades e Pesos
+Probabilidade = P; Impacto = I;
 
-|   Probabilidade    | Intervalo  | Peso (P)  |
-|--------------------|:----------:|:---------:|
-| **Insignificante** | 1% - 5%    |    0,1    |
-|  **Muito Baixa**   | 6% - 10%   |    0,2    |
-|     **Baixa**      | 11% - 15%  |    0,3    |
-|     **Média**      | 16% - 25%  |    0,5    |
-|      **Alta**      | 26% - 40%  |    0,8    |
-|  **Muito Alta**    | 41% - 60%  |    1,2    |
-|   **Crítica**      | 61% - 100% |     2     |
+Tabela 1 - Avaliação de Risco
+
+|P/I|Insignificante|Menor|Moderado|Maior|Catastrófico
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|**Raro(<10%)**|Equilibrado|Equilibrado|Equilibrado|Equilibrado|Crítico|
+|**Improvável(10%-25%)**|Equilibrado|Equilibrado|Equilibrado|Alerta|Crítico|
+|**Moderado(25%-50%)**|Equilibrado|Equilibrado|Alerta|Alerta|Crítico|
+|**Provável(50%-75%)**|Equilibrado|Alerta|Crítico|Crítico|Crítico|
+|**Quase Certo(>75%)**|Alerta|Crítico|Crítico|Crítico|Crítico|
 
 <p align="justify">&emsp;&emsp;Os objetivos da tabela abaixo foram escolhidos com base na visão dos gerentes de projeto resumindo de forma significativa a estrutura analítica construída.</p>
 
-TAbela 2 - Condições e Tolerâncias para as Escalas de Impacto de um Risco
+Tabela 2 - Condições e Tolerâncias para as Escalas de Impacto de um Risco
 
-|Escalas/Objetivos|Custo|Tempo|Escopo|Qualidade|
+|Escalas Riscos/Objetivos|Custo|Tempo|Escopo|Qualidade|
 |--|:--:|:--:|:--:|:--:|
-|**Insignificante**|Aumento insignificante|Aumento insignificante|Diminuição insignificante|Degradação insignificante|
-|  **Muito Baixa**   |Aumento negociável|Aumento dentro do esperado|Diminuição dentro do esperado|Somente aplicações muito exigentes são afetadas|
-|     **Baixa**      |> 11% - 15% do custo|Aumento negociável|Diminuição negociável|Redução da qualidade requer aprovação do patrocinador|
-|     **Média**      |> 16% - 25% do custo|> 16% - 25% do tempo|Áreas secundárias do escopo afetadas|Redução do escopo inaceitável para o patrocinador|
-|      **Alta**      |Aumento de mais da metade de recursos previstos|> 26% - 40% do tempo|Áreas principais do escopo afetadas|Produto final do projeto é efetivamente inútil|
-|  **Muito Alta**    |Recursos com falhas ou defeitos|Trabalho extremamente lento|Redução do escopo inaceitável para o patrocinador|=|
-|   **Crítica**      |Recursos inúteis|Estouro de tempo de transição rentável|Produto final do projeto é efetivamente inútil|=|
+|**Insignificante**|Aumento insignificante|Aumento dentro do esperado|Diminuição insignificante|Degradação insignificante|
+|**Menor**|Aumento dentro do esperado|Aumento negociável|Áreas secundárias do escopo afetadas|Somente aplicações muito exigentes são afetadas|
+|**Moderado**|Aumento negociável|Trabalho lento|Áreas principais do escopo afetadas|Redução da qualidade requer aprovação do patrocinador|
+|**Maior**|Recursos com falhas ou defeitos|Produto final incompleto|Redução do escopo inaceitável para o patrocinador|Redução do escopo inaceitável para o patrocinador|
+|**Catastrófico**|Recursos inúteis|Produto final do projeto é efetivamente inútil|Produto final do projeto é efetivamente inútil|Produto final do projeto é efetivamente inútil|
 
 # 9. Matriz de Probabilidade e Impacto
 
-<p align="justify">&emsp;&emsp;Na matriz abaixo é definido as distribuições de pesos para relação entre impacto e probabilidade.</p>
+<p align="justify">&emsp;&emsp;A tabela abaixo, definida como matriz, é definido as distribuições de pesos para relação entre impacto e probabilidade de riscos.</p>
 
-|Probabilidade\Impacto|  I  |  MB |  B  |  M  |  A  |  MA |  C  |
-|:-------------------:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|**Insignificante(I)**| 0,1 | 0,2 | 0,3 | 0,5 | 0,8 | 1,2 |  2  |
-| **Muito Baixa(MB)** | 0,2 | 0,3 | 0,5 | 0,8 | 1,2 |  2  | 2,5 |
-|    **Baixa(B)**     | 0,3 | 0,5 | 0,8 | 1,2 |  2  | 2,5 |  3  |
-|    **Média(M)**     | 0,5 | 0,8 | 1,2 |  2  | 2,5 |  3  | 3,5 |
-|    **Alta(A)**      | 0,8 | 1,2 |  2  | 2,5 |  3  | 3,5 |  4  |
-| **Muito Alta(MA)**  | 1,2 |  2  | 2,5 |  3  | 3,5 |  4  | 4,5 |
-|   **Crítica(C)**    |  2  | 2,5 |  3  | 3,5 |  4  | 4,5 |  5  |
+Probabilidade = P; Impacto = I;
 
-Com base na matriz elaborada é possível definir a faixa de peso para as prioridades.
+Tabela 3 - Pesos dos Riscos
 
-|     Prioridade   |     Peso    |
-|:----------------:|:-----------:|
-|**Insignificante**|  0,1 - 0,2  |
-|  **Muito Baixa** |  0,3 - 0,5  |
-|     **Média**    |  0,8 - 1,2  |
-|      **Alta**    |   2 - 2,5   |
-|  **Muito Alta**  |   3 - 3,5   |
-|  **Muito Alta**  |   4 - 4,5   |
-|    **Crítica**   |      5      |
+|P / I  |0.05|0.10|0.20|0.40|0.80| 
+|:-----:|:--:|:--:|:--:|:--:|:--:| 
+|**0.2**|0.01|0.02|0.04|0.08|0.16| 
+|**0.4**|0.02|0.04|0.08|0.16|0.32| 
+|**0.6**|0.03|0.06|0.12|0.24|0.48| 
+|**0.8**|0.04|0.08|0.16|0.32|0.64|
+
+Com base na matriz elaborada é possível definir a faixa para as prioridades.
+
+Tabela 4 - Avaliação da tabela 3
+
+|P / I  |0.05|0.10|0.20|0.40|0.80| 
+|:-----:|:--:|:--:|:--:|:--:|:--:| 
+|**0.2**|Prevenir|Prevenir|Prevenir|Prevenir|Mitigar| 
+|**0.4**|Prevenir|Prevenir|Controlar|Controlar|Mitigar| 
+|**0.6**|Prevenir|Controlar|Controlar|Controlar|Mitigar| 
+|**0.8**|Prevenir|Controlar|Mitigar|Mitigar|Mitigar| 
 
 # 10. Controle e Rastreabilidade
 <p align="justify">&emsp;&emsp;Utilizando este documento como base, é possível elaborar o Registro dos Riscos (RR) para se ter noção de todos os riscos que podem afetar o projeto de forma negativa ou positiva. Os riscos sendo mapeados no RR, é possível ter a noção da prioridade e forma de controle de cada um criando assim, a rastreabilidade de todos. Para garantir a qualidade das atividades de controle sobre os riscos, serão feitas inspeções informais ao final de toda iteração ou sprint elaborando assim, um relatório de controle com situação de combate, prioridade e pedidos de mudanças sobre os riscos monitorados.</p>
+
+# 11. Referências bibliográficas
+
+* [1] PMI (PROJECT MANAGEMENT INSTITUTE). Um Guia do Conhecimento em Gerenciamento de Projetos (Guia PMBOK®) – Quinta Edição. Newtown Square: Project Management Institute, 2009.
+* [2] <i>What If</i>, BlogTek - Disponível em: <<http://blogtek.com.br/what-if-ferramenta-identificacao-riscos/>>. Acessado em 28/03/2017.
+* [3] Riscos, <i>EasyBok</i> - Disponível em: <<http://www.easybok.com.br/downloads/categorias/11-riscos/>>. Acessado em 28/03/2017.
+* [4] Ferramentas de gestão e análise de Riscos, Qualidade Simples - Disponível em: <<http://blog.qualidadesimples.com.br/2016/06/06/6-melhores-ferramentas-de-gestao-e-analise-de -risco/>>. Acessado em 28/03/2017.
+* [5] Electronic Document Format(ABNT) LEOPOLDINO, Cláudio Bezerra; BORENSTEIN, Denis. Componentes de risco para a gestão de projetos de software. REAd. Rev. eletrôn. adm. (Porto Alegre),  Porto Alegre ,  v. 17, n. 3, p. 636-659,  Dec.  2011 . Available from <http://www.scielo.br/scielo.php?cript=sci_arttext&pid=S1413-23112011000300003&lng=en&nrm=iso>. access on  30  Mar.  2017.  http://dx.doi.org/10.1590/S1413-23112011000300003.
