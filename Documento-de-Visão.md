@@ -20,7 +20,7 @@
 
 # Sumário
 
-[1 Introdução](#1-introdução)
+[1. Introdução](#1-introdução)
 
  >[1.1 Finalidade](#11-finalidade)
 
@@ -32,7 +32,7 @@
 
  >[1.5 Visão Geral do Documento](#15-visão-geral-do-documento)
 
-[2 Posicionamento](#2-posicionamento)
+[2. Posicionamento](#2-posicionamento)
 
  >[2.1 Oportunidade de Negócios](#21-oportunidade-de-negócios)
 
@@ -40,7 +40,7 @@
 
  >[2.3 Sentença de Posição do Produto](#23-sentença-de-posição-do-produto)
 
-[3 Partes Envolvidas](#3-partes-envolvidas)
+[3. Partes Envolvidas](#3-partes-envolvidas)
 
  >[3.1 Demografia dos Mercados](#31-demografia-dos-mercados)
 
@@ -58,7 +58,7 @@
 
  >[3.8	Alternativas e Concorrência](#38-alternativas-e-concorrência)
 
-[4 Descrição da Solução](#4-descrição-da-solução)
+[4. Descrição da Solução](#4-descrição-da-solução)
 
   >[4.1	Perspectiva do Produto](#41-perspectiva-do-produto)
 
@@ -66,13 +66,25 @@
 
   >[4.3	Suposições e Dependências](#43-suposições-e-dependências)
 
-[5 Recursos do Produto](#5-recursos-do-produto)
+[5. Recursos do Produto](#5-recursos-do-produto)
 
-[6 Restrições do Projeto](#6-requisitos-funcionais)
+[6. Restrições do Projeto](#6-requisitos-funcionais)
 
-[7 Intervalos de Qualidade](#7-restrições)
+[7. Intervalos de Qualidade](#7-restrições)
 
-[8 Outros Requisitos do Sistema](#8-intervalos-de-qualidade)
+[8. Outros Requisitos do Sistema](#8-intervalos-de-qualidade)
+
+ >[8.1 Requisitos de Implementação](#81-requisitos-de-implementação)
+
+ >[8.2 Requisitos de Sistema](#82-requisitos-de-sistema)
+
+ >[8.3 Requisitos de Design](#83-requisitos-de-design)
+
+ >[8.4 Requisitos de Portabilidade](#84-requisitos-de-portabilidade)
+
+ >[8.5 Requisitos de Confiança](#85-requisitos-de-confiança)
+
+ >[8.6 Requisitos de Privacidade](#85-requisitos-de-privacidade)
 
 
 ***
@@ -497,7 +509,7 @@ O documento de visão define o escopo de alto nível e o propósito do programa 
 
 <p align="justify"> &emsp;&emsp;Aplicativo com o intuito de compartilhar conhecimentos e tirar dúvidas com demais usuários a respeito de provas de concursos e do ENEM.  Apesar de ser um aplicativo viável para a criação de grupos específicos para cada estudo, diferente dele, o aplicativo Trezentos foca em uma melhor gerência e praticidade de grupos, podendo organizar os integrantes e acompanhar seus rendimentos.</p>
 
-# 4 Descrição da Solução
+# 4. Descrição da Solução
 
 ## 4.1 Perspectiva do Produto
 
@@ -539,18 +551,18 @@ A aplicação Trezentos oferece as seguintes funcionalidades:
 | RF11 | Disponibilizar material       	| Média  	| 
 
 
-# 7 Restrições
+# 7. Restrições
 * Uso da Internet.
 * Projeto deve ser finalizado até 22/06/2017.
 * Conhecimento básico da língua Portuguesa.
 
-# 8 Intervalos de Qualidade
+# 8. Intervalos de Qualidade
 
 ## 8.1 Requisitos de Implementação
 
 <p align="justify"> &emsp;&emsp;Para a implementação do projeto em plataforma <i>Android</i> com a linguagem <i>Java</i>, será utilizado o modelo arquitetural <i>Model-View-Controller</i> (MVC), empregando o padrão <i>Data Access Object</i> (DAO) de persistência de dados e o banco de dados <i>MongoDB</i>.</p>
 
-## 8.2 Requisitos de sistema 
+## 8.2 Requisitos de Sistema 
 
 <p align="justify"> &emsp;&emsp;Esta aplicação deverá ser acessada através de um dispositivo mobile em que o sistema operacional é o <i>Android API 15</i> ou versões superiores.</p>
 
