@@ -3,7 +3,7 @@
 |    Data    | Versão |                                         Alteração                                        |               Autor               |
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:---------------------------------:|
 | 30/03/2017 |   1.0  | Criação da Especificação dos Casos de Teste referente ao caso de uso 04                  | Weyler Almeida                    |
-| 05/04/2017 |   1.1  | Revisão Textual                 | Bruna Pino Guilherme Lacerda                    |
+| 05/04/2017 |   1.1  | Revisão Textual                 | Bruna Pinos e Guilherme Lacerda                    |
 
 
 # Sumário
