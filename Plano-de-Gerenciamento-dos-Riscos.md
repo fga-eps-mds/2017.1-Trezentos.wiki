@@ -168,9 +168,11 @@
 
 # 8. Definições de Probabilidades e Impactos de Riscos
 
-<p align="justify">&emsp;&emsp;Dentro do planejamento do projeto deve-se haver algum tipo de medição para definir o peso dos riscos encontrados. Logo abaixo, se encontra as tabelas de avaliação de riscos e de condições para impactos no projeto.</p>
+<p align="justify">&emsp;&emsp;Dentro de todo projeto deve-se haver faixas de valores e definições para assim, planejar a forma de se controlar os possíveis riscos que podem ocorrer. Logo abaixo, foram construídas tabelas para fornecer base no registro dos riscos.</p>
 
-Probabilidade = P; Impacto = I;
+<p align="justify">&emsp;&emsp;A equipe deve se reunir para, com base nas experiências, nos materiais referências e nas ferramentas propostas, definir qual a probabilidade de determinado risco acontecer e seu impacto no projeto. Após concluir as definições requisitadas, é possível adquirir a faixa de avaliação do risco, Equilibrado, Alerta e Crítico, usando da tabela 1.</p>
+ 
+Coluna 1 = Probabilidade (P); Linha 1 = Impacto (I);
 
 Tabela 1 - Avaliação de Risco
 
@@ -182,7 +184,9 @@ Tabela 1 - Avaliação de Risco
 |**Provável(50%-75%)**|Equilibrado|Alerta|Crítico|Crítico|Crítico|
 |**Quase Certo(>75%)**|Alerta|Crítico|Crítico|Crítico|Crítico|
 
-<p align="justify">&emsp;&emsp;Os objetivos da tabela abaixo foram escolhidos com base na visão dos gerentes de projeto resumindo de forma significativa a estrutura analítica construída.</p>
+<p align="justify">&emsp;&emsp;A equipe definiu, usando como base no guia PmBok, que os principais objetivos do projeto são Custo, Tempo, Escopo e Qualidade(processo, documentação e código). Com isso, foi construída uma tabela em que é inserido descrições de condições e tolerâncias dentro de cada objetivo com base nas escalas de impacto dos riscos.</p>
+
+<p align="justify">&emsp;&emsp;Cada risco, após ter ganho sua faixa de avaliação com o uso da tabela 1, deve ser integrado à um dos quatro objetivos da tabela 2 para assim, obter a condição e tolerância referente.</p>
 
 Tabela 2 - Condições e Tolerâncias para as Escalas de Impacto de um Risco
 
@@ -196,11 +200,11 @@ Tabela 2 - Condições e Tolerâncias para as Escalas de Impacto de um Risco
 
 # 9. Matriz de Probabilidade e Impacto
 
-<p align="justify">&emsp;&emsp;A tabela abaixo, definida como matriz, é definido as distribuições de pesos para relação entre impacto e probabilidade de riscos.</p>
+<p align="justify">&emsp;&emsp;Logo após ter avaliado e inserido o risco em um objetivo de projeto, serão definidos seu peso e prioridade. A tabela abaixo, definida como matriz, possibilita o encaixa do risco em determinada faixa de peso, baseado na avaliação na tabela 1.</p>
 
 Probabilidade = P; Impacto = I;
 
-Tabela 3 - Pesos dos Riscos
+Tabela 3 - Pesos dos Riscos (PxI)
 
 |P / I  |0.05|0.10|0.20|0.40|0.80| 
 |:-----:|:--:|:--:|:--:|:--:|:--:| 
@@ -208,6 +212,7 @@ Tabela 3 - Pesos dos Riscos
 |**0.4**|0.02|0.04|0.08|0.16|0.32| 
 |**0.6**|0.03|0.06|0.12|0.24|0.48| 
 |**0.8**|0.04|0.08|0.16|0.32|0.64|
+|**1.0**|0.05|0.10|0.20|0.40|0.80|
 
 Com base na matriz elaborada é possível definir a faixa para as prioridades.
 
@@ -218,7 +223,8 @@ Tabela 4 - Avaliação da tabela 3
 |**0.2**|Prevenir|Prevenir|Prevenir|Prevenir|Mitigar| 
 |**0.4**|Prevenir|Prevenir|Controlar|Controlar|Mitigar| 
 |**0.6**|Prevenir|Controlar|Controlar|Controlar|Mitigar| 
-|**0.8**|Prevenir|Controlar|Mitigar|Mitigar|Mitigar| 
+|**0.8**|Prevenir|Controlar|Mitigar|Mitigar|Mitigar|
+|**1.0**|Controlar|Mitigar|Mitigar|Mitigar|Mitigar| 
 
 # 10. Controle e Rastreabilidade
 <p align="justify">&emsp;&emsp;Utilizando este documento como base, é possível elaborar o Registro dos Riscos (RR) para se ter noção de todos os riscos que podem afetar o projeto de forma negativa ou positiva. Os riscos sendo mapeados no RR, é possível ter a noção da prioridade e forma de controle de cada um criando assim, a rastreabilidade de todos. Para garantir a qualidade das atividades de controle sobre os riscos, serão feitas inspeções informais ao final de toda iteração ou sprint elaborando assim, um relatório de controle com situação de combate, prioridade e pedidos de mudanças sobre os riscos monitorados.</p>
