@@ -5,31 +5,32 @@
 | 13/03/2017 |   1.0  | Adiciona tópicos ao documento, referência, introdução e necessidades de treinamentos |  Elmar Roberto  |
 | 14/03/2017 |   1.1  |     Adiciona as datas referentes aos treinamentos e finaliza o roteiro dos dojos     | Gabriel Clímaco |
 | 24/03/2017 |   1.2  |     Revisão das datas dos Treinamentos     | Elmar Roberto |
+| 04/04/2017 |   1.3  |     Revisão das datas dos Treinamentos     | Elmar Roberto e Cecilia Dib |
 
 ----
 ## Índice
 
 [1. Introdução](#1-introdução)
 
-[1.1 Objetivo](#11-objetivo)
+>[1.1 Objetivo](#11-objetivo)
 
-[1.2 Visão Geral](#12-visão-geral)
+>[1.2 Visão Geral](#12-visão-geral)
 
-[1.3 Referências Bibliográficas](#13-referências-bibliográficas)
+>[1.3 Referências Bibliográficas](#13-referências-bibliográficas)
 
 [2. Necessidade de Treinamentos](#2-necessidade-de-treinamentos)
 
-[2.1 GIT e Configuração de ambiente](#21-git-e-configuração-de-ambiente)
+>[2.1 GIT e Configuração de ambiente](#21-git-e-configuração-de-ambiente)
 
-[2.2 RUP](#22-rup)
+>[2.2 RUP](#22-rup)
 
-[2.3 Documentação](#23-documentação)
+>[2.3 Documentação](#23-documentação)
 
-[2.4 Java Android](#24-java-android)
+>[2.4 Java Android](#24-java-android)
 
-[2.5 Arquitetura do Projeto](#25-arquitetura-do-projeto)
+>[2.5 Arquitetura do Projeto](#25-arquitetura-do-projeto)
 
-[2.6 Testes](#26-testes)
+>[2.6 Testes](#26-testes)
 
 ----
 ## 1. Introdução
@@ -49,10 +50,9 @@
 
 ## 2. Necessidades de Treinamentos
 
-<p align="justify"> &emsp;&emsp; Para que um projeto desse escopo siga de acordo com as expectativas dos envolvidos, é de grande importância o nivelamento dos integrantes que possuem atividades conjuntas. No caso, os dois principais focos são tecnologias e metodologia,com isso, foram escolhidos os seguintes tópicos de treinos no formato de Dojos especificados e descritos com base nas [referências bibliográficas](#13-referências-bibliográficas) impostas: </p
+<p align="justify"> &emsp;&emsp; Para que um projeto desse escopo siga de acordo com as expectativas dos envolvidos, é de grande importância o nivelamento dos integrantes que possuem atividades conjuntas. No caso, os dois principais focos são tecnologias e metodologia,com isso, foram escolhidos os seguintes tópicos de treinos no formato de Dojos especificados e descritos com base nas [referências bibliográficas](#13-referências-bibliográficas) impostas: </p>
 
 ### 2.1. GIT e Configuração de Ambiente
-
 * **Data:** 12/03
 * **Responsáveis:** Gabriel Clímaco e Júlio César
 * **Auxiliares:** Maria Carolina e Cecília Dib
@@ -74,8 +74,8 @@
 
 ### 2.3. Documentação
 * **Data:** 16/03
-* **Responsáveis:** Elmar Roberto
-* **Auxiliares:** Maria Carolina, Gabriel Clímaco, Júlio César e Cecília Dib
+* **Responsáveis:** Elmar Roberto e Cecilia Dib
+* **Auxiliares:** Maria Carolina, Gabriel Clímaco e Júlio César
 * **Roteiro:**
   * Explicação detalhada de cada documento
 
@@ -86,26 +86,19 @@
 * **Auxiliares:** Todos os integrantes de gerenciamento
 * **Roteiro:**
   * Pastas e pacotes
-  * Ciclo de vida das activities
+  * Ciclo de vida das <i>activities</i>
   * <i>OnCreate, OnPause, OnResume</i>
   * <i>Intent</i>
   * XML
   * Exercícios práticos
 	
 ### 2.5. Testes
-* **Data:** 28/03 e 30/03
-* **Responsáveis:** Gabriel Clímaco, Júlio César e Maria Carolina
-* **Auxiliares:** Elmar Roberto e Cecília Dib
+* **Data:** 30/03
+* **Responsáveis:** Gabriel Clímaco
+* **Auxiliares:** Elmar Roberto, Cecília Dib, Júlio César e Maria Carolina
 * **Roteiro:**
-
-    28/03
 
   * Classes de testes
   * Testes unitários
-  * Exercícios práticos
-
-  30/03
-
   * Testes automatizados
-  * Cobertura de código
   * Exercícios práticos
