@@ -3,6 +3,7 @@
 |:----------:|:------:|:-------------------------------------:|:--------------------------------:|
 | 25/03/2017 |   1.0  | Criação e elaboração do Caso de Uso 02 | Guilherme Augusto e Guilherme Lacerda |
 | 26/03/2017          | 1.1       |   Alteração nos tópicos 3, 4, 5 e 6                                    |                                  Todos |
+| 05/04/2017 |   1.1  | Alteração no formato textual | Bruna Pinos e Guilherme Lacerda  | 
 
 # Sumário
 
@@ -27,7 +28,7 @@
 
 # 1. Descrição
 
-<p align="justify"> &emsp;&emsp;Este caso de uso deve permitir o usuário visualizar os dados das salas referente a permissão de cada tipo de usuário. Para o Aluno, os dados da sala serão apenas os nomes e notas dos integrantes correspondentes ao seu grupo, já, para o Professor e o Monitor, os dados de todos os grupos serão mostrados, incluindo a nota e o nome dos integrantes da sala.</p> 
+<p align="justify"> &emsp;&emsp;Este caso de uso deve permitir o usuário visualizar os dados das salas, de acordo com sua permissão. Para o Aluno, os dados da sala serão apenas os nomes e notas dos integrantes correspondentes ao seu grupo, já, para o Professor e o Monitor, os dados de todos os grupos serão mostrados, incluindo a nota e o nome dos integrantes da sala.</p> 
 
 # 2. Atores
 
