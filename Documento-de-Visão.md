@@ -522,7 +522,7 @@ O documento de visão define o escopo de alto nível e o propósito do programa 
 | Automatiza o processo de criação dos grupos | O aplicativo, através das notas dos alunos, cria os grupos levando em consideração alguns critérios, balanceando o nível de conhecimento. |
 | Monitora o desempenho do aluno          	| As novas notas são geradas a partir da aplicação.                                                                                     	|
 
-# 5 Recursos do Produto
+# 5. Recursos do Produto
 
 A aplicação Trezentos oferece as seguintes funcionalidades:
 
@@ -534,7 +534,7 @@ A aplicação Trezentos oferece as seguintes funcionalidades:
 * Disponibilidade de material acerca da metodologia Trezentos;
 * Conceder resultados de cada aluno.
 
-# 6 Requisitos Funcionais
+# 6. Requisitos Funcionais
 
 | ID   | Descrição                     	| Prioridade |
 |------|-----------------------------------|------------|
