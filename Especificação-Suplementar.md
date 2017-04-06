@@ -82,7 +82,7 @@ As especificações apresentadas neste documento referem-se ao projeto Trezentos
  * UnB - Universidade de Brasília;
  * MDS - Métodos de Desenvolvimento de <i>Software</i>;
  * GPP - Gestão de Portfólios e Projetos;
- * API - <i>Application Programming Interface</i>: 
+ * API - <i>Application Programming Interface</i>; 
  * DAO - <i>Data Access Object</i>: padrão de persistência de dados; 
  * MongoDB - Banco de dados baseado em <i>NoSQL</i>.
 

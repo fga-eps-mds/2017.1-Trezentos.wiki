@@ -8,13 +8,13 @@
 
 # Sumário
 
-[1 Descrição](#1-descrição)
+[1. Descrição](#1-descrição)
 
-[2 Atores](#2-atores)
+[2. Atores](#2-atores)
 
-[3 Pré-condições](#3-pré-condições)
+[3. Pré-condições](#3-pré-condições)
 
-[4 Fluxo de Eventos](#4-fluxo-de-eventos)
+[4. Fluxo de Eventos](#4-fluxo-de-eventos)
 
  >[4.1 Fluxo básico](#41-fluxo-básico)
 
@@ -22,28 +22,28 @@
 
  >[4.3 Fluxo de exceção](#43-fluxo-de-exceção)
 
-[5 Regras de negócio](#5-regras-de-negócio)
+[5. Regras de negócio](#5-regras-de-negócio)
 
-[6 Pós-condições](#6-pós-condições) 
+[6. Pós-condições](#6-pós-condições) 
 
 ***
 
-## 1 Descrição
+## 1. Descrição
 
 <p align="justify"> &emsp;&emsp;Este Caso de Uso tem como finalidade cadastrar qualquer tipo de usuário, permitindo o acesso às funcionalidades do aplicativo Trezentos, exigindo dados básicos como nome completo, e-mail, senha e confirmação da senha, para ser efetuado o registro dos dados no banco de dados.</p>
 
-## 2 Atores
+## 2. Atores
 
 | Tipo | Nome |
 |:----:|:----:|
 | Ator principal  | Usuário |
 | Ator Secundário | Sistema |
 
-## 3 Pré-Condições
+## 3. Pré-Condições
 
 O usuário deve iniciar o aplicativo.
 
-## 4 Fluxo de Eventos
+## 4. Fluxo de Eventos
 
 ### 4.1 Fluxo básico
 
@@ -74,7 +74,7 @@ O usuário deve iniciar o aplicativo.
 | P-01  | O sistema verifica se o e-mail e a senha são inválidos ou se o e-mail já consta na base de dados. |
 | P-02  | O sistema retorna ao passo P-02 do Fluxo básico. | P-02 do Fluxo básico |
 
-## 5 Regras de negócio
+## 5. Regras de negócio
 
 |  ID  | Descrição | Passo do Fluxo Associado |
 |:----:|:---------:|:------------------------:|
@@ -82,6 +82,6 @@ O usuário deve iniciar o aplicativo.
 | RN02  | Senha padronizada com um campo de texto com no mínimo 6 caracteres e no máximo 16, contendo pelo menos uma letra maiúscula. | P-02 do Fluxo básico |
 | RN03  | Confirmação de senha padronizada com um campo de texto contendo exatamente a mesma senha digitada no campo senha. | P-02 do Fluxo básico |
 
-## 6 Pós-Condições
+## 6. Pós-Condições
 
 O usuário está cadastrado.

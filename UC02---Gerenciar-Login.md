@@ -1,15 +1,19 @@
 # Histórico de Revisão
 
+|    Data    | Versão |              Modificação              |               Autor              |
+|:----------:|:------:|:-------------------------------------:|:--------------------------------:|
+| 24/03/2017 |   1.0  | Criação e elaboração do Caso de Uso 02 | Arthur Diniz e Guilherme Augusto |
+
+
 # Sumário
 
+[1. Descrição](#1-descrição)
 
-[1 Descrição](#1-descrição)
+[2. Atores](#2-atores)
 
-[2 Atores](#2-atores)
+[3. Pré-condições](#3-pré-condições)
 
-[3 Pré-condições](#3-pré-condições)
-
-[4 Fluxo de Eventos](#4-fluxo-de-eventos)
+[4. Fluxo de Eventos](#4-fluxo-de-eventos)
 
  >[4.1 Fluxo básico](#41-fluxo-básico)
 
@@ -17,26 +21,26 @@
 
  >[4.3 Fluxo de exceção](#43-fluxo-de-exceção)
 
-[5 Regras de negócio](#5-regras-de-negócio)
+[5. Regras de negócio](#5-regras-de-negócio)
 
-[6 Pós-condições](#6-pós-condições) 
+[6. Pós-condições](#6-pós-condições) 
 
-# 1 Descrição
+# 1. Descrição
 
-<p align="justify"> &emsp;&emsp;Este Caso de Uso gerencia o login do usuário. Nesse processo, será feita a solicitação do e-mail cadastrado e da senha correspondente ao e-mail. A questão de gerenciamento de login dá-se apenas a verificação dos dados do e-mail e da senha com os conteúdos do banco de dados.</p>
+<p align="justify"> &emsp;&emsp;Este Caso de Uso gerencia o login do usuário. Nesse processo, será feita a solicitação do e-mail cadastrado e da senha correspondente ao e-mail. A questão de gerenciamento de login dá-se apenas pela verificação dos dados do e-mail e da senha com os conteúdos do banco de dados.</p>
 
-# 2 Atores
+# 2. Atores
 
 | Tipo | Nome |
 |:----:|:----:|
 | Ator principal  | Usuário |
 | Ator Secundário | Sistema |
 
-# 3 Pré-Condições
+# 3. Pré-Condições
 
 O usuário deve iniciar o aplicativo e realizar o cadastro (UC-01).
 
-# 4 Fluxo de Eventos
+# 4. Fluxo de Eventos
 
 ## 4.1 Fluxo básico
 
@@ -59,13 +63,13 @@ Não se aplica
 | P-02  | O sistema retorna ao passo P-02 do Fluxo básico. | P-02 do Fluxo básico |
 
 
-# 5 Regras de negócio
+# 5. Regras de negócio
 
 |  ID  | Descrição | Passo do Fluxo Associado |
 |:----:|:---------:|:------------------------:|
 | RN01 | Modelo básico de e-mail sendo: exemplo@dominio. |
 | RN02 | O sistema verifica se o e-mail e a senha são inválidos ou se o e-mail já consta na base de dados. | P-04 do Fluxo básico |
 
-# 6 Pós-Condições
+# 6. Pós-Condições
 
 O usuário é redirecionado para a tela principal do aplicativo.

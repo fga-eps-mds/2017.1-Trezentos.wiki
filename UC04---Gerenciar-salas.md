@@ -1,15 +1,21 @@
 # Histórico de Revisão
 
+|    Data    | Versão |              Modificação              |               Autor              |
+|:----------:|:------:|:-------------------------------------:|:--------------------------------:|
+| 24/03/2017 |   1.0  | Criação e elaboração do Caso de Uso 03 | Weyler Almeida |
+| 25/03/2017 |   1.1  | Alteração no Fluxo de Exceção         | Ana Carolina Carvalho            |
+| 26/03/2017          | 1.1       |   Alteração nos tópicos 3, 4, 5 e 6                                    |                                  Todos |
+
 # Sumário
 
 
-[1 Descrição](#1-descrição)
+[1. Descrição](#1-descrição)
 
-[2 Atores](#2-atores)
+[2. Atores](#2-atores)
 
-[3 Pré-condições](#3-pré-condições)
+[3. Pré-condições](#3-pré-condições)
 
-[4 Fluxo de Eventos](#4-fluxo-de-eventos)
+[4. Fluxo de Eventos](#4-fluxo-de-eventos)
 
  >[4.1 Fluxo básico](#41-fluxo-básico)
 
@@ -17,26 +23,26 @@
 
  >[4.3 Fluxo de exceção](#43-fluxo-de-exceção)
 
-[5 Regras de negócio](#5-regras-de-negócio)
+[5. Regras de negócio](#5-regras-de-negócio)
 
-[6 Pós-condições](#6-pós-condições) 
+[6. Pós-condições](#6-pós-condições) 
 
-# 1 Descrição
+# 1. Descrição
 
 <p align="justify"> &emsp;&emsp;Neste caso de uso ocorre a gerência de uma sala, ou seja, criá-la, editá-la ou excluí-la. Na criação de uma sala, será solicitado nome e o número de alunos por grupo, e além disso, contém um sistema de ordenação de provas, para a ocorrência de várias avaliações em uma única disciplina. Neste sistema de ordenação, o professor elabora um campo prova, onde decide a nota de corte e à ser acrescida, que pode ser modifica a necessidade.</p>
 
-# 2 Atores
+# 2. Atores
 
 | Tipo | Nome |
 |:----:|:----:|
 | Ator principal  | Professor |
 | Ator Secundário | Sistema |
 
-# 3 Pré-Condições
+# 3. Pré-Condições
 
 O aplicativo deve ser iniciado, o professor deve estar cadastrado (UC-01) e logado (UC-02) no sistema.
 
-# 4 Fluxo de Eventos
+# 4. Fluxo de Eventos
 
 ## 4.1 Fluxo básico
 
@@ -94,10 +100,10 @@ FA04 - Exclusão da sala
 | P-01  | O sistema verifica que os dados inseridos para a criação da sala são inválidos ou insuficientes. |
 | P-02  | O sistema volta para o P-02 do fluxo básico. |
 
-# 5 Regras de negócio
+# 5. Regras de negócio
 
 Não se aplica.
 
-# 6 Pós-Condições
+# 6. Pós-Condições
 
 A sala é criada, podendo ser editada ou excluída.

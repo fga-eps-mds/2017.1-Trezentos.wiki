@@ -3,19 +3,19 @@
 |    Data    | Versão |                                         Modificação                                        |                Autor                |
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:-----------------------------------:|
 | 13/03/2017 |   1.0  | Criação do Documento e elaboração dos tópicos 1, 2, 3                                    | Ana Carolina Carvalho, Arthur Diniz |
-| 15/03/2017 |   1.2  | Elaboração dos tópicos restantes                                                          | Todos                               |
-| 16/03/2017 |   1.3  | Alterações nos tópicos 3.2 e 3.5                                                         | Guilherme Lacerda                   |
-| 16/03/2017 |   1.4  | Alterações nos tópicos 1.2 e 2.1                                                         | Ana Carolina Carvalho               |
-| 16/02/2017 |   1.5  | Alterações nos tópicos 3.7 e 5, e criação do tópico 3.5.3                                | Ícaro Pereira e Guilherme Lacerda   |
-| 17/03/2017 |   1.6  | Alterações nos tópicos 1.2, 1.4, 2.1 e 3.1.  Criação do tópico 7.6.                      | Bruna Pinos                         |
-| 17/03/2017 |   1.7  | Alterações nos tópicos 2.2. Criação do tópico 1.3.                                       | Weyler Almeida                      |
-| 17/03/2017 |   1.8  | Inclusão de informações no tópico 3.5.3                                                  | Guilherme Augusto                   |
-| 18/03/2017 |   1.9  | Alterações nos tópicos 5 e 7.1                                                           | Bruna Pinos                         |
-| 18/03/2017 |   2.0  | Inclusão de informações no tópico 3.8                                                    | Bruna Pinos e Guilherme Augusto     |
-| 19/03/2017 |   2.1  | Alterações nos tópicos 2.2, 3.2 e 3.5.3                                                  | Ícaro Pereira                       |
-| 19/03/2017 |   2.2  | Alteração do tópico 7 para o 8, criação do tópico 7 - Restrições e Revisão do Documento  | Todos                               |
-| 30/03/2017 |   2.3  | Inclusão do <i>Coach</i> no tópico 3.2 - Resumo dos envolvidos e adaptação de informações | Guilherme Augusto e Weyler Almeida  | 
-| 04/04/2017 |   2.4  | Alteração no formato textual | Bruna Pinos e Guilherme Lacerda  | 
+| 15/03/2017 |   1.1  | Elaboração dos tópicos restantes                                                          | Todos                               |
+| 16/03/2017 |   1.2  | Alterações nos tópicos 3.2 e 3.5                                                         | Guilherme Lacerda                   |
+| 16/03/2017 |   1.3  | Alterações nos tópicos 1.2 e 2.1                                                         | Ana Carolina Carvalho               |
+| 16/02/2017 |   1.4  | Alterações nos tópicos 3.7 e 5, e criação do tópico 3.5.3                                | Ícaro Pereira e Guilherme Lacerda   |
+| 17/03/2017 |   1.5  | Alterações nos tópicos 1.2, 1.4, 2.1 e 3.1.  Criação do tópico 7.6.                      | Bruna Pinos                         |
+| 17/03/2017 |   1.6  | Alterações nos tópicos 2.2. Criação do tópico 1.3.                                       | Weyler Almeida                      |
+| 17/03/2017 |   1.7  | Inclusão de informações no tópico 3.5.3                                                  | Guilherme Augusto                   |
+| 18/03/2017 |   1.8  | Alterações nos tópicos 5 e 7.1                                                           | Bruna Pinos                         |
+| 18/03/2017 |   1.9  | Inclusão de informações no tópico 3.8                                                    | Bruna Pinos e Guilherme Augusto     |
+| 19/03/2017 |   2.0  | Alterações nos tópicos 2.2, 3.2 e 3.5.3                                                  | Ícaro Pereira                       |
+| 19/03/2017 |   2.1  | Alteração do tópico 7 para o 8, criação do tópico 7 - Restrições e Revisão do Documento  | Todos                               |
+| 30/03/2017 |   2.2  | Inclusão do <i>Coach</i> no tópico 3.2 - Resumo dos envolvidos e adaptação de informações | Guilherme Augusto e Weyler Almeida  | 
+| 04/04/2017 |   2.3  | Alteração no formato textual | Bruna Pinos e Guilherme Lacerda  | 
 ***
 
 # Sumário
