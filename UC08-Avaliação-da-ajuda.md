@@ -1,15 +1,21 @@
 # Histórico de Revisão
 
+|    Data    | Versão |              Modificação              |               Autor              |
+|:----------:|:------:|:-------------------------------------:|:--------------------------------:|
+| 25/03/2017 |   1.0  | Criação e elaboração do Caso de Uso 09 | Ana Carolina Carvalho |
+| 05/04/2017 |   1.1  | Alteração no formato textual | Bruna Pinos e Guilherme Lacerda  | 
+
+
 # Sumário
 
 
-[1 Descrição](#1-descrição)
+[1. Descrição](#1-descrição)
 
-[2 Atores](#2-atores)
+[2. Atores](#2-atores)
 
-[3 Pré-condições](#3-pré-condições)
+[3. Pré-condições](#3-pré-condições)
 
-[4 Fluxo de Eventos](#4-fluxo-de-eventos)
+[4. Fluxo de Eventos](#4-fluxo-de-eventos)
 
  >[4.1 Fluxo básico](#41-fluxo-básico)
 
@@ -17,35 +23,35 @@
 
  >[4.3 Fluxo de exceção](#43-fluxo-de-exceção)
 
-[5 Regras de negócio](#5-regras-de-negócio)
+[5. Regras de negócio](#5-regras-de-negócio)
 
-[6 Pós-condições](#6-pós-condições) 
+[6. Pós-condições](#6-pós-condições) 
 
-# Descrição
+# 1. Descrição
 
 <p align="justify"> &emsp;&emsp;Neste Caso de Uso os alunos integrados a sala e respectivamente em seus grupos realizam uma avaliação para cada ajudante ou ajudado integrante no grupo. Os alunos que receberam ajuda avaliam seus tutores, da mesma forma os tutores fazem uma auto-avaliação. Dessa forma, os tutores receberão uma nota de acordo com a avaliação do estudante.</p>
 
-# Atores
+# 2. Atores
 
 | Tipo | Nome |
 |:----:|:----:|
 | Ator principal  | Aluno   |
 | Ator Secundário | Sistema |
 
-# Pré-Condições
+# 3. Pré-Condições
 
 O usuário deve ter uma conta criada (UC-01) e deve estar logado no aplicativo (UC-02).
 
-# Fluxo de Eventos
+# 4. Fluxo de Eventos
 
-## Fluxo básico
+## 4.1 Fluxo básico
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
 | P-01  | Aluno é notificado para realizar o análise de ajuda a respeito dos integrantes ajudantes de seu grupo. |
 | P-02  | Aluno avalia os demais integrantes ajudantes e submete a avaliação ao sistema. |
 
-## Fluxo alternativo
+## 4.2 Fluxo alternativo
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
@@ -53,17 +59,17 @@ O usuário deve ter uma conta criada (UC-01) e deve estar logado no aplicativo (
 | P-02  | Professor ou o monitor seleciona o aluno que não conseguiu ou não pode fazer a avaliação dos integrantes do grupo. |
 | P-03  | Professor ou o monitor realiza a avaliação da ajuda em relação aos integrantes ajudantes do seu grupo. |
 
-## Fluxo de exceção
+## 4.3 Fluxo de exceção
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
 | P-01  | Aluno realiza o login. |
 | P-02  | Aluno ignora o aviso de avaliação e finaliza o aplicativo. |
 
-# Regras de negócio
+# 5. Regras de negócio
 
 Não se aplica.
 
-# Pós-Condições
+# 6. Pós-Condições
 
 As variáveis para o cálculo estão definidas.
