@@ -50,16 +50,17 @@
 
 |Risco|Probabilidade|Impacto|Prioridade|Ação|
 |:---:|:------------:|:-----:|:--------:|:---:|
-|RN01| - | Menor | - | - |
-|RN02| - | Moderado | - | - |
-|RN03| - | Moderado | - | - |
-|RN04| - | Maior | - | - |
-|RN05| - | Menor | - | - |
-|RN06| - | Morderado | - | - |
-|RN07| - | Catastrófico | - | - |
-|RN08| - | Maior | - | - |
-|RN09| - | Maior | - | - |
-|RN10| - | Menor | - | - |
+|RN01| Moderado | Menor | 0.06 | Controlar |
+|RN02| Improvável | Moderado | - | - |
+|RN03| Moderado | Moderado | - | - |
+|RN04| Moderado | Maior | - | - |
+|RN05| Moderado | Menor | - | - |
+|RN06| Moderado | Morderado | - | - |
+|RN07| Moderado | Catastrófico | - | - |
+|RN08| Improvável | Maior | - | - |
+|RN09| Improvável | Maior | - | - |
+|RN10| Raro | Menor | - | - |
+
 ## 2.2 Riscos positivos
 
 |Risco|Probabilidade|Impacto|Prioridade|Ação|
