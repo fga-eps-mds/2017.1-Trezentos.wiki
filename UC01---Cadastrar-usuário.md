@@ -3,7 +3,7 @@
 |    Data    | Versão |              Modificação              |               Autor              |
 |:----------:|:------:|:-------------------------------------:|:--------------------------------:|
 | 24/03/2017 |   1.0  | Criação e elaboração do Caso de Uso 01 | Arthur Diniz e Guilherme Augusto |
-
+| 05/04/2017 |   1.1  | Alteração no formato textual | Bruna Pinos e Guilherme Lacerda  | 
 
 # Sumário
 
@@ -27,7 +27,7 @@
 
 # 1. Descrição
 
-<p align="justify"> &emsp;&emsp;Este Caso de Uso tem como finalidade cadastrar qualquer tipo de usuário, permitindo o acesso às funcionalidades do aplicativo Trezentos, exigindo dados básicos como nome completo, e-mail, senha e confirmação da senha, para ser efetuado o registro dos dados no banco de dados.</p>
+<p align="justify"> &emsp;&emsp;Este Caso de Uso cadastra qualquer tipo de usuário, permitindo o acesso às funcionalidades do aplicativo Trezentos, e para isso, exige dados básicos como nome completo, e-mail, senha e confirmação da senha.</p>
 
 # 2. Atores
 
@@ -47,7 +47,7 @@
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
 | P-01  | O usuário clica no botão de registrar, e é redirecionado para a tela de cadastro. | 
-| P-02  | Nesta tela será então pedido para o usuário digitar o e-mail, nome e senha e confirmar sua senha em campos de texto. |
+| P-02  | Nesta tela será pedido o preenchimento dos campos referentes ao e-mail, nome, senha e sua confirmação |
 | P-03  | O usuário preenche os dados e aperta no botão registrar. |
 | P-04  | O sistema valida os campos digitados. |
 
