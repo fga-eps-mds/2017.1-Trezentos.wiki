@@ -3,7 +3,11 @@
 | Data |      Versão     |    Descrição    |Autor|
 |:----:|:---------------:|:---------------:|:-------:|
 | 02/04/2017 | 1.0 | Definição do template|Maria Carolina|
-|04/04/2017 | 1.1 | Revisão e preenchimento de riscos negativos | Júlio Xavier|
+| 03/04/2017| 1.1 | Adição de Riscos Negativos e Positivos| Maria Carolina|
+|04/04/2017 | 1.2 | Revisão e preenchimento de riscos negativos | Júlio Xavier|
+|05/04/2017| 1.3 | Análise e resposta aos riscos| Maria Carolina|
+|06/04/2017| 1.4 | Finalização do Tópico 2| Maria Carolina |
+
 
 ----
 ## Índice
@@ -50,23 +54,23 @@
 
 |Risco|Probabilidade|Impacto|Prioridade|Ação|
 |:---:|:------------:|:-----:|:--------:|:---:|
-|RN01| Moderado | Menor | 0.06 | Controlar |
-|RN02| Improvável | Moderado | - | - |
-|RN03| Moderado | Moderado | - | - |
-|RN04| Moderado | Maior | - | - |
-|RN05| Moderado | Menor | - | - |
-|RN06| Moderado | Morderado | - | - |
-|RN07| Moderado | Catastrófico | - | - |
-|RN08| Improvável | Maior | - | - |
-|RN09| Improvável | Maior | - | - |
-|RN10| Raro | Menor | - | - |
+|RN01| Moderado | Baixo | Equilibrado | Controlar |
+|RN02| Improvável | Moderado | Equilibrado | Controlar |
+|RN03| Moderado | Moderado | Alerta | Controlar |
+|RN04| Moderado | Alto | Alerta | Controlar |
+|RN05| Moderado | Alto | Alerta | Controlar |
+|RN06| Moderado | Morderado | Alerta | Controlar |
+|RN07| Moderado | Catastrófico | Crítico | Mitigar |
+|RN08| Improvável | Alto | Alerta | Controlar |
+|RN09| Improvável | Alto | Alerta | Controlar |
+|RN10| Raro | Baixo | Equilibrado | Prevenir |
 
 ## 2.2 Riscos positivos
 
 |Risco|Probabilidade|Impacto|Prioridade|Ação|
 |:---:|:------------:|:-----:|:--------:|:---:|
-|RN01| | | | |
-|RN02| | | | |
-|RN03| | | | |
+|RN01| Provável | Moderado | Crítico | Mitigar |
+|RN02| Moderado | Alto | Alerta | Controlar |
+|RN03| Moderado | Baixo | Equilibrado | Controlar |
 
 # 3. Referências Bibliográficas
