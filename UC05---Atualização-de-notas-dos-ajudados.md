@@ -3,6 +3,7 @@
 |    Data    | Versão |              Modificação              |               Autor              |
 |:----------:|:------:|:-------------------------------------:|:--------------------------------:|
 | 25/03/2017 |   1.0  | Criação e elaboração do Caso de Uso 05 | Arthur Diniz, Guilherme Augusto e Weyler Almeida |
+| 05/04/2017 |   1.1  | Alteração no formato textual | Bruna Pinos e Guilherme Lacerda  | 
 # Sumário
 
 [1. Descrição](#1-descrição)

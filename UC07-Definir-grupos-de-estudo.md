@@ -30,7 +30,7 @@
 # 1. Descrição
 
 
-<p align="justify"> &emsp;&emsp;Este caso de uso detem o intuito de dividir os alunos em grupos de estudo para que seja aplicado o método Trezentos. Em primeira instância o sistema irá fazer uma sugestão de grupos, podendo ser modificados depois pelo professor.</p>
+<p align="justify"> &emsp;&emsp;O intuito deste caso de uso é dividir os alunos em grupos de estudo para aplicar o método Trezentos. Em primeira instância o sistema fará uma sugestão de grupos, e permiti sua modificação, depois, pelo professor.</p>
 
 # 2. Atores
 

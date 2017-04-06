@@ -4,6 +4,7 @@
 |:----------:|:------:|:-------------------------------------:|:--------------------------------:|
 | 25/03/2017 |   1.0  | Criação e elaboração do Caso de Uso 05 | Guilherme Augusto e Guilherme Lacerda |
 | 26/03/2017          | 1.1       |   Alteração nos tópicos 3, 4, 5 e 6                                    |                                  Todos |
+| 05/04/2017 |   1.1  | Alteração no formato textual | Bruna Pinos e Guilherme Lacerda  | 
 
 # Sumário
 

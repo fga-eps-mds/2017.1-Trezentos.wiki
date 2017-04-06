@@ -29,7 +29,7 @@
 
 # 1. Descrição
 
-<p align="justify"> &emsp;&emsp;Neste Caso de Uso os alunos integrados a sala e respectivamente em seus grupos realizam uma avaliação para cada ajudante ou ajudado integrante no grupo. Os alunos que receberam ajuda avaliam seus tutores, da mesma forma os tutores fazem uma auto-avaliação. Dessa forma, os tutores receberão uma nota de acordo com a avaliação do estudante.</p>
+<p align="justify"> &emsp;&emsp;Neste Caso de Uso, os alunos integrados a sala e, respectivamente, em seus grupos realizam uma avaliação de desempenho para cada ajudante ou ajudado integrante no grupo. Os alunos que receberam ajuda avaliam seus tutores e estes fazem uma auto-avaliação. Dessa forma, os tutores receberão uma nota de acordo com a avaliação do estudante.</p>
 
 # 2. Atores
 
