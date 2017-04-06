@@ -1,7 +1,11 @@
 # Histórico de Revisão
 
-# Sumário
+|    Data    | Versão |              Modificação              |               Autor              |
+|:----------:|:------:|:-------------------------------------:|:--------------------------------:|
+| 24/03/2017 |   1.0  | Criação e elaboração do Caso de Uso 02 | Arthur Diniz e Guilherme Augusto |
 
+
+# Sumário
 
 [1. Descrição](#1-descrição)
 
