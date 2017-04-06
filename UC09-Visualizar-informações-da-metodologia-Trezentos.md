@@ -32,7 +32,7 @@
 # 1. Descrição
 
 
-<p align="justify"> &emsp;&emsp;Este Caso de Uso possui o objetivo de mostrar os documentos e vídeos a respeito do método dos Trezentos. Para visualizar, o usuário não tem a necessidade de realizar o cadastro, porém, mesmo com o cadastro e o login feito, os dados relacionados ao método poderão ser visualizados.</p>
+<p align="justify"> &emsp;&emsp;O objetivo deste caso de uso é mostrar os documentos e vídeos a respeito do método dos Trezentos. O usuário, <i>logado</i> ou não no aplicativo, poderá acessar este caso de uso.</p>
 
 # 2. Atores
 
@@ -42,7 +42,7 @@
 
 # 3. Pré-Condições
 
-Usuário deve ter o aplicativo Trezentos instalado em algum dispositivo Android que tenha acesso.
+Usuário deve ter o aplicativo Trezentos instalado em algum dispositivo Android.
 
 # 4. Fluxo de Eventos
 

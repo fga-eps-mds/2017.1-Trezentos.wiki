@@ -169,29 +169,35 @@
 
 # 8. Definições de Probabilidades e Impactos de Riscos
 
-<p align="justify">&emsp;&emsp;Dentro de todo projeto deve-se haver faixas de valores e definições para assim, planejar a forma de se controlar os possíveis riscos que podem ocorrer. Logo abaixo, foram construídas tabelas para fornecer base no registro dos riscos.</p>
+<p align="justify">&emsp;&emsp;Dentro de todo projeto deve-se haver faixas de valores e definições para assim, planejar a forma de se controlar os possíveis riscos que podem ocorrer. Logo abaixo, foram construídas tabelas para fornecer base ao registro dos riscos.</p>
 
-<p align="justify">&emsp;&emsp;A equipe deve se reunir para, com base nas experiências, nos materiais referências e nas ferramentas propostas, definir qual a probabilidade de determinado risco acontecer e seu impacto no projeto. Após concluir as definições requisitadas, é possível adquirir a faixa de avaliação do risco, Equilibrado, Alerta e Crítico, usando da tabela 1.</p>
- 
-Coluna 1 = Probabilidade (P); Linha 1 = Impacto (I);
+<p align="justify">&emsp;&emsp;A equipe deve se reunir para, com base nas experiências, nos materiais referências e nas ferramentas propostas, definir qual a probabilidade de determinado risco acontecer e seu impacto no projeto. As escalas de probabilidade são definidas em Raro, Improvável, Moderado, Provável e Quase Certo, e as escalas de impacto são definidas em Insignificante, Baixo, Moderado, Alto e Catastrófico.</p>
 
-Tabela 1 - Avaliação de Risco
+**Tabela 1 - Pesos para faixas de Probabilidades**
 
-|P/I|Insignificante|Menor|Moderado|Maior|Catastrófico
-|:-:|:-:|:-:|:-:|:-:|:-:|
-|**Raro(<10%)**|Equilibrado|Equilibrado|Equilibrado|Equilibrado|Crítico|
-|**Improvável(10%-25%)**|Equilibrado|Equilibrado|Equilibrado|Alerta|Crítico|
-|**Moderado(25%-50%)**|Equilibrado|Equilibrado|Alerta|Alerta|Crítico|
-|**Provável(50%-75%)**|Equilibrado|Alerta|Crítico|Crítico|Crítico|
-|**Quase Certo(>75%)**|Alerta|Crítico|Crítico|Crítico|Crítico|
+|Probabilidade (P)|Peso|
+|:-:|:-:|
+|**Raro (< 10%)**|0.2|
+|**Improvável (10% - 25%)**|0.4|
+|**Moderado (25% - 50%)**|0.6|
+|**Provável (50% - 75%)**|0.8|
+|**Quase Certo (> 75%)**|1.0|
 
-<p align="justify">&emsp;&emsp;A equipe definiu, usando como base no guia PmBok, que os principais objetivos do projeto são Custo, Tempo, Escopo e Qualidade(processo, documentação e código). Com isso, foi construída uma tabela em que é inserido descrições de condições e tolerâncias dentro de cada objetivo com base nas escalas de impacto dos riscos.</p>
+**Tabela 2 - Pesos para faixas de Impacto**
 
-<p align="justify">&emsp;&emsp;Cada risco, após ter ganho sua faixa de avaliação com o uso da tabela 1, deve ser integrado à um dos quatro objetivos da tabela 2 para assim, obter a condição e tolerância referente.</p>
+|Impacto (I)|Descrição|Peso|
+|:-:|:-:|:-:|
+|**Insignificante**|Quase que imperceptível ao projeto|0.05|
+|**Baixo**|Pouca influência no desenvolvimento do projeto|0.10|
+|**Moderado**|Notável ao projeto, mas sem grandes consequências|0.20|
+|**Alto**|Dificulta o desenvolvimento do projeto|0.40|
+|**Catastrófico**|Impossibilita o prosseguimento do projeto|0.80|
 
-Tabela 2 - Condições e Tolerâncias para as Escalas de Impacto de um Risco
+<p align="justify">&emsp;&emsp;A equipe definiu, usando como base no guia PmBok, que os principais objetivos do projeto são Custo, Tempo, Escopo e Qualidade(processo, documentação e código). Com isso, foi construída uma tabela, com base nas escalas de impacto dos riscos, em que é inserido descrições de condições e tolerâncias dentro de cada objetivo de projeto para que assim, se tenha noção do que pode ocorrer caso o risco não seja controlado.</p>
 
-|Escalas Riscos/Objetivos|Custo|Tempo|Escopo|Qualidade|
+**Tabela 3 - Condições e Tolerâncias para as Escalas de Impacto de um Risco**
+
+|Impacto/Objetivos|Custo|Tempo|Escopo|Qualidade|
 |--|:--:|:--:|:--:|:--:|
 |**Insignificante**|Aumento insignificante|Aumento dentro do esperado|Diminuição insignificante|Degradação insignificante|
 |**Menor**|Aumento dentro do esperado|Aumento negociável|Áreas secundárias do escopo afetadas|Somente aplicações muito exigentes são afetadas|
@@ -201,11 +207,9 @@ Tabela 2 - Condições e Tolerâncias para as Escalas de Impacto de um Risco
 
 # 9. Matriz de Probabilidade e Impacto
 
-<p align="justify">&emsp;&emsp;Logo após ter avaliado e inserido o risco em um objetivo de projeto, serão definidos seu peso e prioridade. A tabela abaixo, definida como matriz, possibilita o encaixa do risco em determinada faixa de peso, baseado na avaliação na tabela 1.</p>
+<p align="justify">&emsp;&emsp;A tabela abaixo, definida como matriz, e baseada nas tabelas 1 e 2, possibilita a definição de um valor de peso para o risco.</p>
 
-Probabilidade = P; Impacto = I;
-
-Tabela 3 - Pesos dos Riscos (PxI)
+**Tabela 4 - Pesos dos Riscos (PxI)**
 
 |P / I  |0.05|0.10|0.20|0.40|0.80| 
 |:-----:|:--:|:--:|:--:|:--:|:--:| 
@@ -215,9 +219,19 @@ Tabela 3 - Pesos dos Riscos (PxI)
 |**0.8**|0.04|0.08|0.16|0.32|0.64|
 |**1.0**|0.05|0.10|0.20|0.40|0.80|
 
-Com base na matriz elaborada é possível definir a faixa para as prioridades.
+Com base na matriz elaborada, é possível definir o cenário do projeto para cada peso (PxI).
 
-Tabela 4 - Avaliação da tabela 3
+**Tabela 5 - Faixas de cenários**
+
+|P/I|0.05|0.10|0.20|0.40|0.80|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|**0.2**|Equilibrado|Equilibrado|Equilibrado|Equilibrado|Crítico|
+|**0.4**|Equilibrado|Equilibrado|Equilibrado|Alerta|Crítico|
+|**0.6**|Equilibrado|Equilibrado|Alerta|Alerta|Crítico|
+|**0.8**|Equilibrado|Alerta|Crítico|Crítico|Crítico|
+|**1.0**|Alerta|Crítico|Crítico|Crítico|Crítico|
+
+**Tabela 6 - Faixas de Respostas**
 
 |P / I  |0.05|0.10|0.20|0.40|0.80| 
 |:-----:|:--:|:--:|:--:|:--:|:--:| 
@@ -225,7 +239,9 @@ Tabela 4 - Avaliação da tabela 3
 |**0.4**|Prevenir|Prevenir|Controlar|Controlar|Mitigar| 
 |**0.6**|Prevenir|Controlar|Controlar|Controlar|Mitigar| 
 |**0.8**|Prevenir|Controlar|Mitigar|Mitigar|Mitigar|
-|**1.0**|Controlar|Mitigar|Mitigar|Mitigar|Mitigar| 
+|**1.0**|Controlar|Mitigar|Mitigar|Mitigar|Mitigar|
+
+<p align="justify">&emsp;&emsp;Caso se tenha que escolher entre dois riscos que tenha o mesmo cenário e a mesma reposta, a prioridade é do com o maior valor de peso, e se esse valor também for igual, os riscos analisados devem ser avaliados ao mesmo tempo.</p>
 
 # 10. Controle e Rastreabilidade
 <p align="justify">&emsp;&emsp;Utilizando este documento como base, é possível elaborar o Registro dos Riscos (RR) para se ter noção de todos os riscos que podem afetar o projeto de forma negativa ou positiva. Os riscos sendo mapeados no RR, é possível ter a noção da prioridade e forma de controle de cada um criando assim, a rastreabilidade de todos. Para garantir a qualidade das atividades de controle sobre os riscos, serão feitas inspeções informais ao final de toda iteração ou sprint elaborando assim, um relatório de controle com situação de combate, prioridade e pedidos de mudanças sobre os riscos monitorados.</p>

@@ -10,10 +10,11 @@
 | 31/03/2017 | 1.5 | Inclusão da descrição do Diagrama de pacotes do tópico 5 | Weyler Almeida |
 | 01/04/2017 | 1.6 | Finalização do tópico 1.5 | Bruna Pinos, Weyler Almeida, Guilherme Augusto |
 | 04/04/2017 | 1.7 | Alterando o Diagrama de Arquitetura e modificando o tópico 3 | Guilherme Guimarães Lacerda |
+| 05/04/2017 | 1.8 | Revisão Textual | Bruna Pinos |
 
 # Sumário
 
-[1 Introdução](#1-introdução)
+[1. Introdução](#1-introdução)
 
  >[1.1 Finalidade](#11-finalidade)
 
@@ -25,11 +26,11 @@
 
  >[1.5 Referências](#15-referências)
 
-[2 Representação de Arquitetura](#2-representação-de-arquitetura)
+[2. Representação de Arquitetura](#2-representação-de-arquitetura)
 
-[3 Metas e Restrições de Arquitetura](#3-metas-e-restrições-de-arquitetura)
+[3. Metas e Restrições de Arquitetura](#3-metas-e-restrições-de-arquitetura)
 
-[4 Visão de Casos de Uso](#4-visão-de-casos-de-uso)
+[4. Visão de Casos de Uso](#4-visão-de-casos-de-uso)
 
  >[4.1 Atores](#41-atores)
 
@@ -37,7 +38,7 @@
 
  >[4.3 Descrição de Casos de Uso](#43-descrição-de-casos-de-uso)
 
-[5 Visão Lógica](#5-visão-lógica)
+[5. Visão Lógica](#5-visão-lógica)
 
  >[5.1 Visão Geral](#51-visão-geral)
 
@@ -46,7 +47,7 @@
 
 ***
 
-# 1 Introdução
+# 1. Introdução
 
 <p align="justify"> &emsp;&emsp;O objetivo deste documento é especificar a arquitetura de software utilizada no desenvolvimento do aplicativo dos Trezentos, implicando em um melhor entendimento dos requisitos e da estrutura por parte dos desenvolvedores.</p>
 
@@ -60,7 +61,7 @@
 
 ## 1.3 Visão Geral
 
-<p align="justify"> &emsp;&emsp;O documento trará em seu escopo, uma abordagem mais detalhada sobre os requisitos e sobre a arquitetura utilizados e declaradas no software. Esclarecendo as dúvidas, assim, facilitando o desenvolvimento.</p>
+<p align="justify"> &emsp;&emsp;O documento trará em seu escopo, uma abordagem mais detalhada sobre os requisitos e a arquitetura utilizados e declarados no software. Ele esclarece dúvidas e facilita o desenvolvimento.</p>
 
 Segue a estrutura do documento:
 
@@ -86,9 +87,9 @@ Segue a estrutura do documento:
 
 > Universidade Federal do Paraná, FUNPAR. RUP - Especificação de Casos de Uso: Template base para construção do documento de arquitetura. Disponível em: <http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/a_and_d/rup_sad.htm>. Acesso em: 26 mar. 2017.
  
-# 2 Representação de Arquitetura
+# 2. Representação de Arquitetura
 
-O padrão arquitetural é o MVC <i>(Model-View-Controller)</i>, também será utilizado uma camada DAO.
+O padrão arquitetural é o MVC <i>(Model-View-Controller)</i>. Será utilizado, também, uma camada DAO.
 
  * <i>Model</i> é a camada responsável pela manipulação e por definir a estrutura dos dados que serão utilizados pelo sistema. Ela faz a leitura e escrita de dados, além de realizar as validações.
  * <i>View</i> é a camada de interação com o usuário. Incumbida tanto de mostrar ao usuário as informações desejadas, quanto pegar os inputs (entradas) fornecidos pelo mesmo.
@@ -97,7 +98,7 @@ O padrão arquitetural é o MVC <i>(Model-View-Controller)</i>, também será ut
 
 ![untitled diagram](https://cloud.githubusercontent.com/assets/26297247/24684355/ba82a1f8-197b-11e7-8b85-564ba019cdf5.jpg)
 
-# 3 Metas e Restrições de Arquitetura
+# 3. Metas e Restrições de Arquitetura
 
 As restrições de arquitetura do projeto são:
 
@@ -112,11 +113,11 @@ As metas do projeto são:
  * Disponibilizar o sistema 24 horas por dia, durante 7 dias na semana. 
 
 
-# 4 Visão de Casos de Uso
+# 4. Visão de Casos de Uso
 
 ## 4.1 Atores
 
- * Usuário: Todo os tipos de usuários dispõem da capacidade de se cadastrar, logar, alterar seus dados, recuperar sua senha, visualizar informações das salas e visualizar informações sobre o método Trezentos.
+ * Usuário: Todo os tipos de usuários dispõem da capacidade de se cadastrar, logar, alterar seus dados, recuperar sua senha, visualizar informações das salas e  sobre o método Trezentos.
  * Professor: O usuário professor é o proprietário da sala. Pode alterar informações da sala, adicionar alunos, definir grupos de estudo e alterar notas.
  * Monitor: Possui as propriedades do usuário professor, porém é incapaz de gerenciar a sala. 
  * Aluno: O aluno é aquele que integra a sala, tendo a capacidade apenas de visualizar os alunos de seu grupo e suas respectivas notas.
@@ -129,16 +130,16 @@ As metas do projeto são:
 
 ## 4.3 Descrição de Casos de Uso
 
- * UC01: Cadastrar usuário - Este caso de uso permite que o usuário gerencie seus dados de cadastro, como <i>username</i> (nome de usuário), senha e <i>email</i>. 
- * UC02: Gerenciar login - Este caso de uso permite que o usuário realize <i>login>/i> e <i>logout</i>, ou seja, entre e saia do sistema.
- * UC03: Visualizar dados da sala - Este caso de uso permite que o usuário visualize dados da sala, como alunos cadastrados, notas e distribuição de grupos.
+ * UC01: Cadastrar usuário - Gerência dos dados de cadastro do usuário, como <i>username</i> (nome de usuário), senha e <i>email</i>. 
+ * UC02: Gerenciar login - Permite ao usuário a realização <i>login>/i> e <i>logout</i>, ou seja, entrar e sair do sistema.
+ * UC03: Visualizar dados da sala - Visualização dos dados da sala, como alunos cadastrados, notas e distribuição de grupos.
  * UC04: Gerenciar salas - Este caso de uso permite que o usuário Professor crie e edite as opções para a criação de sala, nota de corte, organização de grupos e pontos de acréscimo para ajudantes.  
- * UC05: Atualização de notas dos ajudados - Este caso de uso permite que o usuário Monitor ou Professor atualize as notas dos alunos ajudados nas tabelas.
- * UC06: Afiliação de alunos na turma - Este caso de uso permite que o usuário Professor ou Monitor afilie os alunos que solicitarem participação na sala criada.
- * UC07: Definir grupos de estudo - Este caso de uso permite que o professor modifique a organização dos grupos de estudo, previamente sugeridos pelo sistema, aceitando-os como estão ou modificando-os.
- * UC08: <i>Feedback</i> - Este caso de uso permite que o usuário modifique o <i>feedback</i> sobre os ajudantes e ajudados, sendo dependente do tipo de usuário existente, pois, caso o aluno não queira se cadastrar, o professor pode fazer o procedimento de realização do <i>feedback</i> para o aluno.
+ * UC05: Atualização de notas dos ajudados - Os usuários Monitor ou Professor atualiza as notas dos alunos ajudados nas tabelas.
+ * UC06: Afiliação de alunos na turma - Compete ao usuário Professor ou Monitor afiliar os alunos que solicitarem participação na sala criada.
+ * UC07: Definir grupos de estudo - Autoriza o Professor a modificação ou aceitação da organização dos grupos de estudo previamente sugeridos pelo sistema.
+ * UC08: <i>Feedback</i> - Cabe ao usuário atribuir um <i>feedback</i> sobre o desempenho dos integrantes do grupo. Caso a falta de cadastro no sistema por parte de um aluno, o usuário Professor também possui a capacidade de realização deste caso de uso
  * UC09: Visualizar sobre o Trezentos - Este caso de uso permite que o usuário visualize informações sobre a metodologia, como vídeos e artigos publicados. 
- * UC10: Atualização dos ajudantes - Este caso de uso é realizado pelo sistema que, com base no <i>feedback</i> apresentado pelos alunos, realiza uma alteração nas notas dos ajudantes. 
+ * UC10: Atualização dos ajudantes - O sistema realiza este caso de uso com base no <i>feedback</i> apresentado pelos alunos, alterando as notas dos alunos ajudantes. 
 
 
 # 5 Visão Lógica
