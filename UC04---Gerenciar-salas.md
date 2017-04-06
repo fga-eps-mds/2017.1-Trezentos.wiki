@@ -5,6 +5,7 @@
 | 24/03/2017 |   1.0  | Criação e elaboração do Caso de Uso 03 | Weyler Almeida |
 | 25/03/2017 |   1.1  | Alteração no Fluxo de Exceção         | Ana Carolina Carvalho            |
 | 26/03/2017          | 1.1       |   Alteração nos tópicos 3, 4, 5 e 6                                    |                                  Todos |
+| 05/04/2017 |   1.1  | Alteração no formato textual | Bruna Pinos e Guilherme Lacerda  | 
 
 # Sumário
 
@@ -97,7 +98,7 @@ FA04 - Exclusão da sala
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
-| P-01  | O sistema verifica que os dados inseridos para a criação da sala são inválidos ou insuficientes. |
+| P-01  | O sistema ratifica que os dados inseridos para a criação da sala são inválidos ou insuficientes. |
 | P-02  | O sistema volta para o P-02 do fluxo básico. |
 
 # 5. Regras de negócio
@@ -106,4 +107,4 @@ Não se aplica.
 
 # 6. Pós-Condições
 
-A sala é criada, podendo ser editada ou excluída.
+A sala é criada e pode-se edita-lá ou excluí-lá.
