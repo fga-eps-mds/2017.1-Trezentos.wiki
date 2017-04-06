@@ -3,7 +3,7 @@
 |    Data    | Versão |              Modificação              |               Autor              |
 |:----------:|:------:|:-------------------------------------:|:--------------------------------:|
 | 24/03/2017 |   1.0  | Criação e elaboração do Caso de Uso 02 | Arthur Diniz e Guilherme Augusto |
-
+| 05/04/2017 |   1.1  | Alteração no formato textual | Bruna Pinos e Guilherme Lacerda  | 
 
 # Sumário
 
@@ -27,7 +27,7 @@
 
 # 1. Descrição
 
-<p align="justify"> &emsp;&emsp;Este Caso de Uso gerencia o login do usuário. Nesse processo, será feita a solicitação do e-mail cadastrado e da senha correspondente ao e-mail. A questão de gerenciamento de login dá-se apenas pela verificação dos dados do e-mail e da senha com os conteúdos do banco de dados.</p>
+<p align="justify"> &emsp;&emsp;Este Caso de Uso gerencia o login do usuário. Nesse processo, solicita-se o e-mail cadastrado e a senha correspondente ao e-mail. A questão de gerenciamento de login dá-se apenas pela verificação das informações no banco de dados.</p>
 
 # 2. Atores
 
@@ -47,7 +47,7 @@ O usuário deve iniciar o aplicativo e realizar o cadastro (UC-01).
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
 | P-01  | A tela de login já aparece quando o aplicativo é aberto. |
-| P-02  | Nesta tela será então pedido para o usuário digitar o <i>email</i> e senha. |
+| P-02  | Nesta tela, o usuário digitará o <i>email</i> e senha. |
 | P-03  | O usuário preenche os dados e aperta no botão login. |
 | P-04  | O sistema valida os campos digitados. |
 
@@ -68,7 +68,7 @@ Não se aplica
 |  ID  | Descrição | Passo do Fluxo Associado |
 |:----:|:---------:|:------------------------:|
 | RN01 | Modelo básico de e-mail sendo: exemplo@dominio. |
-| RN02 | O sistema verifica se o e-mail e a senha são inválidos ou se o e-mail já consta na base de dados. | P-04 do Fluxo básico |
+| RN02 | O sistema certifica-se que o e-mail e a senha são inválidos ou se o e-mail já consta na base de dados. | P-04 do Fluxo básico |
 
 # 6. Pós-Condições
 
