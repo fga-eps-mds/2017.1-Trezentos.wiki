@@ -24,7 +24,7 @@
 * :ballot_box_with_check: [Plano de Gerenciamento de Configuração de Software]()
 * :ballot_box_with_check: [Plano de Gerenciamento da Qualidade](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Qualidade)
   * :ballot_box_with_check: [Relatório de Métricas]()
-* :ballot_box_with_check: [Plano de Gerenciamento dos Custos]()
+* :white_check_mark: [Plano de Gerenciamento dos Custos](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-dos-Custos)
   * :ballot_box_with_check: [Registro de Custos]()
 * :ballot_box_with_check: [Plano de Melhoria de Processos]()
 
