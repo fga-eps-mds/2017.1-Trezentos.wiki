@@ -2,6 +2,7 @@
 
 * :white_check_mark: [Folha de Estilo](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Folhas-de-Estilo)
 * :white_check_mark: [Atas de Reunião](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Atas-de-Reuni%C3%A3o)
+* :white_check_mark: [Atas de Dojo]()
 * :white_check_mark: [Política de Trabalho](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Pol%C3%ADtica-de-Trabalho)
 * :ballot_box_with_check: [Rastreabilidade dos Requisitos]()
 
