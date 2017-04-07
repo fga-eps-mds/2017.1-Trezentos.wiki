@@ -43,6 +43,8 @@
 
 
 # 5. GQM
-
+<p align="justify">&emsp;&emsp; Goal Question Metric (GQM) é um paradigma primordialmente concebido por Victor Basili e Weiss com a ideia de derivar <b>métricas</b> de software a partir de perguntas e objetivos.</p>
+<p align="justify">&emsp;&emsp; Essa metodologia tem como premissa que, para ganhar uma medida prática, deve-se primeiramente compreender e especificar os objetivos dos artefatos de software sendo medidos e os objetivos do processo de medição. </p>
+<p align="justify">&emsp;&emsp; O GQM ajuda na identificação de métricas relevantes e úteis, apóia a análise e interpretação dos dados coletados e permite uma avaliação da validade das conclusões tiradas. </p>
 
 # 6. Referências
