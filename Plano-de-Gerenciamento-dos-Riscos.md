@@ -200,9 +200,9 @@
 |Impacto/Objetivos|Custo|Tempo|Escopo|Qualidade|
 |--|:--:|:--:|:--:|:--:|
 |**Insignificante**|Aumento insignificante|Aumento dentro do esperado|Diminuição insignificante|Degradação insignificante|
-|**Menor**|Aumento dentro do esperado|Aumento negociável|Áreas secundárias do escopo afetadas|Somente aplicações muito exigentes são afetadas|
+|**Baixo**|Aumento dentro do esperado|Aumento negociável|Áreas secundárias do escopo afetadas|Somente aplicações muito exigentes são afetadas|
 |**Moderado**|Aumento negociável|Trabalho lento|Áreas principais do escopo afetadas|Redução da qualidade requer aprovação do patrocinador|
-|**Maior**|Recursos com falhas ou defeitos|Produto final incompleto|Redução do escopo inaceitável para o patrocinador|Redução do escopo inaceitável para o patrocinador|
+|**Alto**|Recursos com falhas ou defeitos|Produto final incompleto|Redução do escopo inaceitável para o patrocinador|Redução do escopo inaceitável para o patrocinador|
 |**Catastrófico**|Recursos inúteis|Produto final do projeto é efetivamente inútil|Produto final do projeto é efetivamente inútil|Produto final do projeto é efetivamente inútil|
 
 # 9. Matriz de Probabilidade e Impacto
