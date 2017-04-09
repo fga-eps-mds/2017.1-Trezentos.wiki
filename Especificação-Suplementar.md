@@ -72,11 +72,11 @@ A especificação suplementar apresenta os requisitos do sistema que não foram 
 
 ## 1.1 Finalidade
 
-A finalidade do documento de especificação suplementar é listar os requisitos não-funcionais que não foram expostos de forma clara nos documentos de visão, arquitetura e na especificação de caso de uso.
+A finalidade do documento de especificação suplementar é, principalmente, listar os requisitos não-funcionais que não foram expostos de forma clara nos documentos de visão, arquitetura e na especificação de caso de uso.
 
 ## 1.2 Escopo
 
-As especificações apresentadas neste documento referem-se ao projeto Trezentos. O aplicativo visa automatizar a metodologia criada pelo professor Ricardo Fragelli da Universidade de Brasília (UnB) - Campus Gama (FGA). Por isso, o objetivo é melhorar a interação entre os alunos e facilitar a organização para o professor.
+As especificações apresentadas neste documento referem-se ao projeto Trezentos. O aplicativo visa automatizar a metodologia criada e desenvolvida pelo professor Ricardo Fragelli da Universidade de Brasília (UnB) - Campus Gama (FGA). Por isso, o objetivo é melhorar a interação entre os alunos e facilitar a organização para o professor.
 
 ## 1.3 Definições, Acrônimos e Abreviações
 
@@ -89,37 +89,37 @@ As especificações apresentadas neste documento referem-se ao projeto Trezentos
 
 ## 1.4 Referências
 
-> FUNPAR, Fundação da Universidade Federal do Paraná. Especificação Suplementar. Disponível em: <http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/req/rup_sspec.htm>. Acesso em: 24 mar. 2017.
+> FUNPAR, Fundação da Universidade Federal do Paraná. <b>Especificação Suplementar</b>. Disponível em: <http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/req/rup_sspec.htm>. Acesso em: 24 mar. 2017.
 
-> AUGUSTO, Marcelo; OLIVEIRA, Rodrigo; FREIRE, Thiago. WikiLegis: Especificação Suplementar. Disponível em: <https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki/Especificação-suplementar>. Acesso em: 24 mar. 2017.
+> AUGUSTO, Marcelo; OLIVEIRA, Rodrigo; FREIRE, Thiago. <b>WikiLegis:</b> Especificação Suplementar. Disponível em: <https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki/Especificação-suplementar>. Acesso em: 24 mar. 2017.
 
-> HENRIQUE, Bernardo; FRANÇA, Diego; ALVES, Isaque; MENDES, Mariana. Jardim Botânico Web: Especificação Suplementar. Disponível em: <https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Especificação-Suplementar>. Acesso em: 24 mar. 2017.
+> HENRIQUE, Bernardo; FRANÇA, Diego; ALVES, Isaque; MENDES, Mariana. <b>Jardim Botânico Web:</b> Especificação Suplementar. Disponível em: <https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Especificação-Suplementar>. Acesso em: 24 mar. 2017.
 
-> JEFREY, Allan; ALVES, Hugo; GABRIEL, Igor; PAULO, João; LENKE, Roger; HENRIQUE, Ronyell. Missão Nascente: Especificação Suplementar. Disponível em: <https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Especificação-Suplementar>. Acesso em: 23 mar. 2017.
+> JEFREY, Allan; ALVES, Hugo; GABRIEL, Igor; PAULO, João; LENKE, Roger; HENRIQUE, Ronyell. <b>Missão Nascente:</b> Especificação Suplementar. Disponível em: <https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Especificação-Suplementar>. Acesso em: 23 mar. 2017.
 
-> DONATO, Ruan. Bring to me: Especificação Suplementar. Disponível em: <https://github.com/filiperibeiro77/bring_to_me/wiki/Especificação-Suplementar>. Acesso em: 23 mar. 2017.
+> DONATO, Ruan. <b>Bring to me:</b> Especificação Suplementar. Disponível em: <https://github.com/filiperibeiro77/bring_to_me/wiki/Especificação-Suplementar>. Acesso em: 23 mar. 2017.
 
 ## 1.5 Visão Geral
 
-O atual documento levanta os requisitos não funcionais do sistema desenvolvido, sendo este o principal objetivo, são requisitos como a funcionalidade, usabilidade, confiabilidade, suportabilidade, dentre outros.
+O atual documento levanta os requisitos não-funcionais do sistema desenvolvido, sendo este o principal objetivo, são requisitos como a funcionalidade, usabilidade, confiabilidade, suportabilidade, dentre outros.
 
 # 2. Funcionalidade
 
 ## 2.1 Cadastrar usuário
 
-Tem como finalidade cadastrar os usuários que queiram utilizar o aplicativo, podendo fazer o cadastro direto pelo aplicativo ou via <i>Facebook</i>.
+Tem como finalidade cadastrar os usuários que desejam utilizar o aplicativo, podendo fazer o cadastro direto pela aplicação ou via <i>Facebook</i>.
 
 ## 2.2 Realizar login
 
-Sua função é realizar o login do usuário que já esteja cadastrado no aplicativo ou no Facebook.
+Sua função é realizar o <i>login</i> do usuário que já esteja cadastrado no aplicativo ou cadastrado no <i>Facebook</i>.
 
 ## 2.3 Gerenciar salas
 
-Tem como função fazer todo tipo de gerenciamento na sala, como criar; excluir; editar dados e informações; e, para o usuário Professor, organizar alunos e grupos à sua preferência.
+Tem como função fazer todo tipo de gerenciamento na sala, como criar, excluir, editar dados e informações. E, para o usuário Professor, organizar alunos e grupos à sua preferência.
 
 ## 2.4 Afiliação de alunos na turma
 
-Sua finalidade é adicionar alunos à sala por meio de uma senha fornecida.
+Sua finalidade é adicionar alunos à sala por meio de uma senha previamente fornecida pelo professor da sala.
 
 ## 2.5 Definir grupos de estudo
 
@@ -159,21 +159,21 @@ Esta funcionalidade tem como proposta disponibilizar materiais sobre a metodolog
 # 4. Confiabilidade
 
  * O aplicativo deverá prevenir erros e possibilitar suas respectivas soluções, de maneira rápida;
- * As informações fornecidas pelos usuários serão asseguradas e não poderão ser disponibilizadas em ambientes externos ao software, por meio deste;
  * Somente o usuaŕio do tipo Professor terá acesso às informações pessoais do usuário tipo Aluno, somente se este estiver na área criada pelo Professor;
- * Todos os dados estatísticos gerados pelo aplicativo será armazenado em um servidor de acesso restrito ao cliente do produto prof. Ricardo Ramos Fragelli.
+ * Todos os dados estatísticos gerados pelo aplicativo será armazenado em um servidor de acesso restrito ao cliente do produto prof. Ricardo Ramos Fragelli;
+ * As informações fornecidas pelos usuários serão asseguradas e não poderão ser disponibilizadas em ambientes externos ao software, entretanto, os dados estatísticos gerados serão enviados para o servidor do cliente prof. Ricardo Ramos Fragelli para fins de estudos e aprimoramento do método.
 
 # 5. Suportabilidade
 
- * O sistema tem suporte no sistema operacional Android versão 4.0.3 (Ice Cream Sandwich);
- * Algumas funcionalidades suporta acesso offline, como a seção de informações sobre o método;
+ * O sistema tem suporte no sistema operacional Android versão 4.0.3 (<i>Ice Cream Sandwich</i>);
+ * Algumas funcionalidades suporta acesso <i>offline</i>, como a seção de informações sobre o método;
  * Para a manutenção do aplicativo, haverá uma folha de estilo padronizando a codificação;
 
 # 6. Restrições de Design
 
-O software será desenvolvido exclusivamente para o sistema operacional Android versão API 15 e superiores, tendo como linguagem de programação Java JDK 8, voltada para a criação de aplicações similares a proposta. 
+O <i>software</i> será desenvolvido exclusivamente para o sistema operacional Android versão API 15 e superiores, tendo como linguagem de programação Java JDK 8, voltada para a criação de aplicações similares a proposta. 
 Sua elaboração deve ser feita em IDEs com ferramentas específicas para a geração de aplicativos Android, tais como Eclipse e Android Studio.
-A arquitetura restrita para essa aplicação foi a MVC (<i>Model - View - Controller</i>) com o emprego do padrão <i>Data Access Object (DAO) de persistência de dados e o banco de dados MongoDB.
+A arquitetura restrita para essa aplicação foi a MVC (<i>Model - View - Controller</i>) com o emprego do padrão <i>Data Access Object</i> (DAO) de persistência de dados e o banco de dados MongoDB.
 
 # 7. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
 
