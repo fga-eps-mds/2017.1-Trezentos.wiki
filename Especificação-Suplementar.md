@@ -2,6 +2,7 @@
 
 |    Data    | Versão |                                         Modificação                                        |                Autor                |
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:-----------------------------------:|
+| 22/03/2017 |   1.0  | Criação e elaboração do documento de especificação suplementar                        | Ana Carolina Carvalho e Bruna Pinos|
 | 05/04/2017 |   1.0  | Alteração no formato textual e inclusão de informações no tópico 1.3                                   | Bruna Pinos e Guilherme Lacerda |
 ***
 
