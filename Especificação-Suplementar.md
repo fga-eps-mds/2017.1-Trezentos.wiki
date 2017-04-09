@@ -175,17 +175,17 @@ O <i>software</i> será desenvolvido exclusivamente para o sistema operacional A
 Sua elaboração deve ser feita em IDEs com ferramentas específicas para a geração de aplicativos Android, tais como Eclipse e Android Studio.
 A arquitetura restrita para essa aplicação foi a MVC (<i>Model - View - Controller</i>) com o emprego do padrão <i>Data Access Object</i> (DAO) de persistência de dados e o banco de dados MongoDB.
 
-# 7. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
+# 7. Requisitos de Sistema de Ajuda e de Documentação de Usuário <i>On-line</i>
 
-O software contará com um tutorial com o intuito de ajudar o usuário na utilização correta do aplicativo, sendo apresentadas imagens ou vídeos para facilitar sua experiência.
+O <i>software</i> contará com um tutorial com o intuito de ajudar o usuário na utilização correta do aplicativo, sendo apresentadas imagens ou vídeos para facilitar sua experiência.
 
 # 8. Interfaces
 
 ## 8.1 Interfaces de Usuário
 
- * Interface de Login : Caso o usuário já tenha se cadastrado no aplicativo, essa tela o permite acessar as demais aplicações disponibilizadas na plataforma, via seu login. Caso contrário, terá a opção de se cadastrar no aplicativo, ou via Facebook;
+ * Interface de <i>Login</i> : Caso o usuário já tenha se cadastrado no aplicativo, essa tela o permite acessar as demais aplicações disponibilizadas na plataforma, via seu <i>login</i>. Caso contrário, terá a opção de se cadastrar no aplicativo, ou via <i>Facebook</i>;
  * Interface de Cadastramento : Permite o cadastro de um novo usuário;
- * Interface de Recuperação de Senha : Permite ao usuário já cadastrado mandar um email requerendo uma nova senha; 
+ * Interface de Recuperação de Senha : Permite ao usuário já cadastrado mandar um <i>email</i> requerendo uma nova senha; 
  * Interface de materiais sobre os Trezentos : Disponibilizará documentos, vídeos, palestras sobre o método dos Trezentos;
  * Tela Inicial : Visualização dos grupos em que o usuário está participando, como professor, monitor ou aluno.
 
@@ -194,12 +194,12 @@ O software contará com um tutorial com o intuito de ajudar o usuário na utiliz
 
  * <i>Smartphone</i>.
 
-## 8.3 Interfaces de Software
+## 8.3 Interfaces de <i>Software</i>
 
- * Facebook;
+ * <i>Facebook</i>;
  * Servidor Fragelli.
 
 ## 8.4 Interfaces de Comunicação
 
- * Wi-Fi;
+ * <i>Wi-Fi;</i>
  * Rede móvel.
