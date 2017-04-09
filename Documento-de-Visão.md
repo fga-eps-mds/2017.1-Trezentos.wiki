@@ -111,28 +111,28 @@ O documento de visão define o escopo de alto nível e o propósito do programa 
 ## 1.3 Definições, Acrônimos e Abreviações
 
 * UnB - Universidade de Brasília
-* MDS - Métodos de Desenvolvimento de Software
+* MDS - Métodos de Desenvolvimento de <i>Software</i>
 * GPP - Gestão de Portfólios e Projetos
 * MVC - <i>Model View Controller</i>
-* DAO - Data Access Object: padrão de persistência de dados 
-* MongoDB - Banco de dados baseado em NoSQL
+* DAO - <i>Data Access Object:</i> padrão de persistência de dados 
+* MongoDB - Banco de dados baseado em <i>NoSQL</i>
 
 ## 1.4 Referências
-><i>IBM Knowledge Center</i> - Documento de Visão: A estrutura de tópicos do documento de visão. Disponível em: <a href="https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.htm" target="_blank">https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.htm</a>. Acesso em: .17 mar. 2017;
+><i>IBM Knowledge Center</i> - <b>Documento de Visão:</b> A estrutura de tópicos do documento de visão. Disponível em: <a href="https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.htm" target="_blank">https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.htm</a>. Acesso em: .17 mar. 2017;
 
->FREIRE, Thiago; OLIVEIRA, Rodrigo; MORENO, Augusto; NASCIMENTO, Josué; AUGUSTO, Marcelo. Projeto WikiLegis: Documento de Visão. Disponível em: <a href="https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki" target="_blank">https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki</a>. Acesso em 15 mar. 2017;
+>FREIRE, Thiago; OLIVEIRA, Rodrigo; MORENO, Augusto; NASCIMENTO, Josué; AUGUSTO, Marcelo. <b>Projeto WikiLegis:</b> Documento de Visão. Disponível em: <a href="https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki" target="_blank">https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki</a>. Acesso em 15 mar. 2017;
 
->JEFREY, Allan; ALVES, Hugo; GABRIEL, Igor; PAULO, João; LENKE, Roger; HENRIQUE, Ronyell. Missão Nascente: Documento de Visão. Disponível em: <a href="https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Documento-de-Vis%C3%A3o" target="_blank">https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Documento-de-Vis%C3%A3o</a>. Acesso em: 15 mar. 2017;
+>JEFREY, Allan; ALVES, Hugo; GABRIEL, Igor; PAULO, João; LENKE, Roger; HENRIQUE, Ronyell. <b>Missão Nascente:</b> Documento de Visão. Disponível em: <a href="https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Documento-de-Vis%C3%A3o" target="_blank">https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Documento-de-Vis%C3%A3o</a>. Acesso em: 15 mar. 2017;
 
-><i>ACADEMY, Khan</i>. Khan Academy: Sobre. Disponível em: <a href="https://pt.khanacademy.org/about" target="_blank">https://pt.khanacademy.org/about</a>. Acesso em: 18 mar. 2017;
+><i>ACADEMY, Khan</i>. <b>Khan Academy:</b> Sobre. Disponível em: <a href="https://pt.khanacademy.org/about" target="_blank">https://pt.khanacademy.org/about</a>. Acesso em: 18 mar. 2017;
 
->INFO, Mob7. Clube de Estudos. Disponível em: <a href="https://play.google.com/store/apps/details?id=br.com.mob7.inssquiz" target="_blank">https://play.google.com/store/apps/details?id=br.com.mob7.inssquiz</a>. Acesso em 18 mar. 2017;
+>INFO, Mob7. <b>Clube de Estudos</b>. Disponível em: <a href="https://play.google.com/store/apps/details?id=br.com.mob7.inssquiz" target="_blank">https://play.google.com/store/apps/details?id=br.com.mob7.inssquiz</a>. Acesso em 18 mar. 2017;
 
 
 
 ## 1.5 Visão Geral do documento
 
-<p align="justify"> &emsp;&emsp;Neste documento de visão estão descritos os detalhes do planejamento e construção do software proposto. O documento apresentará os motivos que levaram o desenvolvimento do aplicativo que dará apoio ao projeto Trezentos, apresentando a problemática, bem como quem está envolvido, desenvolvedores e usuários, e as funções do produto.</p>
+<p align="justify"> &emsp;&emsp;Neste documento de visão estão descritos os detalhes do planejamento e construção do <i>software</i> proposto. O documento apresentará os motivos que levaram o desenvolvimento do aplicativo que dará apoio ao projeto Trezentos, apresentando a problemática, bem como quem está envolvido, desenvolvedores e usuários, e as funções do produto.</p>
 
 
 # 2. Posicionamento
@@ -188,7 +188,7 @@ O documento de visão define o escopo de alto nível e o propósito do programa 
   </tr>
   <tr>
     <td class="tg-s6z2">Nosso produto</td>
-    <td class="tg-031e">Tem como objetivos conectar os alunos e aplicar o método Trezentos por meio do controle o professores e monitores                                                                                 </td>
+    <td class="tg-031e">Tem como objetivos conectar os alunos e aplicar o método Trezentos por meio do controle de professores e monitores                                                                                 </td>
   </tr>
 
 </table>
@@ -207,11 +207,11 @@ O documento de visão define o escopo de alto nível e o propósito do programa 
 
 | Nome 	| Descrição 	| Responsabilidades 	|
 |-------------------------------------------------------	|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|------------------------------------------------------------------------------------------------------------------------------------------------	|
-| Equipe de Desenvolvimento de Software 	| Estudantes da disciplina de Desenvolvimento de Software da ministrada na Universidade do Gama (FGA - UnB). 	| Desenvolvimento e testes do Software descrito no documento. 	|
-| Equipe de Gestão de Portfólios e Projetos de Software 	| Estudantes da disciplina de Gestão de Portfólios e Projetos de Software ministrada na Universidade do Gama (FGA - UnB). 	| Gerenciamento da equipe de desenvolvimento do software, identificando problemas e indicando possíveis soluções Além de desenvolver o Software. 	|
-| Cliente 	| Professor da UnB, criador do método dos Trezentos e idealizador do aplicativo descrito no documento. 	| Esclarecer as aplicações do software.  	|
-| Patrocinador 	| Professora na Universidade de Brasília, no campus Faculdade Gama (FGA - UnB), atual professora das disciplinas Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software. 	| Orientar as equipe de desenvolvimento e gestão em eventuais dúvidas. 	|
-| <i>Coach</i>  | Estudante e monitor que auxilia os estudantes da disciplina de Métodos de Desenvolvimento de Software ministrada na Universidade do Gama (FGA - UnB). 	| Ajudar ambas equipes de gerência e desenvolvimento com dicas e tirar eventuais dúvidas técnicas. 	|
+| Equipe de Desenvolvimento de <i>Software</i> 	| Estudantes da disciplina de Método de Desenvolvimento de <i>Software</i> da ministrada na Universidade do Gama (FGA - UnB). 	| Desenvolvimento e testes do <i>Software</i> descrito no documento. 	|
+| Equipe de Gestão de Portfólios e Projetos de <i>Software</i> 	| Estudantes da disciplina de Gestão de Portfólios e Projetos de <i>Software</i> ministrada na Universidade do Gama (FGA - UnB). 	| Gerenciamento da equipe de desenvolvimento do <i>software</i>, identificando problemas e indicando possíveis soluções Além de desenvolver o <i>Software</i>. 	|
+| Cliente 	| Professor da UnB, criador do método dos Trezentos e idealizador do aplicativo descrito no documento. 	| Esclarecer as aplicações do <i>software</i>.  	|
+| Patrocinador 	| Professora na Universidade de Brasília, no campus Faculdade Gama (FGA - UnB), atual professora das disciplinas Métodos de Desenvolvimento de <i>Software</i> e Gestão de Portfólios e Projetos de <i>Software</i>. 	| Orientar as equipe de desenvolvimento e gestão em eventuais dúvidas. 	|
+| <i>Coach</i>  | Estudante e monitor que auxilia os estudantes da disciplina de Métodos de Desenvolvimento de <i>Software</i> ministrada na Universidade do Gama (FGA - UnB). 	| Ajudar ambas equipes de gerência e desenvolvimento com dicas e tirar eventuais dúvidas técnicas. 	|
 
 ## 3.3 Resumo dos Usuários
 
