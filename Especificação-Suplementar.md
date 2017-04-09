@@ -7,7 +7,7 @@
 
 # Sumário
 
-[1 Introdução](#1-introdução)
+[1. Introdução](#1-introdução)
 
  >[1.1 Finalidade](#11-finalidade)
  
@@ -19,7 +19,7 @@
  
  >[1.5 Visão Geral](#15-visão-geral)
  
-[2 Funcionalidade](#funcionalidade)
+[2. Funcionalidade](#funcionalidade)
 
  >[2.1 Cadastrar usuário](#21-cadastrar-usuário)
 
@@ -43,15 +43,15 @@
 
  >[2.11 Disponibilizar material](#211-disponibilizar-material)
 
-[3 Usabilidade](#3-usabilidade)
+[3. Usabilidade](#3-usabilidade)
 
-[4 Confiabilidade](#4-confiabilidade)
+[4. Confiabilidade](#4-confiabilidade)
 
-[5 Suportabilidade](#5-suportabilidade)
+[5. Suportabilidade](#5-suportabilidade)
 
-[6 Restrições de Design](#6-restrições-de-design)
+[6. Restrições de Design](#6-restrições-de-design)
 
-[7 Requisitos de Sistema de Ajuda e de Documentação de Usuário on-line](#7-requisitos-de-sistema-de-ajuda-e-de-documentação-de-usuário-on-line)
+[7. Requisitos de Sistema de Ajuda e de Documentação de Usuário on-line](#7-requisitos-de-sistema-de-ajuda-e-de-documentação-de-usuário-on-line)
 
 [8 Interfaces](#8-interfaces)
 
@@ -65,7 +65,7 @@
 
 ***
 
-# 1 Introdução
+# 1. Introdução
 
 A especificação suplementar apresenta os requisitos do sistema que não foram previamente apresentados no caso de uso. 
 
@@ -102,7 +102,7 @@ As especificações apresentadas neste documento referem-se ao projeto Trezentos
 
 O atual documento levanta os requisitos não funcionais do sistema desenvolvido, sendo este o principal objetivo, são requisitos como a funcionalidade, usabilidade, confiabilidade, suportabilidade, dentre outros.
 
-# 2 Funcionalidade
+# 2. Funcionalidade
 
 ## 2.1 Cadastrar usuário
 
@@ -148,37 +148,37 @@ Tem como função mostrar as notas finais atualizadas de todos os alunos.
 
 Esta funcionalidade tem como proposta disponibilizar materiais sobre a metodologia Trezentos. 
 
-# 3 Usabilidade
+# 3. Usabilidade
 
  * Para o uso da aplicação, o usuário não necessita de treinamento prévio;
  * Sua utilização deve ser autoexplicativa e de fácil entendimento;
  * Mensagem de erro e sua solução, no caso de acesso ao aplicativo de maneira errônea, deverão aparecer;
  * A linguagem utilizada pelo aplicativo deverá ser acessível ao usuário.
 
-# 4 Confiabilidade
+# 4. Confiabilidade
 
  * O aplicativo deverá prevenir erros e possibilitar suas respectivas soluções, de maneira rápida;
  * As informações fornecidas pelos usuários serão asseguradas e não poderão ser disponibilizadas em ambientes externos ao software, por meio deste;
  * Somente o usuaŕio do tipo Professor terá acesso às informações pessoais do usuário tipo Aluno, somente se este estiver na área criada pelo Professor;
  * Todos os dados estatísticos gerados pelo aplicativo será armazenado em um servidor de acesso restrito ao cliente do produto prof. Ricardo Ramos Fragelli.
 
-# 5 Suportabilidade
+# 5. Suportabilidade
 
  * O sistema tem suporte no sistema operacional Android versão 4.0.3 (Ice Cream Sandwich);
  * Algumas funcionalidades suporta acesso offline, como a seção de informações sobre o método;
  * Para a manutenção do aplicativo, haverá uma folha de estilo padronizando a codificação;
 
-# 6 Restrições de Design
+# 6. Restrições de Design
 
 O software será desenvolvido exclusivamente para o sistema operacional Android versão API 15 e superiores, tendo como linguagem de programação Java JDK 8, voltada para a criação de aplicações similares a proposta. 
 Sua elaboração deve ser feita em IDEs com ferramentas específicas para a geração de aplicativos Android, tais como Eclipse e Android Studio.
 A arquitetura restrita para essa aplicação foi a MVC (<i>Model - View - Controller</i>) com o emprego do padrão <i>Data Access Object (DAO) de persistência de dados e o banco de dados MongoDB.
 
-# 7 Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
+# 7. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
 
 O software contará com um tutorial com o intuito de ajudar o usuário na utilização correta do aplicativo, sendo apresentadas imagens ou vídeos para facilitar sua experiência.
 
-# 8 Interfaces
+# 8. Interfaces
 
 ## 8.1 Interfaces de Usuário
 
