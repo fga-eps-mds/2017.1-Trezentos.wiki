@@ -224,7 +224,7 @@ O documento de visão define o escopo de alto nível e o propósito do programa 
 
 ## 3.4 Principais Necessidades dos Usuários e dos Envolvidos
 
-<p align="justify"> &emsp;&emsp;Os usuários utilizarão a aplicação em seu celular com o sistema operacional <i>Android API 15</i> ou superior durante o período da matéria ministrada ou enquanto necessitarem das informações contidas no software.</p>
+<p align="justify"> &emsp;&emsp;Os usuários utilizarão a aplicação em seu celular com o sistema operacional <i>Android API 15</i> ou superior durante o período da matéria ministrada ou enquanto necessitarem das informações contidas no <i>software</i>.</p>
 
 ## 3.5 Perfis dos Envolvidos
 
@@ -241,7 +241,7 @@ O documento de visão define o escopo de alto nível e o propósito do programa 
   </tr>
   <tr>
     <td class="tg-s6z2">Tipo</td>
-    <td class="tg-031e">Estudantes da matéria Gestão de Portfólios e Projetos de Software ministrada na Universidade do Gama (FGA - UnB).</td>
+    <td class="tg-031e">Estudantes da matéria Gestão de Portfólios e Projetos de <i>Software</i> ministrada na Universidade do Gama (FGA - UnB).</td>
   </tr>
   <tr>
     <td class="tg-s6z2">Responsabilidades</td>
@@ -249,7 +249,7 @@ O documento de visão define o escopo de alto nível e o propósito do programa 
   </tr>
   <tr>
     <td class="tg-s6z2">Critérios de Sucesso</td>
-    <td class="tg-031e">Manter os prazos estabelecidos sem atraso, e gerenciar a qualidade do software em desenvolvimento, finalizando o projeto no tempo estipulado.</td>
+    <td class="tg-031e">Manter os prazos estabelecidos sem atraso, e gerenciar a qualidade do <i>software</i> em desenvolvimento, finalizando o projeto no tempo estipulado.</td>
   </tr>
   <tr>
     <td class="tg-s6z2">Envolvimento</td>
@@ -270,15 +270,15 @@ O documento de visão define o escopo de alto nível e o propósito do programa 
   </tr>
   <tr>
     <td class="tg-s6z2">Descriçao</td>
-    <td class="tg-031e">Desenvolvimento do Software.</td>
+    <td class="tg-031e">Desenvolvimento do <i>Software</i>.</td>
   </tr>
   <tr>
     <td class="tg-s6z2">Tipo</td>
-    <td class="tg-031e">Estudantes da Universidade de Brasília, da disciplina de Métodos de Desenvolvimento de Software.</td>
+    <td class="tg-031e">Estudantes da Universidade de Brasília, da disciplina de Métodos de Desenvolvimento de <i>Software</i>.</td>
   </tr>
   <tr>
     <td class="tg-s6z2">Responsabilidades</td>
-    <td class="tg-031e">Desenvolver, testar e implantar o software.</td>
+    <td class="tg-031e">Desenvolver, testar e implantar o <i>software</i>.</td>
   </tr>
   <tr>
     <td class="tg-s6z2">Critérios de Sucesso</td>
@@ -290,7 +290,7 @@ O documento de visão define o escopo de alto nível e o propósito do programa 
   </tr>
   <tr>
     <td class="tg-baqh">Problemas/Comentários</td>
-    <td class="tg-yw4l">Desenvolver o software no tempo estabelecido pela equipe de gerenciamento. Inexperiência da equipe com a linguagem de programação utilizada para desenvolver o software.</td>
+    <td class="tg-yw4l">Desenvolver o <i>software</i> no tempo estabelecido pela equipe de gerenciamento. Inexperiência da equipe com a linguagem de programação utilizada para desenvolver o <i>software</i>.</td>
   </tr>
 </table>
 
@@ -302,7 +302,7 @@ O documento de visão define o escopo de alto nível e o propósito do programa 
     <td class="tg-031e">Professor Ricardo Ramos Fragelli.</td>
   </tr>
   <tr>
-    <td class="tg-s6z2">Descriçao</td>
+    <td class="tg-s6z2">Descrição</td>
     <td class="tg-031e">Professor na Universidade de Brasília, no campus Faculdade Gama (FGA - UnB) e criador da metodologia dos Trezentos.</td>
   </tr>
   <tr>
@@ -336,7 +336,7 @@ O documento de visão define o escopo de alto nível e o propósito do programa 
   </tr>
   <tr>
     <td class="tg-s6z2">Descriçao</td>
-    <td class="tg-031e">Professora na Universidade de Brasília, no campus Faculdade Gama (FGA - UnB), atual professora das disciplinas Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software.</td>
+    <td class="tg-031e">Professora na Universidade de Brasília, no campus Faculdade Gama (FGA - UnB), atual professora das disciplinas Métodos de Desenvolvimento de <i>Software</i> e Gestão de Portfólios e Projetos de <i>Software</i>.</td>
   </tr>
   <tr>
     <td class="tg-s6z2">Tipo</td>
@@ -367,7 +367,7 @@ O documento de visão define o escopo de alto nível e o propósito do programa 
   </tr>
   <tr>
     <td class="tg-s6z2">Descriçao</td>
-    <td class="tg-031e">Aluno da Universidade de Brasília, no campus Faculdade Gama (FGA - UnB), atual monitor da matéria de Métodos de Desenvolvimento de Software.</td>
+    <td class="tg-031e">Aluno da Universidade de Brasília, no campus Faculdade Gama (FGA - UnB), atual monitor da matéria de Métodos de Desenvolvimento de <i>Software</i>.</td>
   </tr>
   <tr>
     <td class="tg-s6z2">Tipo</td>
@@ -406,7 +406,7 @@ O documento de visão define o escopo de alto nível e o propósito do programa 
   </tr>
   <tr>
     <td class="tg-s6z2">Tipo</td>
-    <td class="tg-031e">Usuários que auxiliam no desempenho de outros alunos. Que têm interesse em melhorar seu rendimento na matéria.</td>
+    <td class="tg-031e">Usuários que auxiliam no desempenho de outros alunos. Que tem interesse em melhorar seu rendimento na matéria.</td>
   </tr>
   <tr>
     <td class="tg-s6z2">Responsabilidades</td>
@@ -422,7 +422,7 @@ O documento de visão define o escopo de alto nível e o propósito do programa 
   </tr>
   <tr>
     <td class="tg-baqh">Problemas/Comentários</td>
-    <td class="tg-yw4l">Não possuir um <i>smartphone</i> com sistema operacional <i>Android</i>. Não ter conexão com a internet.</td>
+    <td class="tg-yw4l">Não possuir um <i>smartphone</i> com sistema operacional Android. Não ter conexão com a internet.</td>
   </tr>
 </table>
 
@@ -504,7 +504,7 @@ O documento de visão define o escopo de alto nível e o propósito do programa 
 
 ### 3.8.1 Khan Academy
 
-<p align="justify"> &emsp;&emsp;A aplicação web <i>Khan Academy</i> possui cerca de 150.000 exercícios em diversas áreas do conhecimento, desde do Jardim de Infância à matérias avançadas como Cálculo 1.  A possibilidade de um tutor criar uma sala, adicionar alunos e acompanhar seu rendimento é o que se assemelha ao software proposto, Trezentos, mas este foca na agilidade do uso do método Trezentos criado pelo professor Ricardo Ramos Fragelli.</p>
+<p align="justify"> &emsp;&emsp;A aplicação web <i>Khan Academy</i> possui cerca de 150.000 exercícios em diversas áreas do conhecimento, desde do Jardim de Infância à matérias avançadas como Cálculo 1.  A possibilidade de um tutor criar uma sala, adicionar alunos e acompanhar seu rendimento é o que se assemelha ao <i>software</i> proposto, Trezentos, mas este foca na agilidade do uso do método Trezentos criado pelo professor Ricardo Ramos Fragelli.</p>
 
 ### 3.8.2 Clube de Estudos
 
@@ -561,19 +561,19 @@ A aplicação Trezentos oferece as seguintes funcionalidades:
 
 ## 8.1 Requisitos de Implementação
 
-<p align="justify"> &emsp;&emsp;Para a implementação do projeto em plataforma <i>Android</i> com a linguagem <i>Java</i>, será utilizado o modelo arquitetural <i>Model-View-Controller</i> (MVC), empregando o padrão <i>Data Access Object</i> (DAO) de persistência de dados e o banco de dados <i>MongoDB</i>.</p>
+<p align="justify"> &emsp;&emsp;Para a implementação do projeto em plataforma Android com a linguagem Java, será utilizado o modelo arquitetural <i>Model-View-Controller</i> (MVC), empregando o padrão <i>Data Access Object</i> (DAO) de persistência de dados e o banco de dados <i>MongoDB</i>.</p>
 
 ## 8.2 Requisitos de Sistema 
 
-<p align="justify"> &emsp;&emsp;Esta aplicação deverá ser acessada através de um dispositivo mobile em que o sistema operacional é o <i>Android API 15</i> ou versões superiores.</p>
+<p align="justify"> &emsp;&emsp;Esta aplicação deverá ser acessada através de um dispositivo <i>mobile</i> em que o sistema operacional é o <i>Android API 15</i> ou versões superiores.</p>
 
 ## 8.3 Requisitos de Design
 
-<p align="justify"> &emsp;&emsp;A composição deste software será feita de maneira a tornar sua utilização autoexplicativa e fácil, para acesso em tempo real, ou seja, atendendo todas as especificações de boas práticas referentes à experiência de usuário.</p>
+<p align="justify"> &emsp;&emsp;A composição deste <i>software</i> será feita de maneira a tornar sua utilização autoexplicativa e fácil, para acesso em tempo real, ou seja, atendendo todas as especificações de boas práticas referentes à experiência de usuário.</p>
 
 ## 8.4 Requisitos de Portabilidade
 
-<p align="justify"> &emsp;&emsp;O sistema será, exclusivamente, para celulares com a plataforma <i>Android API 15</i> ou superiores, sendo disponibilizado na loja online Google Play.</p>
+<p align="justify"> &emsp;&emsp;O sistema será, exclusivamente, para celulares com a plataforma <i>Android API 15</i> ou superiores, sendo disponibilizado na loja online <i>Google Play</i>.</p>
 
 ## 8.5 Requisitos de Confiança
 
