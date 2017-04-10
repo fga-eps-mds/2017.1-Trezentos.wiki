@@ -42,45 +42,9 @@
 # 4. Ferramentas
 
 
-# 5. GQM
+# 5. PSM
 
-<p align="justify">&emsp;&emsp; Goal Question Metric (GQM) é um paradigma primordialmente concebido por Victor Basili e Weiss com a ideia de derivar <b>métricas</b> de software a partir de perguntas e objetivos.</p>
-<p align="justify">&emsp;&emsp; Essa metodologia tem como premissa que, para ganhar uma medida prática, deve-se primeiramente compreender e especificar os objetivos dos artefatos de software sendo medidos e os objetivos do processo de medição. </p>
-<p align="justify">&emsp;&emsp; O GQM ajuda na identificação de métricas relevantes e úteis, apóia a análise e interpretação dos dados coletados e permite uma avaliação da validade das conclusões tiradas. </p>
 
-## O.1 Qualidade do Processo
-
-| <b>Analisar</b>               | <b>Com o propósito de</b> | <b>Com respeito a</b>        | <b>Sobre o ponto de vista</b>      | <b>Contexto</b> |
-|------------------------|--------------------|-----------------------|-----------------------------|----------|
-| O processo/metodologia | Melhorar           | Qualidade do processo | Da patrocinadora do projeto |          |
-
-|   <b>Foco da Qualidade</b>   |        <b>Fatores de Variação</b>       |
-|:---------------------:|:--------------------------------:|
-| <b>Q1.</b> texto <b>Q2.</b> texto | <b>Padrão de Projeto:</b> texto <b>Configuração:</b> texto                                 |
-| <b>Hipóteses de Baseline</b> | <b>Impacto na Hipótese de Baselines</b> |
-| <b>Q1.</b> texto <b>Q2.</b> texto | <b>Padrão de Projeto:</b> texto <b>Configuração:</b> texto
-
-<b>(G) Objetivo</b>
-
-<b>(Q) Questões</b>
-
-| <b>ID</b> | <b>Questão</b> |
-|:--:|:-------:|
-|    |         |
-|    |         |
-|    |         |
-
-<b>(M) Métricas</b>
-
-ex: O1Q1M1
-
-| <b>Objetivo da Medição</b> |   |
-|---------------------|---|
-| <b>Fórmula</b>             |   |
-| <b>Escala da Medição</b>   |   |
-| <b>Coleta</b>              |   |
-| <b>Análise</b>             |   |
-| <b>Meta</b>                |   |
 
 
 
