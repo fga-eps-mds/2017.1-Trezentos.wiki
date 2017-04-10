@@ -92,7 +92,7 @@
 
 # 1. Introdução
 
-O documento de visão define o escopo de alto nível e o propósito do programa a ser desenvolvido. Este visa estabelecer as expectativas e reduzir os riscos do produto protegendo o cliente e os desenvolvedores do projeto.
+<p align="justify"> &emsp;&emsp;O documento de visão define o escopo de alto nível e o propósito do programa a ser desenvolvido. Este visa estabelecer as expectativas e reduzir os riscos do produto protegendo o cliente e os desenvolvedores do projeto.</p>
 
 ## 1.1 Finalidade
 
