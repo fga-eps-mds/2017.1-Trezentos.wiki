@@ -69,15 +69,15 @@
 
 # 1. Introdução
 
-A especificação suplementar apresenta os requisitos do sistema que não foram previamente apresentados no caso de uso. 
+<p align="justify"> &emsp;&emsp;A especificação suplementar apresenta os requisitos do sistema que não foram previamente apresentados no caso de uso. </p>
 
 ## 1.1 Finalidade
 
-A finalidade do documento de especificação suplementar é, principalmente, listar os requisitos não-funcionais que não foram expostos de forma clara nos documentos de visão, arquitetura e na especificação de caso de uso.
+<p align="justify"> &emsp;&emsp;A finalidade do documento de especificação suplementar é, principalmente, listar os requisitos não-funcionais que não foram expostos de forma clara nos documentos de visão, arquitetura e na especificação de caso de uso.</p>
 
 ## 1.2 Escopo
 
-As especificações apresentadas neste documento referem-se ao projeto Trezentos. O aplicativo visa automatizar a metodologia criada e desenvolvida pelo professor Ricardo Fragelli da Universidade de Brasília (UnB) - Campus Gama (FGA). Por isso, o objetivo é melhorar a interação entre os alunos e facilitar a organização para o professor.
+<p align="justify"> &emsp;&emsp;As especificações apresentadas neste documento referem-se ao projeto Trezentos. O aplicativo visa automatizar a metodologia criada e desenvolvida pelo professor Ricardo Fragelli da Universidade de Brasília (UnB) - Campus Gama (FGA). Por isso, o objetivo é melhorar a interação entre os alunos e facilitar a organização para o professor.</p>
 
 ## 1.3 Definições, Acrônimos e Abreviações
 
@@ -102,53 +102,53 @@ As especificações apresentadas neste documento referem-se ao projeto Trezentos
 
 ## 1.5 Visão Geral
 
-O atual documento levanta os requisitos não-funcionais do sistema desenvolvido, sendo este o principal objetivo, são requisitos como a funcionalidade, usabilidade, confiabilidade, suportabilidade, dentre outros.
+<p align="justify"> &emsp;&emsp;O atual documento levanta os requisitos não-funcionais do sistema desenvolvido, sendo este o principal objetivo, são requisitos como a funcionalidade, usabilidade, confiabilidade, suportabilidade, dentre outros.</p>
 
 # 2. Funcionalidade
 
 ## 2.1 Cadastrar usuário
 
-Tem como finalidade cadastrar os usuários que desejam utilizar o aplicativo, podendo fazer o cadastro direto pela aplicação ou via <i>Facebook</i>.
+<p align="justify"> &emsp;&emsp;Tem como finalidade cadastrar os usuários que desejam utilizar o aplicativo, podendo fazer o cadastro direto pela aplicação ou via <i>Facebook</i>.</p>
 
 ## 2.2 Realizar login
 
-Sua função é realizar o <i>login</i> do usuário que já esteja cadastrado no aplicativo ou cadastrado no <i>Facebook</i>.
+<p align="justify"> &emsp;&emsp;Sua função é realizar o <i>login</i> do usuário que já esteja cadastrado no aplicativo ou cadastrado no <i>Facebook</i>.</p>
 
 ## 2.3 Gerenciar salas
 
-Tem como função fazer todo tipo de gerenciamento na sala, como criar, excluir, editar dados e informações. E, para o usuário Professor, organizar alunos e grupos à sua preferência.
+<p align="justify"> &emsp;&emsp;Tem como função fazer todo tipo de gerenciamento na sala, como criar, excluir, editar dados e informações. E, para o usuário Professor, organizar alunos e grupos à sua preferência.</p>
 
 ## 2.4 Afiliação de alunos na turma
 
-Sua finalidade é adicionar alunos à sala por meio de uma senha previamente fornecida pelo professor da sala.
+<p align="justify"> &emsp;&emsp;Sua finalidade é adicionar alunos à sala por meio de uma senha previamente fornecida pelo professor da sala.</p>
 
 ## 2.5 Definir grupos de estudo
 
-A partir de uma lista dos alunos integrantes à sala, esta funcionalidade definirá os grupos de estudo a partir das notas de todos os alunos.
+<p align="justify"> &emsp;&emsp;A partir de uma lista dos alunos integrantes à sala, esta funcionalidade definirá os grupos de estudo a partir das notas de todos os alunos.</p>
 
 ## 2.6 Definir valores dos acréscimos
 
-Será feito a definição do valor mínimo e valor máximo do acréscimo que será dado ao estudante que auxiliou os que tiveram um desempenho pior que a nota de corte estipulada. 
+<p align="justify"> &emsp;&emsp;Será feito a definição do valor mínimo e valor máximo do acréscimo que será dado ao estudante que auxiliou os que tiveram um desempenho pior que a nota de corte estipulada. <
 
 ## 2.7 Atualização de nota dos ajudados
 
-Tem como funçao atualizar a nota dos ajudados a partir do rendimento da prova repositiva dada pelo professor.
+<p align="justify"> &emsp;&emsp;Tem como funçao atualizar a nota dos ajudados a partir do rendimento da prova repositiva dada pelo professor.</p>
 
 ## 2.8 Avaliação da ajuda
 
-Esta avaliação funciona como uma espécie de julgamento, fazendo com que o usuário avalie o nível de auxílio que ele deu ou teve em relação a outro aluno, fazendo com que a avaliação seja restringida apenas ao grupo que o usuário pertencen.
+<p align="justify"> &emsp;&emsp;Esta avaliação funciona como uma espécie de julgamento, fazendo com que o usuário avalie o nível de auxílio que ele deu ou teve em relação a outro aluno, fazendo com que a avaliação seja restringida apenas ao grupo que o usuário pertencen.</p>
 
 ## 2.9 Atualização dos estudantes
 
-Esta funcionalidade visa atualizar as notas de todos os estudantes dos grupos, incluindo o acréscimo da avaliação dos estudantes e a nota atualizada da nova prova.
+<p align="justify"> &emsp;&emsp;Esta funcionalidade visa atualizar as notas de todos os estudantes dos grupos, incluindo o acréscimo da avaliação dos estudantes e a nota atualizada da nova prova.</p>
 
 ## 2.10 Mostrar resultados da turma
 
-Tem como função mostrar as notas finais atualizadas de todos os alunos.
+<p align="justify"> &emsp;&emsp;Tem como função mostrar as notas finais atualizadas de todos os alunos.</p>
 
 ## 2.11 Disponibilizar material 
 
-Esta funcionalidade tem como proposta disponibilizar materiais sobre a metodologia Trezentos. 
+<p align="justify"> &emsp;&emsp;Esta funcionalidade tem como proposta disponibilizar materiais sobre a metodologia Trezentos.</p>
 
 # 3. Usabilidade
 
@@ -172,13 +172,13 @@ Esta funcionalidade tem como proposta disponibilizar materiais sobre a metodolog
 
 # 6. Restrições de Design
 
-O <i>software</i> será desenvolvido exclusivamente para o sistema operacional Android versão API 15 e superiores, tendo como linguagem de programação Java JDK 8, voltada para a criação de aplicações similares a proposta. 
-Sua elaboração deve ser feita em IDEs com ferramentas específicas para a geração de aplicativos Android, tais como Eclipse e Android Studio.
-A arquitetura restrita para essa aplicação foi a MVC (<i>Model - View - Controller</i>) com o emprego do padrão <i>Data Access Object</i> (DAO) de persistência de dados e o banco de dados MongoDB.
+<p align="justify"> &emsp;&emsp;O <i>software</i> será desenvolvido exclusivamente para o sistema operacional Android versão API 15 e superiores, tendo como linguagem de programação Java JDK 8, voltada para a criação de aplicações similares a proposta. </p>
+<p align="justify"> &emsp;&emsp;Sua elaboração deve ser feita em IDEs com ferramentas específicas para a geração de aplicativos Android, tais como Eclipse e Android Studio.</p>
+<p align="justify"> &emsp;&emsp;A arquitetura restrita para essa aplicação foi a MVC (<i>Model - View - Controller</i>) com o emprego do padrão <i>Data Access Object</i> (DAO) de persistência de dados e o banco de dados MongoDB.</p>
 
 # 7. Requisitos de Sistema de Ajuda e de Documentação de Usuário <i>On-line</i>
 
-O <i>software</i> contará com um tutorial com o intuito de ajudar o usuário na utilização correta do aplicativo, sendo apresentadas imagens ou vídeos para facilitar sua experiência.
+<p align="justify"> &emsp;&emsp;O <i>software</i> contará com um tutorial com o intuito de ajudar o usuário na utilização correta do aplicativo, sendo apresentadas imagens ou vídeos para facilitar sua experiência.</p>
 
 # 8. Interfaces
 
