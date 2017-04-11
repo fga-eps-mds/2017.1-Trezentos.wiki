@@ -4,7 +4,7 @@
 |:----:|:---------------:|:---------------:|:-------:|
 | 02/04/2017 | 1.0 | Definição do template|Maria Carolina|
 | 03/04/2017| 1.1 | Adição de Riscos Negativos e Positivos| Maria Carolina|
-|04/04/2017 | 1.2 | Revisão e preenchimento de riscos negativos | Júlio Xavier|
+|04/04/2017 | 1.2 | Revisão e preenchimento de riscos negativos e positivos | Júlio Xavier|
 |05/04/2017| 1.3 | Análise e resposta aos riscos| Maria Carolina|
 |06/04/2017| 1.4 | Finalização do Tópico 2| Maria Carolina |
 
