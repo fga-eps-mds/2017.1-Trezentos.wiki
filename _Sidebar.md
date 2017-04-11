@@ -35,7 +35,7 @@
 * :white_check_mark: [Documento de Arquitetura](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Documento-de-Arquitetura)
 * :white_check_mark: [Especificação Suplementar](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 * :white_check_mark: [Especificação de Casos de Uso](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso)
- * :white_check_mark: [Diagrama de Caso de Uso](https://cloud.githubusercontent.com/assets/21064965/24588304/285f9cd0-179c-11e7-88fa-541ce29d42d5.jpg)
+ * :white_check_mark: [Diagrama de Caso de Uso](https://cloud.githubusercontent.com/assets/18364727/24924059/e2b5100e-1ec9-11e7-927c-24d125df2257.jpg)
  * :white_check_mark: [Protótipos](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Prot%C3%B3tipos)
 * :white_check_mark: [Especificação de Casos de Teste](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Teste)
 * :ballot_box_with_check: [Relatório de Teste]()
