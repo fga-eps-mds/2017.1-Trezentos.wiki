@@ -16,6 +16,7 @@
 | 19/03/2017 |   2.1  | Alteração do tópico 7 para o 8, criação do tópico 7 - Restrições e Revisão do Documento  | Todos                               |
 | 30/03/2017 |   2.2  | Inclusão do <i>Coach</i> no tópico 3.2 - Resumo dos envolvidos e adaptação de informações | Guilherme Augusto e Weyler Almeida  | 
 | 04/04/2017 |   2.3  | Alteração no formato textual | Bruna Pinos e Guilherme Lacerda  | 
+| 09/04/2017 |   2.3  | Revisão do documento | Ana Carolina Carvalho  | 
 ***
 
 # Sumário
@@ -91,7 +92,7 @@
 
 # 1. Introdução
 
-O documento de visão define o escopo de alto nível e o propósito do programa a ser desenvolvido. Este visa estabelecer as expectativas e reduzir os riscos do produto protegendo o cliente e os desenvolvedores do projeto.
+<p align="justify"> &emsp;&emsp;O documento de visão define o escopo de alto nível e o propósito do programa a ser desenvolvido. Este visa estabelecer as expectativas e reduzir os riscos do produto protegendo o cliente e os desenvolvedores do projeto.</p>
 
 ## 1.1 Finalidade
 
@@ -111,28 +112,28 @@ O documento de visão define o escopo de alto nível e o propósito do programa 
 ## 1.3 Definições, Acrônimos e Abreviações
 
 * UnB - Universidade de Brasília
-* MDS - Métodos de Desenvolvimento de Software
+* MDS - Métodos de Desenvolvimento de <i>Software</i>
 * GPP - Gestão de Portfólios e Projetos
 * MVC - <i>Model View Controller</i>
-* DAO - Data Access Object: padrão de persistência de dados 
-* MongoDB - Banco de dados baseado em NoSQL
+* DAO - <i>Data Access Object:</i> padrão de persistência de dados 
+* MongoDB - Banco de dados baseado em <i>NoSQL</i>
 
 ## 1.4 Referências
-><i>IBM Knowledge Center</i> - Documento de Visão: A estrutura de tópicos do documento de visão. Disponível em: <a href="https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.htm" target="_blank">https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.htm</a>. Acesso em: .17 mar. 2017;
+><i>IBM Knowledge Center</i> - <b>Documento de Visão:</b> A estrutura de tópicos do documento de visão. Disponível em: <a href="https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.htm" target="_blank">https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.htm</a>. Acesso em: .17 mar. 2017;
 
->FREIRE, Thiago; OLIVEIRA, Rodrigo; MORENO, Augusto; NASCIMENTO, Josué; AUGUSTO, Marcelo. Projeto WikiLegis: Documento de Visão. Disponível em: <a href="https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki" target="_blank">https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki</a>. Acesso em 15 mar. 2017;
+>FREIRE, Thiago; OLIVEIRA, Rodrigo; MORENO, Augusto; NASCIMENTO, Josué; AUGUSTO, Marcelo. <b>Projeto WikiLegis:</b> Documento de Visão. Disponível em: <a href="https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki" target="_blank">https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki</a>. Acesso em 15 mar. 2017;
 
->JEFREY, Allan; ALVES, Hugo; GABRIEL, Igor; PAULO, João; LENKE, Roger; HENRIQUE, Ronyell. Missão Nascente: Documento de Visão. Disponível em: <a href="https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Documento-de-Vis%C3%A3o" target="_blank">https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Documento-de-Vis%C3%A3o</a>. Acesso em: 15 mar. 2017;
+>JEFREY, Allan; ALVES, Hugo; GABRIEL, Igor; PAULO, João; LENKE, Roger; HENRIQUE, Ronyell. <b>Missão Nascente:</b> Documento de Visão. Disponível em: <a href="https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Documento-de-Vis%C3%A3o" target="_blank">https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Documento-de-Vis%C3%A3o</a>. Acesso em: 15 mar. 2017;
 
-><i>ACADEMY, Khan</i>. Khan Academy: Sobre. Disponível em: <a href="https://pt.khanacademy.org/about" target="_blank">https://pt.khanacademy.org/about</a>. Acesso em: 18 mar. 2017;
+><i>ACADEMY, Khan</i>. <b>Khan Academy:</b> Sobre. Disponível em: <a href="https://pt.khanacademy.org/about" target="_blank">https://pt.khanacademy.org/about</a>. Acesso em: 18 mar. 2017;
 
->INFO, Mob7. Clube de Estudos. Disponível em: <a href="https://play.google.com/store/apps/details?id=br.com.mob7.inssquiz" target="_blank">https://play.google.com/store/apps/details?id=br.com.mob7.inssquiz</a>. Acesso em 18 mar. 2017;
+>INFO, Mob7. <b>Clube de Estudos</b>. Disponível em: <a href="https://play.google.com/store/apps/details?id=br.com.mob7.inssquiz" target="_blank">https://play.google.com/store/apps/details?id=br.com.mob7.inssquiz</a>. Acesso em 18 mar. 2017;
 
 
 
 ## 1.5 Visão Geral do documento
 
-<p align="justify"> &emsp;&emsp;Neste documento de visão estão descritos os detalhes do planejamento e construção do software proposto. O documento apresentará os motivos que levaram o desenvolvimento do aplicativo que dará apoio ao projeto Trezentos, apresentando a problemática, bem como quem está envolvido, desenvolvedores e usuários, e as funções do produto.</p>
+<p align="justify"> &emsp;&emsp;Neste documento de visão estão descritos os detalhes do planejamento e construção do <i>software</i> proposto. O documento apresentará os motivos que levaram o desenvolvimento do aplicativo que dará apoio ao projeto Trezentos, apresentando a problemática, bem como quem está envolvido, desenvolvedores e usuários, e as funções do produto.</p>
 
 
 # 2. Posicionamento
@@ -188,7 +189,7 @@ O documento de visão define o escopo de alto nível e o propósito do programa 
   </tr>
   <tr>
     <td class="tg-s6z2">Nosso produto</td>
-    <td class="tg-031e">Tem como objetivos conectar os alunos e aplicar o método Trezentos por meio do controle o professores e monitores                                                                                 </td>
+    <td class="tg-031e">Tem como objetivos conectar os alunos e aplicar o método Trezentos por meio do controle de professores e monitores                                                                                 </td>
   </tr>
 
 </table>
@@ -207,11 +208,11 @@ O documento de visão define o escopo de alto nível e o propósito do programa 
 
 | Nome 	| Descrição 	| Responsabilidades 	|
 |-------------------------------------------------------	|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|------------------------------------------------------------------------------------------------------------------------------------------------	|
-| Equipe de Desenvolvimento de Software 	| Estudantes da disciplina de Desenvolvimento de Software da ministrada na Universidade do Gama (FGA - UnB). 	| Desenvolvimento e testes do Software descrito no documento. 	|
-| Equipe de Gestão de Portfólios e Projetos de Software 	| Estudantes da disciplina de Gestão de Portfólios e Projetos de Software ministrada na Universidade do Gama (FGA - UnB). 	| Gerenciamento da equipe de desenvolvimento do software, identificando problemas e indicando possíveis soluções Além de desenvolver o Software. 	|
-| Cliente 	| Professor da UnB, criador do método dos Trezentos e idealizador do aplicativo descrito no documento. 	| Esclarecer as aplicações do software.  	|
-| Patrocinador 	| Professora na Universidade de Brasília, no campus Faculdade Gama (FGA - UnB), atual professora das disciplinas Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software. 	| Orientar as equipe de desenvolvimento e gestão em eventuais dúvidas. 	|
-| <i>Coach</i>  | Estudante e monitor que auxilia os estudantes da disciplina de Métodos de Desenvolvimento de Software ministrada na Universidade do Gama (FGA - UnB). 	| Ajudar ambas equipes de gerência e desenvolvimento com dicas e tirar eventuais dúvidas técnicas. 	|
+| Equipe de Desenvolvimento de <i>Software</i> 	| Estudantes da disciplina de Método de Desenvolvimento de <i>Software</i> da ministrada na Universidade do Gama (FGA - UnB). 	| Desenvolvimento e testes do <i>Software</i> descrito no documento. 	|
+| Equipe de Gestão de Portfólios e Projetos de <i>Software</i> 	| Estudantes da disciplina de Gestão de Portfólios e Projetos de <i>Software</i> ministrada na Universidade do Gama (FGA - UnB). 	| Gerenciamento da equipe de desenvolvimento do <i>software</i>, identificando problemas e indicando possíveis soluções Além de desenvolver o <i>Software</i>. 	|
+| Cliente 	| Professor da UnB, criador do método dos Trezentos e idealizador do aplicativo descrito no documento. 	| Esclarecer as aplicações do <i>software</i>.  	|
+| Patrocinador 	| Professora na Universidade de Brasília, no campus Faculdade Gama (FGA - UnB), atual professora das disciplinas Métodos de Desenvolvimento de <i>Software</i> e Gestão de Portfólios e Projetos de <i>Software</i>. 	| Orientar as equipe de desenvolvimento e gestão em eventuais dúvidas. 	|
+| <i>Coach</i>  | Estudante e monitor que auxilia os estudantes da disciplina de Métodos de Desenvolvimento de <i>Software</i> ministrada na Universidade do Gama (FGA - UnB). 	| Ajudar ambas equipes de gerência e desenvolvimento com dicas e tirar eventuais dúvidas técnicas. 	|
 
 ## 3.3 Resumo dos Usuários
 
@@ -223,7 +224,7 @@ O documento de visão define o escopo de alto nível e o propósito do programa 
 
 ## 3.4 Principais Necessidades dos Usuários e dos Envolvidos
 
-<p align="justify"> &emsp;&emsp;Os usuários utilizarão a aplicação em seu celular com o sistema operacional <i>Android API 15</i> ou superior durante o período da matéria ministrada ou enquanto necessitarem das informações contidas no software.</p>
+<p align="justify"> &emsp;&emsp;Os usuários utilizarão a aplicação em seu celular com o sistema operacional <i>Android API 15</i> ou superior durante o período da matéria ministrada ou enquanto necessitarem das informações contidas no <i>software</i>.</p>
 
 ## 3.5 Perfis dos Envolvidos
 
@@ -240,7 +241,7 @@ O documento de visão define o escopo de alto nível e o propósito do programa 
   </tr>
   <tr>
     <td class="tg-s6z2">Tipo</td>
-    <td class="tg-031e">Estudantes da matéria Gestão de Portfólios e Projetos de Software ministrada na Universidade do Gama (FGA - UnB).</td>
+    <td class="tg-031e">Estudantes da matéria Gestão de Portfólios e Projetos de <i>Software</i> ministrada na Universidade do Gama (FGA - UnB).</td>
   </tr>
   <tr>
     <td class="tg-s6z2">Responsabilidades</td>
@@ -248,7 +249,7 @@ O documento de visão define o escopo de alto nível e o propósito do programa 
   </tr>
   <tr>
     <td class="tg-s6z2">Critérios de Sucesso</td>
-    <td class="tg-031e">Manter os prazos estabelecidos sem atraso, e gerenciar a qualidade do software em desenvolvimento, finalizando o projeto no tempo estipulado.</td>
+    <td class="tg-031e">Manter os prazos estabelecidos sem atraso, e gerenciar a qualidade do <i>software</i> em desenvolvimento, finalizando o projeto no tempo estipulado.</td>
   </tr>
   <tr>
     <td class="tg-s6z2">Envolvimento</td>
@@ -269,15 +270,15 @@ O documento de visão define o escopo de alto nível e o propósito do programa 
   </tr>
   <tr>
     <td class="tg-s6z2">Descriçao</td>
-    <td class="tg-031e">Desenvolvimento do Software.</td>
+    <td class="tg-031e">Desenvolvimento do <i>Software</i>.</td>
   </tr>
   <tr>
     <td class="tg-s6z2">Tipo</td>
-    <td class="tg-031e">Estudantes da Universidade de Brasília, da disciplina de Métodos de Desenvolvimento de Software.</td>
+    <td class="tg-031e">Estudantes da Universidade de Brasília, da disciplina de Métodos de Desenvolvimento de <i>Software</i>.</td>
   </tr>
   <tr>
     <td class="tg-s6z2">Responsabilidades</td>
-    <td class="tg-031e">Desenvolver, testar e implantar o software.</td>
+    <td class="tg-031e">Desenvolver, testar e implantar o <i>software</i>.</td>
   </tr>
   <tr>
     <td class="tg-s6z2">Critérios de Sucesso</td>
@@ -289,7 +290,7 @@ O documento de visão define o escopo de alto nível e o propósito do programa 
   </tr>
   <tr>
     <td class="tg-baqh">Problemas/Comentários</td>
-    <td class="tg-yw4l">Desenvolver o software no tempo estabelecido pela equipe de gerenciamento. Inexperiência da equipe com a linguagem de programação utilizada para desenvolver o software.</td>
+    <td class="tg-yw4l">Desenvolver o <i>software</i> no tempo estabelecido pela equipe de gerenciamento. Inexperiência da equipe com a linguagem de programação utilizada para desenvolver o <i>software</i>.</td>
   </tr>
 </table>
 
@@ -301,7 +302,7 @@ O documento de visão define o escopo de alto nível e o propósito do programa 
     <td class="tg-031e">Professor Ricardo Ramos Fragelli.</td>
   </tr>
   <tr>
-    <td class="tg-s6z2">Descriçao</td>
+    <td class="tg-s6z2">Descrição</td>
     <td class="tg-031e">Professor na Universidade de Brasília, no campus Faculdade Gama (FGA - UnB) e criador da metodologia dos Trezentos.</td>
   </tr>
   <tr>
@@ -335,7 +336,7 @@ O documento de visão define o escopo de alto nível e o propósito do programa 
   </tr>
   <tr>
     <td class="tg-s6z2">Descriçao</td>
-    <td class="tg-031e">Professora na Universidade de Brasília, no campus Faculdade Gama (FGA - UnB), atual professora das disciplinas Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software.</td>
+    <td class="tg-031e">Professora na Universidade de Brasília, no campus Faculdade Gama (FGA - UnB), atual professora das disciplinas Métodos de Desenvolvimento de <i>Software</i> e Gestão de Portfólios e Projetos de <i>Software</i>.</td>
   </tr>
   <tr>
     <td class="tg-s6z2">Tipo</td>
@@ -366,7 +367,7 @@ O documento de visão define o escopo de alto nível e o propósito do programa 
   </tr>
   <tr>
     <td class="tg-s6z2">Descriçao</td>
-    <td class="tg-031e">Aluno da Universidade de Brasília, no campus Faculdade Gama (FGA - UnB), atual monitor da matéria de Métodos de Desenvolvimento de Software.</td>
+    <td class="tg-031e">Aluno da Universidade de Brasília, no campus Faculdade Gama (FGA - UnB), atual monitor da matéria de Métodos de Desenvolvimento de <i>Software</i>.</td>
   </tr>
   <tr>
     <td class="tg-s6z2">Tipo</td>
@@ -405,7 +406,7 @@ O documento de visão define o escopo de alto nível e o propósito do programa 
   </tr>
   <tr>
     <td class="tg-s6z2">Tipo</td>
-    <td class="tg-031e">Usuários que auxiliam no desempenho de outros alunos. Que têm interesse em melhorar seu rendimento na matéria.</td>
+    <td class="tg-031e">Usuários que auxiliam no desempenho de outros alunos. Que tem interesse em melhorar seu rendimento na matéria.</td>
   </tr>
   <tr>
     <td class="tg-s6z2">Responsabilidades</td>
@@ -421,7 +422,7 @@ O documento de visão define o escopo de alto nível e o propósito do programa 
   </tr>
   <tr>
     <td class="tg-baqh">Problemas/Comentários</td>
-    <td class="tg-yw4l">Não possuir um <i>smartphone</i> com sistema operacional <i>Android</i>. Não ter conexão com a internet.</td>
+    <td class="tg-yw4l">Não possuir um <i>smartphone</i> com sistema operacional Android. Não ter conexão com a internet.</td>
   </tr>
 </table>
 
@@ -503,7 +504,7 @@ O documento de visão define o escopo de alto nível e o propósito do programa 
 
 ### 3.8.1 Khan Academy
 
-<p align="justify"> &emsp;&emsp;A aplicação web <i>Khan Academy</i> possui cerca de 150.000 exercícios em diversas áreas do conhecimento, desde do Jardim de Infância à matérias avançadas como Cálculo 1.  A possibilidade de um tutor criar uma sala, adicionar alunos e acompanhar seu rendimento é o que se assemelha ao software proposto, Trezentos, mas este foca na agilidade do uso do método Trezentos criado pelo professor Ricardo Ramos Fragelli.</p>
+<p align="justify"> &emsp;&emsp;A aplicação web <i>Khan Academy</i> possui cerca de 150.000 exercícios em diversas áreas do conhecimento, desde do Jardim de Infância à matérias avançadas como Cálculo 1.  A possibilidade de um tutor criar uma sala, adicionar alunos e acompanhar seu rendimento é o que se assemelha ao <i>software</i> proposto, Trezentos, mas este foca na agilidade do uso do método Trezentos criado pelo professor Ricardo Ramos Fragelli.</p>
 
 ### 3.8.2 Clube de Estudos
 
@@ -560,19 +561,19 @@ A aplicação Trezentos oferece as seguintes funcionalidades:
 
 ## 8.1 Requisitos de Implementação
 
-<p align="justify"> &emsp;&emsp;Para a implementação do projeto em plataforma <i>Android</i> com a linguagem <i>Java</i>, será utilizado o modelo arquitetural <i>Model-View-Controller</i> (MVC), empregando o padrão <i>Data Access Object</i> (DAO) de persistência de dados e o banco de dados <i>MongoDB</i>.</p>
+<p align="justify"> &emsp;&emsp;Para a implementação do projeto em plataforma Android com a linguagem Java, será utilizado o modelo arquitetural <i>Model-View-Controller</i> (MVC), empregando o padrão <i>Data Access Object</i> (DAO) de persistência de dados e o banco de dados <i>MongoDB</i>.</p>
 
 ## 8.2 Requisitos de Sistema 
 
-<p align="justify"> &emsp;&emsp;Esta aplicação deverá ser acessada através de um dispositivo mobile em que o sistema operacional é o <i>Android API 15</i> ou versões superiores.</p>
+<p align="justify"> &emsp;&emsp;Esta aplicação deverá ser acessada através de um dispositivo <i>mobile</i> em que o sistema operacional é o <i>Android API 15</i> ou versões superiores.</p>
 
 ## 8.3 Requisitos de Design
 
-<p align="justify"> &emsp;&emsp;A composição deste software será feita de maneira a tornar sua utilização autoexplicativa e fácil, para acesso em tempo real, ou seja, atendendo todas as especificações de boas práticas referentes à experiência de usuário.</p>
+<p align="justify"> &emsp;&emsp;A composição deste <i>software</i> será feita de maneira a tornar sua utilização autoexplicativa e fácil, para acesso em tempo real, ou seja, atendendo todas as especificações de boas práticas referentes à experiência de usuário.</p>
 
 ## 8.4 Requisitos de Portabilidade
 
-<p align="justify"> &emsp;&emsp;O sistema será, exclusivamente, para celulares com a plataforma <i>Android API 15</i> ou superiores, sendo disponibilizado na loja online Google Play.</p>
+<p align="justify"> &emsp;&emsp;O sistema será, exclusivamente, para celulares com a plataforma <i>Android API 15</i> ou superiores, sendo disponibilizado na loja online <i>Google Play</i>.</p>
 
 ## 8.5 Requisitos de Confiança
 

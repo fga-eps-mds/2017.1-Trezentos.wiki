@@ -2,12 +2,14 @@
 
 |    Data    | Versão |                                         Modificação                                        |                Autor                |
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:-----------------------------------:|
+| 22/03/2017 |   1.0  | Criação e elaboração do documento de especificação suplementar                        | Ana Carolina Carvalho e Bruna Pinos|
 | 05/04/2017 |   1.0  | Alteração no formato textual e inclusão de informações no tópico 1.3                                   | Bruna Pinos e Guilherme Lacerda |
+| 09/04/2017 |   1.0  | Revisão do documento | Ana Carolina Carvalho |
 ***
 
 # Sumário
 
-[1 Introdução](#1-introdução)
+[1. Introdução](#1-introdução)
 
  >[1.1 Finalidade](#11-finalidade)
  
@@ -19,7 +21,7 @@
  
  >[1.5 Visão Geral](#15-visão-geral)
  
-[2 Funcionalidade](#funcionalidade)
+[2. Funcionalidade](#funcionalidade)
 
  >[2.1 Cadastrar usuário](#21-cadastrar-usuário)
 
@@ -43,15 +45,15 @@
 
  >[2.11 Disponibilizar material](#211-disponibilizar-material)
 
-[3 Usabilidade](#3-usabilidade)
+[3. Usabilidade](#3-usabilidade)
 
-[4 Confiabilidade](#4-confiabilidade)
+[4. Confiabilidade](#4-confiabilidade)
 
-[5 Suportabilidade](#5-suportabilidade)
+[5. Suportabilidade](#5-suportabilidade)
 
-[6 Restrições de Design](#6-restrições-de-design)
+[6. Restrições de Design](#6-restrições-de-design)
 
-[7 Requisitos de Sistema de Ajuda e de Documentação de Usuário on-line](#7-requisitos-de-sistema-de-ajuda-e-de-documentação-de-usuário-on-line)
+[7. Requisitos de Sistema de Ajuda e de Documentação de Usuário on-line](#7-requisitos-de-sistema-de-ajuda-e-de-documentação-de-usuário-on-line)
 
 [8 Interfaces](#8-interfaces)
 
@@ -65,17 +67,17 @@
 
 ***
 
-# 1 Introdução
+# 1. Introdução
 
-A especificação suplementar apresenta os requisitos do sistema que não foram previamente apresentados no caso de uso. 
+<p align="justify"> &emsp;&emsp;A especificação suplementar apresenta os requisitos do sistema que não foram previamente apresentados no caso de uso. </p>
 
 ## 1.1 Finalidade
 
-A finalidade do documento de especificação suplementar é listar os requisitos não-funcionais que não foram expostos de forma clara nos documentos de visão, arquitetura e na especificação de caso de uso.
+<p align="justify"> &emsp;&emsp;A finalidade do documento de especificação suplementar é, principalmente, listar os requisitos não-funcionais que não foram expostos de forma clara nos documentos de visão, arquitetura e na especificação de caso de uso.</p>
 
 ## 1.2 Escopo
 
-As especificações apresentadas neste documento referem-se ao projeto Trezentos. O aplicativo visa automatizar a metodologia criada pelo professor Ricardo Fragelli da Universidade de Brasília (UnB) - Campus Gama (FGA). Por isso, o objetivo é melhorar a interação entre os alunos e facilitar a organização para o professor.
+<p align="justify"> &emsp;&emsp;As especificações apresentadas neste documento referem-se ao projeto Trezentos. O aplicativo visa automatizar a metodologia criada e desenvolvida pelo professor Ricardo Fragelli da Universidade de Brasília (UnB) - Campus Gama (FGA). Por isso, o objetivo é melhorar a interação entre os alunos e facilitar a organização para o professor.</p>
 
 ## 1.3 Definições, Acrônimos e Abreviações
 
@@ -88,103 +90,103 @@ As especificações apresentadas neste documento referem-se ao projeto Trezentos
 
 ## 1.4 Referências
 
-> FUNPAR, Fundação da Universidade Federal do Paraná. Especificação Suplementar. Disponível em: <http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/req/rup_sspec.htm>. Acesso em: 24 mar. 2017.
+> FUNPAR, Fundação da Universidade Federal do Paraná. <b>Especificação Suplementar</b>. Disponível em: <http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/req/rup_sspec.htm>. Acesso em: 24 mar. 2017.
 
-> AUGUSTO, Marcelo; OLIVEIRA, Rodrigo; FREIRE, Thiago. WikiLegis: Especificação Suplementar. Disponível em: <https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki/Especificação-suplementar>. Acesso em: 24 mar. 2017.
+> AUGUSTO, Marcelo; OLIVEIRA, Rodrigo; FREIRE, Thiago. <b>WikiLegis:</b> Especificação Suplementar. Disponível em: <https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki/Especificação-suplementar>. Acesso em: 24 mar. 2017.
 
-> HENRIQUE, Bernardo; FRANÇA, Diego; ALVES, Isaque; MENDES, Mariana. Jardim Botânico Web: Especificação Suplementar. Disponível em: <https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Especificação-Suplementar>. Acesso em: 24 mar. 2017.
+> HENRIQUE, Bernardo; FRANÇA, Diego; ALVES, Isaque; MENDES, Mariana. <b>Jardim Botânico Web:</b> Especificação Suplementar. Disponível em: <https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Especificação-Suplementar>. Acesso em: 24 mar. 2017.
 
-> JEFREY, Allan; ALVES, Hugo; GABRIEL, Igor; PAULO, João; LENKE, Roger; HENRIQUE, Ronyell. Missão Nascente: Especificação Suplementar. Disponível em: <https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Especificação-Suplementar>. Acesso em: 23 mar. 2017.
+> JEFREY, Allan; ALVES, Hugo; GABRIEL, Igor; PAULO, João; LENKE, Roger; HENRIQUE, Ronyell. <b>Missão Nascente:</b> Especificação Suplementar. Disponível em: <https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Especificação-Suplementar>. Acesso em: 23 mar. 2017.
 
-> DONATO, Ruan. Bring to me: Especificação Suplementar. Disponível em: <https://github.com/filiperibeiro77/bring_to_me/wiki/Especificação-Suplementar>. Acesso em: 23 mar. 2017.
+> DONATO, Ruan. <b>Bring to me:</b> Especificação Suplementar. Disponível em: <https://github.com/filiperibeiro77/bring_to_me/wiki/Especificação-Suplementar>. Acesso em: 23 mar. 2017.
 
 ## 1.5 Visão Geral
 
-O atual documento levanta os requisitos não funcionais do sistema desenvolvido, sendo este o principal objetivo, são requisitos como a funcionalidade, usabilidade, confiabilidade, suportabilidade, dentre outros.
+<p align="justify"> &emsp;&emsp;O atual documento levanta os requisitos não-funcionais do sistema desenvolvido, sendo este o principal objetivo, são requisitos como a funcionalidade, usabilidade, confiabilidade, suportabilidade, dentre outros.</p>
 
-# 2 Funcionalidade
+# 2. Funcionalidade
 
 ## 2.1 Cadastrar usuário
 
-Tem como finalidade cadastrar os usuários que queiram utilizar o aplicativo, podendo fazer o cadastro direto pelo aplicativo ou via <i>Facebook</i>.
+<p align="justify"> &emsp;&emsp;Tem como finalidade cadastrar os usuários que desejam utilizar o aplicativo, podendo fazer o cadastro direto pela aplicação ou via <i>Facebook</i>.</p>
 
 ## 2.2 Realizar login
 
-Sua função é realizar o login do usuário que já esteja cadastrado no aplicativo ou no Facebook.
+<p align="justify"> &emsp;&emsp;Sua função é realizar o <i>login</i> do usuário que já esteja cadastrado no aplicativo ou cadastrado no <i>Facebook</i>.</p>
 
 ## 2.3 Gerenciar salas
 
-Tem como função fazer todo tipo de gerenciamento na sala, como criar; excluir; editar dados e informações; e, para o usuário Professor, organizar alunos e grupos à sua preferência.
+<p align="justify"> &emsp;&emsp;Tem como função fazer todo tipo de gerenciamento na sala, como criar, excluir, editar dados e informações. E, para o usuário Professor, organizar alunos e grupos à sua preferência.</p>
 
 ## 2.4 Afiliação de alunos na turma
 
-Sua finalidade é adicionar alunos à sala por meio de uma senha fornecida.
+<p align="justify"> &emsp;&emsp;Sua finalidade é adicionar alunos à sala por meio de uma senha previamente fornecida pelo professor da sala.</p>
 
 ## 2.5 Definir grupos de estudo
 
-A partir de uma lista dos alunos integrantes à sala, esta funcionalidade definirá os grupos de estudo a partir das notas de todos os alunos.
+<p align="justify"> &emsp;&emsp;A partir de uma lista dos alunos integrantes à sala, esta funcionalidade definirá os grupos de estudo a partir das notas de todos os alunos.</p>
 
 ## 2.6 Definir valores dos acréscimos
 
-Será feito a definição do valor mínimo e valor máximo do acréscimo que será dado ao estudante que auxiliou os que tiveram um desempenho pior que a nota de corte estipulada. 
+<p align="justify"> &emsp;&emsp;Será feito a definição do valor mínimo e valor máximo do acréscimo que será dado ao estudante que auxiliou os que tiveram um desempenho pior que a nota de corte estipulada. <
 
 ## 2.7 Atualização de nota dos ajudados
 
-Tem como funçao atualizar a nota dos ajudados a partir do rendimento da prova repositiva dada pelo professor.
+<p align="justify"> &emsp;&emsp;Tem como funçao atualizar a nota dos ajudados a partir do rendimento da prova repositiva dada pelo professor.</p>
 
 ## 2.8 Avaliação da ajuda
 
-Esta avaliação funciona como uma espécie de julgamento, fazendo com que o usuário avalie o nível de auxílio que ele deu ou teve em relação a outro aluno, fazendo com que a avaliação seja restringida apenas ao grupo que o usuário pertencen.
+<p align="justify"> &emsp;&emsp;Esta avaliação funciona como uma espécie de julgamento, fazendo com que o usuário avalie o nível de auxílio que ele deu ou teve em relação a outro aluno, fazendo com que a avaliação seja restringida apenas ao grupo que o usuário pertencen.</p>
 
 ## 2.9 Atualização dos estudantes
 
-Esta funcionalidade visa atualizar as notas de todos os estudantes dos grupos, incluindo o acréscimo da avaliação dos estudantes e a nota atualizada da nova prova.
+<p align="justify"> &emsp;&emsp;Esta funcionalidade visa atualizar as notas de todos os estudantes dos grupos, incluindo o acréscimo da avaliação dos estudantes e a nota atualizada da nova prova.</p>
 
 ## 2.10 Mostrar resultados da turma
 
-Tem como função mostrar as notas finais atualizadas de todos os alunos.
+<p align="justify"> &emsp;&emsp;Tem como função mostrar as notas finais atualizadas de todos os alunos.</p>
 
 ## 2.11 Disponibilizar material 
 
-Esta funcionalidade tem como proposta disponibilizar materiais sobre a metodologia Trezentos. 
+<p align="justify"> &emsp;&emsp;Esta funcionalidade tem como proposta disponibilizar materiais sobre a metodologia Trezentos.</p>
 
-# 3 Usabilidade
+# 3. Usabilidade
 
  * Para o uso da aplicação, o usuário não necessita de treinamento prévio;
  * Sua utilização deve ser autoexplicativa e de fácil entendimento;
  * Mensagem de erro e sua solução, no caso de acesso ao aplicativo de maneira errônea, deverão aparecer;
  * A linguagem utilizada pelo aplicativo deverá ser acessível ao usuário.
 
-# 4 Confiabilidade
+# 4. Confiabilidade
 
  * O aplicativo deverá prevenir erros e possibilitar suas respectivas soluções, de maneira rápida;
- * As informações fornecidas pelos usuários serão asseguradas e não poderão ser disponibilizadas em ambientes externos ao software, por meio deste;
  * Somente o usuaŕio do tipo Professor terá acesso às informações pessoais do usuário tipo Aluno, somente se este estiver na área criada pelo Professor;
- * Todos os dados estatísticos gerados pelo aplicativo será armazenado em um servidor de acesso restrito ao cliente do produto prof. Ricardo Ramos Fragelli.
+ * Todos os dados estatísticos gerados pelo aplicativo será armazenado em um servidor de acesso restrito ao cliente do produto prof. Ricardo Ramos Fragelli;
+ * As informações fornecidas pelos usuários serão asseguradas e não poderão ser disponibilizadas em ambientes externos ao software, entretanto, os dados estatísticos gerados serão enviados para o servidor do cliente prof. Ricardo Ramos Fragelli para fins de estudos e aprimoramento do método.
 
-# 5 Suportabilidade
+# 5. Suportabilidade
 
- * O sistema tem suporte no sistema operacional Android versão 4.0.3 (Ice Cream Sandwich);
- * Algumas funcionalidades suporta acesso offline, como a seção de informações sobre o método;
+ * O sistema tem suporte no sistema operacional Android versão 4.0.3 (<i>Ice Cream Sandwich</i>);
+ * Algumas funcionalidades suporta acesso <i>offline</i>, como a seção de informações sobre o método;
  * Para a manutenção do aplicativo, haverá uma folha de estilo padronizando a codificação;
 
-# 6 Restrições de Design
+# 6. Restrições de Design
 
-O software será desenvolvido exclusivamente para o sistema operacional Android versão API 15 e superiores, tendo como linguagem de programação Java JDK 8, voltada para a criação de aplicações similares a proposta. 
-Sua elaboração deve ser feita em IDEs com ferramentas específicas para a geração de aplicativos Android, tais como Eclipse e Android Studio.
-A arquitetura restrita para essa aplicação foi a MVC (<i>Model - View - Controller</i>) com o emprego do padrão <i>Data Access Object (DAO) de persistência de dados e o banco de dados MongoDB.
+<p align="justify"> &emsp;&emsp;O <i>software</i> será desenvolvido exclusivamente para o sistema operacional Android versão API 15 e superiores, tendo como linguagem de programação Java JDK 8, voltada para a criação de aplicações similares a proposta. </p>
+<p align="justify"> &emsp;&emsp;Sua elaboração deve ser feita em IDEs com ferramentas específicas para a geração de aplicativos Android, tais como Eclipse e Android Studio.</p>
+<p align="justify"> &emsp;&emsp;A arquitetura restrita para essa aplicação foi a MVC (<i>Model - View - Controller</i>) com o emprego do padrão <i>Data Access Object</i> (DAO) de persistência de dados e o banco de dados MongoDB.</p>
 
-# 7 Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
+# 7. Requisitos de Sistema de Ajuda e de Documentação de Usuário <i>On-line</i>
 
-O software contará com um tutorial com o intuito de ajudar o usuário na utilização correta do aplicativo, sendo apresentadas imagens ou vídeos para facilitar sua experiência.
+<p align="justify"> &emsp;&emsp;O <i>software</i> contará com um tutorial com o intuito de ajudar o usuário na utilização correta do aplicativo, sendo apresentadas imagens ou vídeos para facilitar sua experiência.</p>
 
-# 8 Interfaces
+# 8. Interfaces
 
 ## 8.1 Interfaces de Usuário
 
- * Interface de Login : Caso o usuário já tenha se cadastrado no aplicativo, essa tela o permite acessar as demais aplicações disponibilizadas na plataforma, via seu login. Caso contrário, terá a opção de se cadastrar no aplicativo, ou via Facebook;
+ * Interface de <i>Login</i> : Caso o usuário já tenha se cadastrado no aplicativo, essa tela o permite acessar as demais aplicações disponibilizadas na plataforma, via seu <i>login</i>. Caso contrário, terá a opção de se cadastrar no aplicativo, ou via <i>Facebook</i>;
  * Interface de Cadastramento : Permite o cadastro de um novo usuário;
- * Interface de Recuperação de Senha : Permite ao usuário já cadastrado mandar um email requerendo uma nova senha; 
+ * Interface de Recuperação de Senha : Permite ao usuário já cadastrado mandar um <i>email</i> requerendo uma nova senha; 
  * Interface de materiais sobre os Trezentos : Disponibilizará documentos, vídeos, palestras sobre o método dos Trezentos;
  * Tela Inicial : Visualização dos grupos em que o usuário está participando, como professor, monitor ou aluno.
 
@@ -193,12 +195,12 @@ O software contará com um tutorial com o intuito de ajudar o usuário na utiliz
 
  * <i>Smartphone</i>.
 
-## 8.3 Interfaces de Software
+## 8.3 Interfaces de <i>Software</i>
 
- * Facebook;
+ * <i>Facebook</i>;
  * Servidor Fragelli.
 
 ## 8.4 Interfaces de Comunicação
 
- * Wi-Fi;
+ * <i>Wi-Fi;</i>
  * Rede móvel.

@@ -4,10 +4,10 @@
 |:----------:|:------:|:-----------------------------:|:-----------------------------------------:|
 | 17/03/2017 |   1.0  |      Criação do Documento     |               Elmar Roberto               |
 | 18/03/2017 |   1.1  |   Tópicos 1, 2, 3, 6, 7, 13   |               Elmar Roberto               |
-| 19/03/2017 |   1.2  |          Tópico 10            |               Júlio César                 |
+| 19/03/2017 |   1.2  |          Tópico 10            |               Júlio Xavier                 |
 | 20/03/2017 |   1.3  |       Tópicos 4, 5 e 8        |              Maria Carolina               |
 | 20/03/2017 |   1.4  |        Tópicos 11 e 12        |                Cecilia Dib                |
-| 20/03/2017 |   1.5  |           Tópico 9            |                Júlio César                |
+| 20/03/2017 |   1.5  |           Tópico 9            |                Júlio Xavier                |
 | 20/03/2017 |   1.6  | Elaboração da matriz de rastreabilidade        |                   Todos                   |
 | 28/03/2017 |   2.0  | Revisão do documento        |             Cecilia Dib                  |
 

@@ -11,6 +11,7 @@
 | 01/04/2017 | 1.6 | Finalização do tópico 1.5 | Bruna Pinos, Weyler Almeida, Guilherme Augusto |
 | 04/04/2017 | 1.7 | Alterando o Diagrama de Arquitetura e modificando o tópico 3 | Guilherme Guimarães Lacerda |
 | 05/04/2017 | 1.8 | Revisão Textual | Bruna Pinos |
+| 09/04/2017 | 1.8 | Revisão do documento | Ana Carolina Carvalho |
 
 # Sumário
 
@@ -49,7 +50,7 @@
 
 # 1. Introdução
 
-<p align="justify"> &emsp;&emsp;O objetivo deste documento é especificar a arquitetura de software utilizada no desenvolvimento do aplicativo dos Trezentos, implicando em um melhor entendimento dos requisitos e da estrutura por parte dos desenvolvedores.</p>
+<p align="justify"> &emsp;&emsp;O objetivo deste documento é especificar a arquitetura de <i>software</i> utilizada no desenvolvimento do aplicativo dos Trezentos, implicando em um melhor entendimento dos requisitos e da estrutura por parte dos desenvolvedores.</p>
 
 ## 1.1 Finalidade
 
@@ -57,11 +58,11 @@
 
 ## 1.2 Escopo
 
-<p align="justify"> &emsp;&emsp;O aplicativo dos Trezentos é um software projetado para automatização e digitalização da metodologia dos Trezentos, idealizada pelo professor Ricardo Fragelli. A arquitetura utilizada no projeto será especificada neste documento, o qual auxiliará nas decisões e maximizará a objetividade do desenvolvimento.</p>
+<p align="justify"> &emsp;&emsp;O aplicativo dos Trezentos é um <i>software</i> projetado para automatização e digitalização da metodologia dos Trezentos, idealizada pelo professor Ricardo Fragelli. A arquitetura utilizada no projeto será especificada neste documento, o qual auxiliará nas decisões e maximizará a objetividade do desenvolvimento.</p>
 
 ## 1.3 Visão Geral
 
-<p align="justify"> &emsp;&emsp;O documento trará em seu escopo, uma abordagem mais detalhada sobre os requisitos e a arquitetura utilizados e declarados no software. Ele esclarece dúvidas e facilita o desenvolvimento.</p>
+<p align="justify"> &emsp;&emsp;O documento trará, em seu escopo, uma abordagem mais detalhada sobre os requisitos e a arquitetura utilizados e declarados no <i>software</i>. Ele esclarece dúvidas e facilita o desenvolvimento.</p>
 
 Segue a estrutura do documento:
 
@@ -81,20 +82,20 @@ Segue a estrutura do documento:
 
 ## 1.5 Referências
 
-> MELO, Thalisson; ALVES, Álax; MARTINS, Lucas; RICHARD, Matheus; BERNARDO, Matheus de Sousa; Joranhezon. Owla: Documento de Arquitetura. Disponível em: <https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Documento-de-Arquitetura>. Acesso em: 31 mar. 2017.
+> MELO, Thalisson; ALVES, Álax; MARTINS, Lucas; RICHARD, Matheus; BERNARDO, Matheus de Sousa; Joranhezon. <b>Owla:</b> Documento de Arquitetura. Disponível em: <https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Documento-de-Arquitetura>. Acesso em: 31 mar. 2017.
 
-> André; Gabriel; Guilherme; ALMEIDA; Weyler. Cidade Democrática: Documento de Arquitetura. Disponível em: <https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Documento-de-Arquitetura>. Acesso em: 31 mar. 2017.
+> André; Gabriel; Guilherme; ALMEIDA; Weyler. <b>Cidade Democrática:</b> Documento de Arquitetura. Disponível em: <https://github.com/fga-gpp-mds/2016.2-CidadeDemocratica/wiki/Documento-de-Arquitetura>. Acesso em: 31 mar. 2017.
 
-> Universidade Federal do Paraná, FUNPAR. RUP - Especificação de Casos de Uso: Template base para construção do documento de arquitetura. Disponível em: <http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/a_and_d/rup_sad.htm>. Acesso em: 26 mar. 2017.
+> Universidade Federal do Paraná, FUNPAR. <b>RUP - Especificação de Casos de Uso:</b> Template base para construção do documento de arquitetura. Disponível em: <http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/a_and_d/rup_sad.htm>. Acesso em: 26 mar. 2017.
  
 # 2. Representação de Arquitetura
 
-O padrão arquitetural é o MVC <i>(Model-View-Controller)</i>. Será utilizado, também, uma camada DAO.
+O padrão arquitetural é o MVC <i>(Model-View-Controller)</i>. Será utilizado, também, uma camada <i>DAO</i>.
 
  * <i>Model</i> é a camada responsável pela manipulação e por definir a estrutura dos dados que serão utilizados pelo sistema. Ela faz a leitura e escrita de dados, além de realizar as validações.
- * <i>View</i> é a camada de interação com o usuário. Incumbida tanto de mostrar ao usuário as informações desejadas, quanto pegar os inputs (entradas) fornecidos pelo mesmo.
- * <i>Controller</i> é a camada encarregada de tratar as entradas fornecidas pelo usuário em ações previamente estabelecidas pelo sistema. Ela também terá a principal ação no gerenciamento das <i>models</i>, sendo a precursora ao fazer as comunicações da model com a DAO.
- * DAO (<i>Data Access Object</i>)  é um padrão de projeto onde um objeto provê de uma interface que abstrai e encapsula os mecanismos de acesso a dados escondendo os detalhes de sua origem dos dados.
+ * <i>View</i> é a camada de interação com o usuário. Incumbida tanto de mostrar ao usuário as informações desejadas, quanto pegar os <i>inputs</i> (entradas) fornecidos pelo mesmo.
+ * <i>Controller</i> é a camada encarregada de tratar as entradas fornecidas pelo usuário em ações previamente estabelecidas pelo sistema. Ela também terá a principal ação no gerenciamento das <i>models</i>, sendo a precursora ao fazer as comunicações da <i>model</i> com a <i>DAO</i>.
+ * <i>DAO</i> (<i>Data Access Object</i>)  é um padrão de projeto onde um objeto provê de uma interface que abstrai e encapsula os mecanismos de acesso a dados escondendo os detalhes de sua origem dos dados.
 
 ![untitled diagram](https://cloud.githubusercontent.com/assets/26297247/24684355/ba82a1f8-197b-11e7-8b85-564ba019cdf5.jpg)
 
@@ -131,7 +132,7 @@ As metas do projeto são:
 ## 4.3 Descrição de Casos de Uso
 
  * UC01: Cadastrar usuário - Gerência dos dados de cadastro do usuário, como <i>username</i> (nome de usuário), senha e <i>email</i>. 
- * UC02: Gerenciar login - Permite ao usuário a realização <i>login>/i> e <i>logout</i>, ou seja, entrar e sair do sistema.
+ * UC02: Gerenciar <i>login</i> - Permite ao usuário a realização <i>login>/i> e <i>logout</i>, ou seja, entrar e sair do sistema.
  * UC03: Visualizar dados da sala - Visualização dos dados da sala, como alunos cadastrados, notas e distribuição de grupos.
  * UC04: Gerenciar salas - Este caso de uso permite que o usuário Professor crie e edite as opções para a criação de sala, nota de corte, organização de grupos e pontos de acréscimo para ajudantes.  
  * UC05: Atualização de notas dos ajudados - Os usuários Monitor ou Professor atualiza as notas dos alunos ajudados nas tabelas.
@@ -148,7 +149,7 @@ As metas do projeto são:
 
 ![diagrama de pacotes](https://cloud.githubusercontent.com/assets/26308278/24575617/81346186-1681-11e7-8e9e-22b94584f9d9.jpg)
 
-<p align="justify"> &emsp;&emsp;O modelo MVC pode ser claramente visualizado no pacote <i>java/fga/mds/gpp/trezentos</i>, no qual percebe-se os pacotes <i>Model, View, Controller e DAO</i>. Para melhor esclarecimento, será explicitado os pacotes representados no diagrama de pacotes:</p>
+<p align="justify"> &emsp;&emsp;O modelo <i>MVC</i> pode ser claramente visualizado no pacote <i>java/fga/mds/gpp/trezentos</i>, no qual percebe-se os pacotes <i>Model, View, Controller e DAO</i>. Para melhor esclarecimento, será explicitado os pacotes representados no diagrama de pacotes:</p>
 
 * O pacote <i>Model</i> apresentará as classes que servirão como modelo para as entidades da aplicação e suas respectivas regras de negócio.
 
@@ -156,7 +157,7 @@ As metas do projeto são:
 
 * No <i>Controller</i>, temos as classes que definem as regras de negócio do aplicativo, além de fazer uma ligação entre a <i>Model</i> e a <i>View</i>.
 
-* Contém na DAO as classes responsáveis por fazer a ligação entre a aplicação e o banco de dados/API. Realizando funções como <i>requester</i> (sincronização de dados) e <i>persister</i> (persistência de dados).
+* Contém na <i>DAO</i> as classes responsáveis por fazer a ligação entre a aplicação e o banco de dados/<i>API</i>. Realizando funções como <i>requester</i> (sincronização de dados) e <i>persister</i> (persistência de dados).
 
 * No pacote res temos os recursos de visualização utilizados pela aplicação.
 

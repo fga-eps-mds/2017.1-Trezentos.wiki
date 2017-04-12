@@ -2,6 +2,7 @@
 
 * :white_check_mark: [Folha de Estilo](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Folhas-de-Estilo)
 * :white_check_mark: [Atas de Reunião](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Atas-de-Reuni%C3%A3o)
+* :white_check_mark: [Atas de Dojo](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Atas-de-Dojo)
 * :white_check_mark: [Política de Trabalho](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Pol%C3%ADtica-de-Trabalho)
 * :ballot_box_with_check: [Rastreabilidade dos Requisitos]()
 
@@ -24,7 +25,7 @@
 * :ballot_box_with_check: [Plano de Gerenciamento de Configuração de Software]()
 * :ballot_box_with_check: [Plano de Gerenciamento da Qualidade](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Qualidade)
   * :ballot_box_with_check: [Relatório de Métricas]()
-* :ballot_box_with_check: [Plano de Gerenciamento dos Custos]()
+* :white_check_mark: [Plano de Gerenciamento dos Custos](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-dos-Custos)
   * :ballot_box_with_check: [Registro de Custos]()
 * :ballot_box_with_check: [Plano de Melhoria de Processos]()
 
@@ -34,7 +35,8 @@
 * :white_check_mark: [Documento de Arquitetura](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Documento-de-Arquitetura)
 * :white_check_mark: [Especificação Suplementar](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 * :white_check_mark: [Especificação de Casos de Uso](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso)
- * :white_check_mark: [Diagrama de Caso de Uso](https://cloud.githubusercontent.com/assets/21064965/24588304/285f9cd0-179c-11e7-88fa-541ce29d42d5.jpg)
+ * :white_check_mark: [Diagrama de Caso de Uso](https://cloud.githubusercontent.com/assets/18364727/24924059/e2b5100e-1ec9-11e7-927c-24d125df2257.jpg)
+ * :white_check_mark: [Diagrama de Classe](https://cloud.githubusercontent.com/assets/18364727/24933057/b6deed26-1eea-11e7-8193-5f8458b105d8.jpg)
  * :white_check_mark: [Protótipos](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Prot%C3%B3tipos)
 * :white_check_mark: [Especificação de Casos de Teste](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Teste)
 * :ballot_box_with_check: [Relatório de Teste]()
