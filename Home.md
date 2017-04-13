@@ -1,21 +1,33 @@
-# Trezentos
+# RedCup
 
-![trezentos](https://cloud.githubusercontent.com/assets/8144779/24085533/e6950df4-0cdc-11e7-8770-1b8021d90f01.png)
 
-<p align="justify"> &emsp;&emsp; 
-O Red Cup trabalha com a revenda de ingressos de show, festa e diversos eventos, sendo assim, funciona como um mediador, que liga o vendedor ao comprador. O nome teve inspiração nas festas americanas que, usualmente utiliza copos vermelhos para as bebidas. Esse copo possui várias demarcações em seu corpo, que representa o ideal para tomar se cada tipo de bebidas diferentes. Sendo assim, levando em consideração este conceito, o projeto RedCup busca atingir todos os públicos possíveis.
-A visão que tivemos é que, atualmente não possui uma plataforma própria para revenda de ingressos, fazendo com que os vendedores anunciem em redes sociais ou viram cambistas, que não possui esse objetivo.
-O projeto foi desenvolvido primeiramente para plataforma android, feito com o auxílio da ferramenta android Studio,  sendo facilmente expansível para web, podendo ser de fácil acesso para qualquer pessoa.
-</p>
+
+<p align="justify"> &emsp;&emsp; A metodologia Trezentos criado em meados de 2013 é baseado em aprendizagem ativa e colaborativa e suas experiências na esfera acadêmica demostraram que o índice de aprovação melhorou de 50 para 95% em uma disciplina do ciclo básico da área das engenharias e foi possível despertar o olhar do estudante para o colega com dificuldades de aprendizagem. Com essas assertivas em mente, o projeto Trezentos mobile visa facilitar a aplicação do método de mesmo nome, bem como facilitar o acesso à informação a seu respeito.</p>
 
 ## Equipe
+
+### Gestão
+|                 Nome                 | Disciplina |            Email            |        GitHub       |
+|:------------------------------------:|:----------:|:---------------------------:|:-------------------:|
+| Cecilia França Dib de Oliveira Bessa |     GPP    |  [ceciliabessa@hotmail.com]() |    [@ceciliadib](https://github.com/ceciliadib)    |
+|      Elmar Roberto Caixeta Filho     |     GPP    |     [elmarunb@gmail.com]()    |   [@elmarroberto](https://github.com/elmarroberto)   |
+|       Gabriel de Souza Clímaco       |     GPP    | [gabrielsclimaco@gmail.com]() |  [@gabrielsclimaco](https://github.com/gabrielsclimaco) |
+|  Júlio César Xavier Portela de Souza |     GPP    |   [julioxavierr@gmail.com]()  |   [@julioxavierr](https://github.com/julioxavierr)   |
+|    Maria Carolina Machado Ferreira   |     GPP    |    [carol.mf14@gmail.com]()   | [@carolinaferreira](https://github.com/carolinaferreira) |
 
 ### Desenvolvimento
 |               Nome               | Disciplina |               Email               |       GitHub       |
 |:--------------------------------:|:----------:|:---------------------------------:|:------------------:|
-|  Ana Carolina Carvalho da Silva  |     DS    | [anacarolinacsilva@outlook.com]() |   [@anacarolcs](https://github.com/anacarolcs)  |
-|       Arthur Barbosa Diniz       |     DS    |     [arthurbdiniz@gmail.com]()    |  [@arthurbdiniz](https://github.com/arthurbdiniz) |
-|      Bruno Oliveira Dantas     |     DS    |          |     |
-| Nicaçio Arruda Bezerra Neto |     DS    |  |    |
+|  Ana Carolina Carvalho da Silva  |     MDS    | [anacarolinacsilva@outlook.com]() |   [@anacarolcs](https://github.com/anacarolcs)  |
+|       Arthur Barbosa Diniz       |     MDS    |     [arthurbdiniz@gmail.com]()    |  [@arthurbdiniz](https://github.com/arthurbdiniz) |
+|      Bruna Pinos de Oliveira     |     MDS    |     [bruna.pinos@gmail.com]()     |   [@brunapinos](https://github.com/brunapinos)  |
+| Guilherme Augusto Nunes da Silva |     MDS    |  [guilherme.francais@gmail.com]() |   [@guiaugusto](https://github.com/guiaugusto)  |
+|    Guilherme Guimarães Lacerda   |     MDS    |     [guiglacerda@gmail.com]()     |   [@guilacerda](https://github.com/guilacerda)  |
+|     Ícaro Pereira de Oliveira    |     MDS    |       [icarooliv2@gmail.com]()    |   [@icarooliv](https://github.com/icarooliv)   |
+|       Weyler Almeida Gomes       |     MDS    |       [weyler180@gmail.com]()     | [@weyleralmeida](https://github.com/weyleralmeida) |
 
-
+### Coaches
+|               Nome              | Disciplina |             Email            |       GitHub      |
+|:-------------------------------:|:----------:|:----------------------------:|:-----------------:|
+|     João Vitor Araujo Moura     |     GPP    |  [joao18araujo@gmail.com]()  | [@joao18araujo](https://github.com/joao18araujo) |
+| Mateus Manuel Rodrigues Bezerra |     MDS    | [mateusmanuel21@gmail.com]() | [@mateusmanuel](https://github.com/mateusmanuel) |
