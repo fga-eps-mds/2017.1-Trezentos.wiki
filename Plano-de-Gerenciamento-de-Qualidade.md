@@ -3,6 +3,7 @@
 |    Data    | Versão |        Descrição        |       Autor     |
 |:----------:|:------:|:-----------------------:|:---------------:|
 | 06/04/2017 |  1.0   |  Estrutura de Tópicos e definição da Metodologia   | Júlio Xavier |
+| 13/04/2017 | 1.0 | Atualização e introdução sobre PSM | Júlio Xavier |
 
 ----
 
@@ -36,7 +37,7 @@
 
 
 # 3. Métricas de código
-
+	
 
 
 # 4. Ferramentas
@@ -44,7 +45,8 @@
 
 # 5. PSM
 
-
+	<p align="justify">&emsp;&emsp; Practical Software and Systems Measurement (PSM) é uma abordagem que surgiu a partir de uma iniciativa do Departamento da Defesa norte-americano, é destinada aos gerentes de projetos de software e utilizada para o gerenciamento a partir de fatos. </p>
+	<p align="justify">&emsp;&emsp; Segundo Barry Boehm, o PSM é baseado em décadas de experiência de dezenas de organizações, no aprendizado da melhor forma de implementação de um programa de medição de software. Seus princípios e práticas tem sido usados, com sucesso, em uma ampla variedade de projetos com ênfase em software. </p>
 
 
 
