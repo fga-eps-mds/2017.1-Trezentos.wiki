@@ -11,7 +11,8 @@
 | 01/04/2017 | 1.6 | Finalização do tópico 1.5 | Bruna Pinos, Weyler Almeida, Guilherme Augusto |
 | 04/04/2017 | 1.7 | Alterando o Diagrama de Arquitetura e modificando o tópico 3 | Guilherme Guimarães Lacerda |
 | 05/04/2017 | 1.8 | Revisão Textual | Bruna Pinos |
-| 09/04/2017 | 1.8 | Revisão do documento | Ana Carolina Carvalho |
+| 09/04/2017 | 1.9 | Revisão do documento | Ana Carolina Carvalho |
+| 15/04/2017 | 2.0 | Atualização do diagrama de caso de uso | Guilherme Lacerda e Weyler Almeida  | 
 
 # Sumário
 
@@ -127,7 +128,7 @@ As metas do projeto são:
 
 ## 4.2 Diagrama de Casos de Uso
 
-![diagrama de casos de uso](https://cloud.githubusercontent.com/assets/21064965/24588304/285f9cd0-179c-11e7-88fa-541ce29d42d5.jpg)
+![diagrama de casos de uso](https://cloud.githubusercontent.com/assets/26297247/25066014/bca4e1c6-21f0-11e7-8b3d-4075dc0b2fa1.png)
 
 ## 4.3 Descrição de Casos de Uso
 
