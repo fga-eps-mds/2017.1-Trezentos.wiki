@@ -11,13 +11,13 @@
 
 [1. Metodologia](#1-metodologia)
 
-[2. Inspeção e Validação dos Artefatos](#2-inspeção-e-validação-dos-artefatos)
+[2. GQM](#2-gqm)
 
-[3. Métricas de código](#3-métricas-de-código)
+[3. Inspeção e Validação dos Artefatos](#3-inspeção-e-validação-dos-artefatos)
 
-[4. Ferramentas](#4-ferramentas)
+[4. Métricas de código](#4-métricas-de-código)
 
-[5. GQM](#5-gqm)
+[5. Ferramentas](#5-ferramentas)
 
 [6. Referências](#6-referências)
 
@@ -30,20 +30,7 @@
 <p align="justify">&emsp;&emsp;  Para ser útil na prática, uma métrica de software deve ser simples e computável, persuasiva, consistente e objetiva. Ela deve ser independente da linguagem de programação e fornecer um retorno eficaz. (Pressman, 2011) </p>
 <p align="justify">&emsp;&emsp;   </p>
 
-
-
-# 2. Inspeção e Validação dos Artefatos
-<p align="justify">&emsp;&emsp;</p>
-
-
-# 3. Métricas de código
-	
-
-
-# 4. Ferramentas
-
-
-# 5. PSM
+# 2. PSM
 
 <p align="justify">&emsp;&emsp; Practical Software and Systems Measurement (PSM) é uma abordagem que surgiu a partir de uma iniciativa do Departamento da Defesa norte-americano, é destinada aos gerentes de projetos de software e utilizada para o gerenciamento a partir de fatos. Tem como alvo especificar uma série de práticas, ferramentas e serviços. </p>
 <p align="justify">&emsp;&emsp; Segundo Barry Boehm, o PSM é baseado em décadas de experiência de dezenas de organizações, no aprendizado da melhor forma de implementação de um programa de medição de software. Seus princípios e práticas tem sido usados, com sucesso, em uma ampla variedade de projetos com ênfase em software. </p>
@@ -51,5 +38,21 @@
 
 
 
+# 3. Inspeção e Validação dos Artefatos
+<p align="justify">&emsp;&emsp;</p>
+
+
+# 4. Métricas
+	
+
+
+# 5. Ferramentas
+
+## 4.1 SonarQube 
+<p align="justify">&emsp;&emsp; SonarQube é uma plataforma <i>open-source</i> utilizada para gerenciar a qualidade do código-fonte, possibilitando um grande número de métricas de software, e ainda apontando uma série possível de <i>bugs</i>.</p>
+
+
 
 # 6. Referências
+
+https://umovme.cc/2013/09/02/analise-de-codigo-utilizando-sonarqube/
