@@ -58,7 +58,7 @@ Disponível em: <http://www.funpar.ufpr.br:8080/rup/process/modguide/md_brule.ht
 
  >[4.5 UC05 - Atualização de notas dos ajudados](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/UC05---Atualiza%C3%A7%C3%A3o-de-notas-dos-ajudados)
 
- >[4.6 UC06 - Afiliação de alunos na turma](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/UC06---Afilia%C3%A7%C3%A3o-de-alunos-na-turma)
+ >[4.6 UC06 - Afiliação de alunos na sala](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/UC06---Afilia%C3%A7%C3%A3o-de-alunos-na-turma)
 
  >[4.7 UC07 - Definir grupos de estudo](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/UC07-Definir-grupos-de-estudo)
 
