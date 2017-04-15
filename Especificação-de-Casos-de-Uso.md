@@ -10,8 +10,9 @@
 | 26/03/2017 | 1.5 | Finalização do tópico 2 e 4 nos casos de uso de 1 a 9 | Todos |
 | 31/03/2017 | 1.6 | Finalização do tópico 4 e inclusão do diagrama de casos de uso | Guilherme Augusto | 
 | 31/03/2017 | 1.7 | Revisão do documento e adaptação de dados incorretos | Guilherme Augusto, Bruna Pinos |
-| 05/04/2017 |   1.1  | Alteração no formato textual | Bruna Pinos e Guilherme Lacerda  | 
-| 09/04/2017 |   1.1  | Revisão do documento | Ana Carolina Carvalho  | 
+| 05/04/2017 |   1.8  | Alteração no formato textual | Bruna Pinos e Guilherme Lacerda  | 
+| 09/04/2017 |   1.9  | Revisão do documento | Ana Carolina Carvalho  | 
+| 15/04/2017 |   2.0  | Atualização do diagrama de caso de uso | Guilherme Lacerda e Weyler Almeida  | 
 ***
 
 # Sumário
@@ -43,7 +44,7 @@ Disponível em: <http://www.funpar.ufpr.br:8080/rup/process/modguide/md_brule.ht
 
 # 3. Diagrama de Casos de Uso
 
-![diagrama de casos de uso](https://cloud.githubusercontent.com/assets/21064965/24588304/285f9cd0-179c-11e7-88fa-541ce29d42d5.jpg)
+![diagrama de casos de uso](https://cloud.githubusercontent.com/assets/26297247/25065966/d81c11b4-21ef-11e7-91fd-126647337d5b.png)
 
 # 4. Especificação de Casos de Uso
 
