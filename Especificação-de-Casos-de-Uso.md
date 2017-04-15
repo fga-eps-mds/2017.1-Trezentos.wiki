@@ -62,7 +62,7 @@ Disponível em: <http://www.funpar.ufpr.br:8080/rup/process/modguide/md_brule.ht
 
  >[4.7 UC07 - Definir grupos de estudo](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/UC07-Definir-grupos-de-estudo)
 
- >[4.8 UC08 - Avaliação da ajuda](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/UC08-Avalia%C3%A7%C3%A3o-da-ajuda)
+ >[4.8 UC08 - Avaliar a ajuda](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/UC08-Avaliar-a-ajuda)
 
  >[4.9 UC09 - Visualizar informações da metodologia Trezentos](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/UC09-Visualizar-informa%C3%A7%C3%B5es-da-metodologia-Trezentos)
 
