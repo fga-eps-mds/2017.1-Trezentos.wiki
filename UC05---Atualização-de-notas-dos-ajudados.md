@@ -3,7 +3,9 @@
 |    Data    | Versão |              Modificação              |               Autor              |
 |:----------:|:------:|:-------------------------------------:|:--------------------------------:|
 | 25/03/2017 |   1.0  | Criação e elaboração do Caso de Uso 05 | Arthur Diniz, Guilherme Augusto e Weyler Almeida |
-| 05/04/2017 |   1.1  | Alteração no formato textual | Bruna Pinos e Guilherme Lacerda  | 
+| 05/04/2017 |   1.1  | Alteração no formato textual | Bruna Pinos e Guilherme Lacerda  |
+| 15/04/2017 |   1.2  | Atualização do fluxo de exceção | Guilherme Lacerda e Weyler Almeida | 
+ 
 # Sumário
 
 [1. Descrição](#1-descrição)
@@ -55,17 +57,22 @@ O professor deve estar cadastrado (UC-01), logado (UC-02) no sistema, ter criado
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
+|       | Não se aplica. |
 
 ## 4.3 Fluxo de exceção
 
+FE01 - Dados inválidos	
+
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
-| P-01  | O sistema identifica dados inválidos no P-04 do Fluxo básico. |
-| P-02  | O sistema volta para o P-02 do Fluxo básico. |
+| P-01  | O sistema identifica dados inválidos. | P-04 do Fluxo básico |
+| P-02  | O sistema volta para o P-02 do Fluxo básico. | P-02 do Fluxo básico |
 
 # 5. Regras de negócio
 
-Não se aplica.
+| ID | Descrição | Passo do Fluxo Associado |
+|:-----:|:---------:|:-----------:|
+|       | Não se aplica. |
 
 # 6. Pós-Condições
 

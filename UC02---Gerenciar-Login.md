@@ -4,6 +4,8 @@
 |:----------:|:------:|:-------------------------------------:|:--------------------------------:|
 | 24/03/2017 |   1.0  | Criação e elaboração do Caso de Uso 02 | Arthur Diniz e Guilherme Augusto |
 | 05/04/2017 |   1.1  | Alteração no formato textual | Bruna Pinos e Guilherme Lacerda  | 
+| 15/04/2017 |   1.2  | Atualização do fluxo alternativo e de exceção | Guilherme Lacerda e Weyler Almeida | 
+
 
 # Sumário
 
@@ -53,14 +55,25 @@ O usuário deve iniciar o aplicativo e realizar o cadastro (UC-01).
 
 ## 4.2 Fluxo alternativo
 
-Não se aplica
-
-## 4.3 Fluxo de exceção
+FA01 - Conexão via Facebook
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
-| P-01  | O sistema verifica que o e-mail e a senha são inválidos ou que o e-mail já consta na base de dados. | P-02 do Fluxo básico |
-| P-02  | O sistema retorna ao passo P-02 do Fluxo básico. | P-02 do Fluxo básico |
+| P-01  | O usuário clica no botão de “logar” via Facebook. |
+| P-02  | O aplicativo redireciona o usuário para a página do Facebook, para que possa ser aceito o termo de cadastro. |
+| P-03  | O sistema obtém os dados do Facebook do usuário. |
+| P-04  | O sistema valida os dados obtidos. |
+| P-05  | O usuário é redirecionado para a tela principal do aplicativo. |
+
+## 4.3 Fluxo de exceção
+
+FE01 - Login inválido
+
+| Passo | Descrição | Referências |
+|:-----:|:---------:|:-----------:|
+| P-01  | O usuário clica no botão de “logar” via Facebook. | P-04 do Fluxo básico |
+| P-02  | O sistema apresenta uma mensagem de erro ao usuário. |
+| P-03  | O aplicativo redireciona o usuário para a página do Facebook, para que possa ser aceito o termo de cadastro. | P-02 do Fluxo básico |
 
 
 # 5. Regras de negócio
