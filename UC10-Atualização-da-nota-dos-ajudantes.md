@@ -54,6 +54,8 @@ O aluno ajudado que vai avaliar o aluno ajudante, tem que ter feito a prova corr
 
 ## 4.2 Fluxo alternativo
 
+FA01 - Alteração das notas realizada pelo monitor
+
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
 | P-01  | Monitor entrará na sala desejada. |
@@ -65,15 +67,15 @@ FE01 - Professor atualizando as notas
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
-| P-01  | Professor entrará na sala desejada. |
-| P-02  | Professor entrará em cada grupo e fará a alteração das notas. Porém ele altera a nota de um outro aluno incorretamente. |
+| P-01  | Professor entrará na sala desejada. | P-01 do Fluxo básico |
+| P-02  | Professor entrará em cada grupo e fará a alteração das notas. Porém ele altera a nota de um outro aluno incorretamente. | P-02 do Fluxo básico |
 
 FE02 - Monitor atualizando as notas
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
-| P-01  | Monitor entrará na sala desejada. |
-| P-02  | Monitor entrará em cada grupo e fará a alteração das notas Porém ele altera a nota de um outro aluno incorretamente. |
+| P-01  | Monitor entrará na sala desejada. | P-01 do FA01 |
+| P-02  | Monitor entrará em cada grupo e fará a alteração das notas Porém ele altera a nota de um outro aluno incorretamente. | P-02 do FA01 |
 
 # 5. Regras de negócio
 
