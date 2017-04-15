@@ -4,6 +4,7 @@
 |:----------:|:------:|:-------------------------------------:|:--------------------------------:|
 | 24/03/2017 |   1.0  | Criação e elaboração do Caso de Uso 01 | Arthur Diniz e Guilherme Augusto |
 | 05/04/2017 |   1.1  | Alteração no formato textual | Bruna Pinos e Guilherme Lacerda  | 
+| 15/04/2017 |   1.2  | Atualização do fluxo básico e alternativo | Guilherme Lacerda e Weyler Almeida  | 
 
 # Sumário
 
@@ -50,26 +51,23 @@
 | P-02  | Nesta tela será pedido o preenchimento dos campos referentes ao e-mail, nome, senha e sua confirmação |
 | P-03  | O usuário preenche os dados e aperta no botão registrar. |
 | P-04  | O sistema valida os campos digitados. |
+| P-05  | O usuário cadastrado é redirecionado para a tela principal do aplicativo. |
 
 ## 4.2 Fluxo alternativo
 
-FA01 - Conexão via Facebook
-
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
-| P-01  | O usuário clica no botão de registrar-se via <i>Facebook</i>. |
-| P-02  | O aplicativo redireciona o usuário para a página do <i>Facebook</i>, para que possa ser aceito o termo de cadastro. |
-| P-03  | O sistema obtém os dados do <i>Facebook</i> do usuário. |
-| P-04  | O sistema valida os dados obtidos. | 
+|       | Não se aplica. |
 
 ## 4.3 Fluxo de exceção
 
-FA02 - Cadastro inválido
+FE01 - Cadastro inválido
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
-| P-01  | O sistema verifica se o e-mail e a senha são inválidos ou se o e-mail já consta na base de dados. |
-| P-02  | O sistema retorna ao passo P-02 do Fluxo básico. | P-02 do fluxo básico |
+| P-01  | O sistema verifica se o e-mail e a senha são inválidos. |
+| P-02  | O sistema apresenta uma mensagem de erro, relacionado ao dado incorreto e/ou inválido, ao usuário. |
+| P-03  | O sistema retorna ao passo P-02 do Fluxo básico. | P-02 do fluxo básico |
 
 # 5. Regras de negócio
 
