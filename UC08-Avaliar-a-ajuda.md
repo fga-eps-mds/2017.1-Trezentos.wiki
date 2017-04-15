@@ -53,6 +53,8 @@ O usuário deve ter uma conta criada (UC-01) e deve estar logado no aplicativo (
 
 ## 4.2 Fluxo alternativo
 
+FA01 -  Professor ou monitor realiza a avaliação do aluno
+
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
 | P-01  | Professor ou o monitor realiza o login. |
@@ -61,10 +63,13 @@ O usuário deve ter uma conta criada (UC-01) e deve estar logado no aplicativo (
 
 ## 4.3 Fluxo de exceção
 
+FE01 - Avaliação não realizada
+
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
 | P-01  | Aluno realiza o login. |
-| P-02  | Aluno ignora o aviso de avaliação e finaliza o aplicativo. |
+| P-02  | Aluno não avalia o(s) ajudante(s). | P-01 do Fluxo básico |
+| P-03  | O sistema ignora a avaliação não realizada pelo aluno para o cálculo de acréscimo. |
 
 # 5. Regras de negócio
 
