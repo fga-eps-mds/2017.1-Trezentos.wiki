@@ -17,11 +17,11 @@
 
 [2. PSM](#2-psm)
 
-[3. Inspeção e Validação dos Artefatos](#3-inspeção-e-validação-dos-artefatos)
+[3. Ferramentas](#3-ferramentas)
 
-[4. Métricas de código](#4-métricas-de-código)
+[4. Métricas](#4-métricas-de-código)
 
-[5. Ferramentas](#5-ferramentas)
+[5. Inspeção e Validação dos Artefatos](#5-inspeção-e-validação-dos-artefatos)
 
 [6. Referências](#6-referências)
 
@@ -41,8 +41,13 @@
 <p align="justify">&emsp;&emsp; O PSM é um guia de implementação para ISO/IEC 15939 e Medição e Análise nos níveis 2/3 da CMMI. </p>
 
 
-# 3. Inspeção e Validação dos Artefatos
-<p align="justify">&emsp;&emsp;</p>
+# 3. Ferramentas
+
+## 3.1 SonarQube 
+<p align="justify">&emsp;&emsp; SonarQube é uma plataforma <i>open-source</i> utilizada para gerenciar a qualidade do código-fonte, possibilitando um grande número de métricas de software, e ainda apontando uma série possível de <i>bugs</i>.</p>
+
+## 3.2 Google Sheets
+<p align="justify">&emsp;&emsp; Ferramenta utilizada para criar planilhas utilizadas para auxiliar o acompanhamento do trabalho dos membros da equipe em horas. </p>
 
 
 # 4. Métricas
@@ -74,7 +79,7 @@
   </tr>
   <tr>
     <td class="tg-031e">Dependência e confiabilidade</td>
-    <td class="tg-yw4l">7. <i>Bugs</i><br>8. <i>Public API>/i><br>9. Cobertura de código</td>
+    <td class="tg-yw4l">7. <i>Bugs</i><br>8. <i>Public API</i><br>9. Cobertura de código</td>
   </tr>
   <tr>
     <td class="tg-yw4l">Documentação</td>
@@ -91,12 +96,8 @@
   </tr>
 </table>
 
-# 5. Ferramentas
-
-## 5.1 SonarQube 
-<p align="justify">&emsp;&emsp; SonarQube é uma plataforma <i>open-source</i> utilizada para gerenciar a qualidade do código-fonte, possibilitando um grande número de métricas de software, e ainda apontando uma série possível de <i>bugs</i>.</p>
-
-
+# 5. Inspeção e Validação dos Artefatos
+<p align="justify">&emsp;&emsp;</p>
 
 # 6. Referências
 
