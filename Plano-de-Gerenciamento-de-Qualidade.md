@@ -1,9 +1,13 @@
+
+
 # Histórico de Revisão
 
 |    Data    | Versão |        Descrição        |       Autor     |
 |:----------:|:------:|:-----------------------:|:---------------:|
 | 06/04/2017 |  1.0   |  Estrutura de Tópicos e definição da Metodologia   | Júlio Xavier |
-| 13/04/2017 | 1.0 | Atualização e introdução sobre PSM | Júlio Xavier |
+| 13/04/2017 | 1.1 | Atualização e introdução sobre PSM | Júlio Xavier |
+| 14/04/2017 | 1.2 | Tabela de métricas | Cecilia Dib |
+
 
 ----
 
@@ -45,17 +49,47 @@
 	
 <p align="justify">&emsp;&emsp;   Com base nas medidas sugeridas pelo PSM, foram listados indicadores que serão medidos no projeto, apresentados na Tabela 1. </p>
 
-| Objetivo               | Categoria                          | Indicadores                                  |
-|------------------------|------------------------------------|----------------------------------------------|
-| Qualidade do produto   | Com relação às funcionalidades     | 1. Defeitos 2. Código duplicado              |
-|                        | Suportabilidade e manutenibilidade | 3. Complexidade ciclomática                  |
-|                        | Portabilidade                      | 4. Aderência a padrões                       |
-|                        | Eficiência                         | 5. Tempo 6. Desempenho técnico               |
-|                        | Dependência e confiabilidade       | 7. Bugs 8. Public API 9. Cobertura de código |
-|                        | Documentação                       | 10. Linhas comentadas                        |
-| Desempenho de processo | Eficiência                         | 11. Produtividade                            |
-|                        | Efetividade                        | 12. Retrabalho                               |
-
+<table class="tg">
+  <tr>
+    <th class="tg-wsnc">Objetivo</th>
+    <th class="tg-wsnc">Categoria</th>
+    <th class="tg-v7c1">Indicadores</th>
+  </tr>
+  <tr>
+    <td class="tg-e3zv" rowspan="6">Qualidade do produto</td>
+    <td class="tg-031e">Com relação às funcionalidades</td>
+    <td class="tg-yw4l">1. Defeitos<br>2. Código duplicado</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">Suportabilidade e manutenibilidade</td>
+    <td class="tg-yw4l">3. Complexidade ciclomática</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">Portabilidade</td>
+    <td class="tg-yw4l">4. Aderência a padrões</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">Eficiência<br></td>
+    <td class="tg-yw4l">5. Tempo<br>6. Desempenho técnico</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">Dependência e confiabilidade</td>
+    <td class="tg-yw4l">7. <i>Bugs</i><br>8. <i>Public API>/i><br>9. Cobertura de código</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Documentação</td>
+    <td class="tg-yw4l">10. Linhas comentadas</td>
+  </tr>
+  <tr>
+    <td class="tg-9hbo" rowspan="2">Desempenho de processo</td>
+    <td class="tg-yw4l">Eficiência</td>
+    <td class="tg-yw4l">11. Produtividade</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Efetividade</td>
+    <td class="tg-yw4l">12. Retrabalho</td>
+  </tr>
+</table>
 
 # 5. Ferramentas
 
