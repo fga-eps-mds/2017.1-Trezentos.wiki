@@ -4,8 +4,10 @@
 |:----------:|:------:|:-------------------------------------:|:--------------------------------:|
 | 24/03/2017 |   1.0  | Criação e elaboração do Caso de Uso 03 | Weyler Almeida |
 | 25/03/2017 |   1.1  | Alteração no Fluxo de Exceção         | Ana Carolina Carvalho            |
-| 26/03/2017          | 1.1       |   Alteração nos tópicos 3, 4, 5 e 6                                    |                                  Todos |
-| 05/04/2017 |   1.1  | Alteração no formato textual | Bruna Pinos e Guilherme Lacerda  | 
+| 26/03/2017 |   1.2  | Alteração nos tópicos 3, 4, 5 e 6 | Todos |
+| 05/04/2017 |   1.3  | Alteração no formato textual | Bruna Pinos e Guilherme Lacerda  |
+| 15/04/2017 |   1.4  | Atualização das referências do fluxo alternativo | Guilherme Lacerda e Weyler Almeida  | 
+ 
 
 # Sumário
 
@@ -63,8 +65,8 @@ FA01 - Edição de informações da sala
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
-| P-01  | O professor solicita a edição de informações da sala. |
-| P-02  | Uma página de edição com as informações da sala é aberta. |
+| P-01  | O professor solicita a edição de informações da sala. | P-06 do Fluxo básico |
+| P-02  | Uma página de edição com as informações da sala é aberta. | 
 | P-03  | O professor realiza as devidas modificações. |
 | P-04  | O sistema valida as modificações. |
 
@@ -72,7 +74,7 @@ FA02 - Criação de novas prova
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
-| P-01  | O professor solicita a criação de uma nova prova para a sala. |
+| P-01  | O professor solicita a criação de uma nova prova para a sala. | P-04 do Fluxo básico |
 | P-02  | É solicitado a inserção do nome da prova, a nota de corte e a nota de acréscimo. |
 | P-03  | O sistema valida os dados e cria a prova. |
 
@@ -80,7 +82,7 @@ FA03 - Edição de informações da prova
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
-| P-01  | O professor solicita a edição de informações da prova. |
+| P-01  | O professor solicita a edição de informações da prova. | P-05 do Fluxo básico |
 | P-02  | Uma página de edição com as informações da prova é aberta. |
 | P-03  | O professor realiza as devidas modificações. |
 | P-04  | O sistema valida as modificações. |
@@ -89,7 +91,7 @@ FA04 - Exclusão da sala
 
 | Passo | Descrição | Referências |
 |:-----:|:---------:|:-----------:|
-| P-01  | O professor solicita para que o sistema exclua  sua sala. |
+| P-01  | O professor solicita para que o sistema exclua  sua sala. | P-07 do Fluxo básico |
 | P-02  | O sistema pede a confirmação da ação. |
 | P-03  | O professor confirma a ação. |
 | P-04  | O sistema exclui a sala. |
@@ -103,7 +105,9 @@ FA04 - Exclusão da sala
 
 # 5. Regras de negócio
 
-Não se aplica.
+| ID | Descrição | Passo do Fluxo Associado |
+|:-----:|:---------:|:-----------:|
+|       | Não se aplica. |
 
 # 6. Pós-Condições
 
