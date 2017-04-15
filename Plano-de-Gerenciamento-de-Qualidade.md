@@ -38,6 +38,18 @@
 
 # 3. Métricas de código
 	
+<p align="justify">&emsp;&emsp;   Com base nas medidas sugeridas pelo PSM, foram listados indicadores que serão medidos no projeto, apresentados na Tabela 1. </p>
+
+| Objetivo               | Categoria                          | Indicadores                                  |
+|------------------------|------------------------------------|----------------------------------------------|
+| Qualidade do produto   | Com relação às funcionalidades     | 1. Defeitos 2. Código duplicado              |
+|                        | Suportabilidade e manutenibilidade | 3. Complexidade ciclomática                  |
+|                        | Portabilidade                      | 4. Aderência a padrões                       |
+|                        | Eficiência                         | 5. Tempo 6. Desempenho técnico               |
+|                        | Dependência e confiabilidade       | 7. Bugs 8. Public API 9. Cobertura de código |
+|                        | Documentação                       | 10. Linhas comentadas                        |
+| Desempenho de processo | Eficiência                         | 11. Produtividade                            |
+|                        | Efetividade                        | 12. Retrabalho                               |
 
 
 # 4. Ferramentas
