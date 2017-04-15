@@ -11,7 +11,7 @@
 
 [1. Metodologia](#1-metodologia)
 
-[2. GQM](#2-gqm)
+[2. PSM](#2-psm)
 
 [3. Inspeção e Validação dos Artefatos](#3-inspeção-e-validação-dos-artefatos)
 
@@ -37,7 +37,11 @@
 <p align="justify">&emsp;&emsp; O PSM é um guia de implementação para ISO/IEC 15939 e Medição e Análise nos níveis 2/3 da CMMI. </p>
 
 
-# 3. Métricas de código
+# 3. Inspeção e Validação dos Artefatos
+<p align="justify">&emsp;&emsp;</p>
+
+
+# 4. Métricas
 	
 <p align="justify">&emsp;&emsp;   Com base nas medidas sugeridas pelo PSM, foram listados indicadores que serão medidos no projeto, apresentados na Tabela 1. </p>
 
@@ -52,17 +56,10 @@
 | Desempenho de processo | Eficiência                         | 11. Produtividade                            |
 |                        | Efetividade                        | 12. Retrabalho                               |
 
-# 3. Inspeção e Validação dos Artefatos
-<p align="justify">&emsp;&emsp;</p>
-
-
-# 4. Métricas
-	
-
 
 # 5. Ferramentas
 
-## 4.1 SonarQube 
+## 5.1 SonarQube 
 <p align="justify">&emsp;&emsp; SonarQube é uma plataforma <i>open-source</i> utilizada para gerenciar a qualidade do código-fonte, possibilitando um grande número de métricas de software, e ainda apontando uma série possível de <i>bugs</i>.</p>
 
 
