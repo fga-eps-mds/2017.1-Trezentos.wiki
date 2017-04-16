@@ -98,6 +98,6 @@ Cada resultado tem um significado específico:
 
 Uma visão completa do cronograma pode ser acessada através do [link](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Cronograma-do-Projeto).
 
-## Referências Bibliográficas
+## 8. Referências
 
 <p align="justify">PMBOK, GUIA. "Um guia do conjunto de conhecimentos em gerenciamento de projetos." <i>Project Management Institute</i>. 2004.</p>
