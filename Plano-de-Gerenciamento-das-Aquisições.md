@@ -4,6 +4,7 @@
 |:----------:|:------:|:-----------------------:|:-----------------:|
 | 28/03/2017 |   1.0  |   Criação e preenchimento dos tópicos  |    Júlio Xavier    |
 | 28/03/2017 |   1.1  |   Revisão do documento  |    Cecilia Dib    |
+| 16/04/2017 |   1.2  |   Revisão do documento  |    Cecilia Dib    |
 
 ----
 
@@ -31,15 +32,16 @@
 	As aquisições do cliente são de competências externas à equipe, sendo de responsabilidade do mesmo.</p>
 
 ## 3. Gerenciamento de mudanças
-<p align="justify"> &emsp;&emsp; A abordagem do gerenciamento de mudanças depende diretamente se a solicitação de mudança parte da própria equipe de gerência ou do <i>stakeholder</i>. Caso parta da própria equipe de gerência, é necessária uma discussão entre os membros para analisar a justificativa da mudança. Já se a proposição partir do <i>stakeholder</i>, a mesma deve ser acatada.
-	Assim que decidida a execução da mudança, faz-se necessário a análise da mudança no orçamento do projeto e a viabilidade da aquisição, logo, replanejando os custos. </p>
+<p align="justify"> &emsp;&emsp; A abordagem do gerenciamento de mudanças depende diretamente se a solicitação de mudança parte da própria equipe de gerência ou do <i>stakeholder</i>. Caso parta da própria equipe de gerência, é necessária uma discussão entre os membros para analisar a justificativa da mudança. Já se a proposição partir do cliente, a mesma deve ser acatada.
+	Para a execução da mudança, faz-se necessário a análise da mudança no orçamento do projeto e a viabilidade da aquisição, logo, replanejando os custos. </p>
 
 
 ## 4. Gerenciamento da Aquisição
 
 <p align="justify"> &emsp;&emsp; O gerenciamento das aquisições será dividido nas fases descritas a seguir. </p>
 
-![untitled diagram 1](https://cloud.githubusercontent.com/assets/15203823/24431573/060067ca-13f3-11e7-9fb2-b3deaed81de0.png)
+![untitled diagram 3](https://cloud.githubusercontent.com/assets/15203823/25074416/8fa0a954-22d0-11e7-89a2-c8dbbf6461b6.png)
+
 
 * <b>Planejar o gerenciamento das aquisições:</b> Será analisada a necessidade e a viabilidade da aquisição, de acordo com o orçamento do projeto. Em seguida, será especificada a abordagem (atividade, métricas e avaliação) e identificados fornecedores em potencial.  
 
