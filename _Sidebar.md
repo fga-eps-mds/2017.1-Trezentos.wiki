@@ -20,6 +20,7 @@
 * :white_check_mark: [Plano de Iteração](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Itera%C3%A7%C3%A3o)
 * :white_check_mark: [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
   * :white_check_mark: [Planejamento de Treinamentos do Projeto](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Planejamento-de-Treinamentos-do-Projeto)
+* :ballot_box_with_check: [Plano de Gerenciamento das Partes Interessadas]()
 * :white_check_mark: [Plano de Gerenciamento dos Riscos](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-dos-Riscos)
   * :white_check_mark: [Registro de riscos](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Registro-de-Riscos)
 * :ballot_box_with_check: [Plano de Gerenciamento de Configuração de Software]()
