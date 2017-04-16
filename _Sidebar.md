@@ -14,7 +14,7 @@
 * :white_check_mark: [Plano de Gerenciamento do Cronograma](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Cronograma)
   * :white_check_mark: [Cronograma do Projeto](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Cronograma-do-Projeto)
 * :white_check_mark: [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
-  * :white_check_mark: <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Registro-das-comunica%C3%A7%C3%B5es">Registro de comunicações</a>
+  * :white_check_mark: <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Registro-das-comunica%C3%A7%C3%B5es">Matriz de Comunicação</a>
 * :white_check_mark: [Plano de Gerenciamento das Aquisições](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-das-Aquisi%C3%A7%C3%B5es)
   * :white_check_mark: [Registro das Aquisições](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Registro-das-Aquisi%C3%A7%C3%B5es)
 * :white_check_mark: [Plano de Iteração](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Itera%C3%A7%C3%A3o)
