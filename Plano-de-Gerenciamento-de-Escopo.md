@@ -21,6 +21,8 @@
 
 [5. Gestão de Mudanças do Escopo](#5-gestão-de-mudanças-do-escopo)
 
+[6. Referências](#6-referencias)
+
 ----
 
 ## 1. Introdução
@@ -68,6 +70,6 @@ O processo de gestão de mudança de escopo pode ser visualizado na imagem abaix
 ![gestao-mudancas](https://cloud.githubusercontent.com/assets/8144779/24177061/b6afd634-0e7e-11e7-88a3-d27278349b61.png)
 
 
-## Referências Bibliográficas
+## 6. Referências
 
 PMBOK, GUIA. "Um guia do conjunto de conhecimentos em gerenciamento de projetos." <i>Project Management Institute</i>. 2004.

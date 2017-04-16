@@ -82,6 +82,8 @@
 
  >> [2.6.5 Planejamento da Próxima Iteração](#265-planejamento-próxima-iteração-5)
 
+ [3. Referências](#3-referências)
+
 ----
 
 ## 1. Objetivo
@@ -364,3 +366,7 @@ Realizar testes;
 
 #### 2.6.5 Planejamento da Próxima Iteração
 * As iterações são finalizadas.
+
+## 3. Referências
+
+PMBOK, GUIA. "Um guia do conjunto de conhecimentos em gerenciamento de projetos." <i>Project Management Institute</i>. 2004.

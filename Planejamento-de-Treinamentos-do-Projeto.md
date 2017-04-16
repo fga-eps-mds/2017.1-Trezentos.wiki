@@ -16,8 +16,6 @@
 
 >[1.2 Visão Geral](#12-visão-geral)
 
->[1.3 Referências Bibliográficas](#13-referências-bibliográficas)
-
 [2. Necessidade de Treinamentos](#2-necessidade-de-treinamentos)
 
 >[2.1 GIT e Configuração de ambiente](#21-git-e-configuração-de-ambiente)
@@ -32,6 +30,8 @@
 
 >[2.6 Testes](#26-testes)
 
+[3. Referências](#13-referências)
+
 ----
 ## 1. Introdução
 ### 1.1. Objetivo
@@ -41,12 +41,6 @@
 ### 1.2. Visão Geral
 
 <p align="justify"> &emsp;&emsp; O documento tem apenas uma parte principal, as Necessidades de Treinamento onde é descrito o porque do treinamento e cada treino detalhado em tópicos.</p>
-
-### 1.3. Referências bibliográficas
-
-* PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: <i>Project Management Institute</i>, 2013.
-* <i>Gamification</i> como criar  experiências de aprendizagem engajadoras; um guia completo: do conceito à prática. Disponível em: [Gamification](https://estrategiasdidaticas.files.wordpress.com/2015/08/gamification.pdf). Acesso em 13 de março de 2017
-* Plano Político Pedagógico da Engenharia de <i>Software</i> - UnB. Versão de 2011 com ênfases. Disponível em: [PPP Engenharia de Software](https://fga.unb.br/articles/0000/1608/ppp-esw-engenharia-de-software-versao-2011-com-enfases-.pdf). Acesso em 13 de março de 2017.
 
 ## 2. Necessidades de Treinamentos
 
@@ -102,3 +96,9 @@
   * Testes unitários
   * Testes automatizados
   * Exercícios práticos
+
+## 3. Referências
+
+* PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: <i>Project Management Institute</i>, 2013.
+* <i>Gamification</i> como criar  experiências de aprendizagem engajadoras; um guia completo: do conceito à prática. Disponível em: [Gamification](https://estrategiasdidaticas.files.wordpress.com/2015/08/gamification.pdf). Acesso em 13 de março de 2017
+* Plano Político Pedagógico da Engenharia de <i>Software</i> - UnB. Versão de 2011 com ênfases. Disponível em: [PPP Engenharia de Software](https://fga.unb.br/articles/0000/1608/ppp-esw-engenharia-de-software-versao-2011-com-enfases-.pdf). Acesso em 13 de março de 2017.

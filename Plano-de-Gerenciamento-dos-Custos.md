@@ -52,7 +52,7 @@
 
 [3. Unidades de Medida e Precisão](#3-unidades-de-medida-e-precisão)
 
-[4. Referências Bibliográficas](#4-referências-bibliográficas)
+[4. Referências](#4-referências)
 
 # 1. Introdução
 
@@ -232,7 +232,7 @@
 |GPP|Reais (R$)|Tempo(horas) de Trabalho x Salário(R$) por tempo|
 |<i>Coach</i>|Reais (R$)|Tempo(horas) de Trabalho x Salário(R$) por tempo|
 
-# 4. Referências Bibliográficas
+# 4. Referências
 
 * <p align="justify">[1] PMI (PROJECT MANAGEMENT INSTITUTE). Um Guia do Conhecimento em Gerenciamento de Projetos (Guia PMBOK®) – Quinta Edição. Newtown Square: Project Management Institute, 2009.</p> 
 * [2] Plano de Gerenciamento dos Custos, Escritório de Projetos - Dispovível em: <<https://escritoriodeprojetos.com.br/plano-de-gerenciamento-dos-custos>> Acessado em 02/04/2017.

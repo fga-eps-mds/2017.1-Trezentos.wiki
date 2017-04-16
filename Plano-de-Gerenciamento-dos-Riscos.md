@@ -40,6 +40,8 @@
 
 [10. Controle e Rastreabilidade](#10-controle-e-rastreabilidade)
 
+[11. Referências](#11-referências)
+
 # 1. Introdução
 
 <p align="justify">O propósito deste documento é identificar e mapear os riscos e as atividades relacionadas a ele e como estas serão estruturadas e executadas no decorrer do projeto. Essa abordagem se dá por necessária pois, na maioria dos projetos de Desenvolvimento de Software, os riscos são eminentes e devem ser gerenciados e controlados, a fim de garantir o sucesso dos produtos desenvolvidos e minimizar, fortemente, os percentuais de falhas e possíveis fracassos por conta de gestão.</p>
@@ -246,7 +248,7 @@ Com base na matriz elaborada, é possível definir o cenário do projeto para ca
 # 10. Controle e Rastreabilidade
 <p align="justify">&emsp;&emsp;Utilizando este documento como base, é possível elaborar o Registro dos Riscos (RR) para se ter noção de todos os riscos que podem afetar o projeto de forma negativa ou positiva. Os riscos sendo mapeados no RR, é possível ter a noção da prioridade e forma de controle de cada um criando assim, a rastreabilidade de todos. Para garantir a qualidade das atividades de controle sobre os riscos, serão feitas inspeções informais ao final de toda iteração ou sprint elaborando assim, um relatório de controle com situação de combate, prioridade e pedidos de mudanças sobre os riscos monitorados.</p>
 
-# 11. Referências bibliográficas
+# 11. Referências
 
 * [1] PMI (PROJECT MANAGEMENT INSTITUTE). Um Guia do Conhecimento em Gerenciamento de Projetos (Guia PMBOK®) – Quinta Edição. Newtown Square: Project Management Institute, 2009.
 * [2] <i>What If</i>, BlogTek - Disponível em: <<http://blogtek.com.br/what-if-ferramenta-identificacao-riscos/>>. Acessado em 28/03/2017.
