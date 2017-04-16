@@ -133,7 +133,7 @@ Para acesso detalhado da [Matriz de Responsabilidade](https://docs.google.com/sp
 
 ## 7. Linha de Base de Comunicação
 
-<p align="justify"> &emsp;&emsp; É de suma importância haver alta qualidade nessa gestão, pois esta área é a que mais influencia no bom compreendimento das necessidades das partes envolvidas, para assim, descrever requisitos condizentes com o contexto, na tomada de decisão de atividades críticas e progressos. O detalhamento da gestão se encontra no <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o">Plano de Gerenciamento da Comunicação</a> com auxílio estratégico da Matriz de Comunicação.</p>
+<p align="justify"> &emsp;&emsp; É de suma importância haver alta qualidade nessa gestão, pois esta área é a que mais influencia no bom compreendimento das necessidades das partes envolvidas, para assim, descrever requisitos condizentes com o contexto, na tomada de decisão de atividades críticas e progressos. O detalhamento da gestão se encontra no <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o">Plano de Gerenciamento da Comunicação</a> com auxílio estratégico da <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Registro-das-comunica%C3%A7%C3%B5es">Matriz de Comunicação</a>.</p>
 
 ## 8. Manutenção da Integridade das Linhas de Base
 
@@ -145,7 +145,7 @@ Para acesso detalhado da [Matriz de Responsabilidade](https://docs.google.com/sp
 
 <p align="justify"> &emsp;&emsp; Medir o progresso do projeto é a tarefa que mais influência no controle de produtividade em relação a custo e prazo, por isso, está definido que essa medição se dará através do Gerenciamento do valor agregado e de seus indicadores de prazo e custo (SPI e CPI). 
 
-<p align="justify"> &emsp;&emsp; Ao término da fase de iniciação, ou seja, a finalização do planejamento geral, será feito o acompanhamento semanal entre o planejado, dados salvos da primeira fase, com o realizado. Os cálculos dos indicadores, definições gerais, acompanhamentos de dados e visualização de informações mais detalhadas, estão contidas no Plano de Gerenciamento de Custo.</p>
+<p align="justify"> &emsp;&emsp; Ao término da fase de iniciação, ou seja, a finalização do planejamento geral, será feito o acompanhamento semanal entre o planejado, dados salvos da primeira fase, com o realizado. Os cálculos dos indicadores, definições gerais, acompanhamentos de dados e visualização de informações mais detalhadas, estão contidas no <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-dos-Custos">Plano de Gerenciamento dos Custos</a>.</p>
 
 ## 10. Plano de Gerenciamento de Configuração
 
@@ -201,7 +201,8 @@ As descrições mais detalhadas serão encontradas no Plano de Gerenciamento de 
 
 Basicamente, a gestão da mudança de escopo seguirá os seguintes passos:
 
-![untitled diagram](https://cloud.githubusercontent.com/assets/15203823/24430837/0bc539b4-13ef-11e7-9232-a5e3529836b4.png)
+![untitled diagram](https://cloud.githubusercontent.com/assets/15203823/25074630/4510906a-22d6-11e7-8837-d8bde4f15aef.png)
+
 
 * Registro das solicitações de mudança;
 * Análises necessárias destas solicitações;
@@ -234,7 +235,7 @@ Planos auxiliares em acordo com as áreas de conhecimento do PMBOK:
 * <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos">Plano de Gerenciamento dos Recursos Humanos</a> (recursos humanos)
 * Plano de Gerenciamento de Configuração de Software (qualidade)
 * Plano de Melhoria de Processos (qualidade)
-* Plano de Gerenciamento da Qualidade (qualidade)
-* Plano de Gerenciamento dos Custos (custo)
+* <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Qualidade">Plano de Gerenciamento da Qualidade</a> (qualidade)
+* <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-dos-Custos">Plano de Gerenciamento dos Custos</a> (custo)
 
 Lembrando que este Plano de Gerenciamento de Projeto está na área de integração.
