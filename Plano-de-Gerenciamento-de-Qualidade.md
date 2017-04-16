@@ -1,9 +1,13 @@
+
+
 # Histórico de Revisão
 
 |    Data    | Versão |        Descrição        |       Autor     |
 |:----------:|:------:|:-----------------------:|:---------------:|
 | 06/04/2017 |  1.0   |  Estrutura de Tópicos e definição da Metodologia   | Júlio Xavier |
-| 13/04/2017 | 1.0 | Atualização e introdução sobre PSM | Júlio Xavier |
+| 13/04/2017 | 1.1 | Atualização e introdução sobre PSM | Júlio Xavier |
+| 14/04/2017 | 1.2 | Tabela de métricas | Cecilia Dib |
+
 
 ----
 
@@ -11,13 +15,13 @@
 
 [1. Metodologia](#1-metodologia)
 
-[2. Inspeção e Validação dos Artefatos](#2-inspeção-e-validação-dos-artefatos)
+[2. PSM](#2-psm)
 
-[3. Métricas de código](#3-métricas-de-código)
+[3. Ferramentas](#3-ferramentas)
 
-[4. Ferramentas](#4-ferramentas)
+[4. Métricas](#4-métricas-de-código)
 
-[5. GQM](#5-gqm)
+[5. Inspeção e Validação dos Artefatos](#5-inspeção-e-validação-dos-artefatos)
 
 [6. Referências](#6-referências)
 
@@ -30,38 +34,71 @@
 <p align="justify">&emsp;&emsp;  Para ser útil na prática, uma métrica de software deve ser simples e computável, persuasiva, consistente e objetiva. Ela deve ser independente da linguagem de programação e fornecer um retorno eficaz. (Pressman, 2011) </p>
 <p align="justify">&emsp;&emsp;   </p>
 
-
-
-# 2. Inspeção e Validação dos Artefatos
-<p align="justify">&emsp;&emsp;</p>
-
-
-# 3. Métricas de código
-	
-<p align="justify">&emsp;&emsp;   Com base nas medidas sugeridas pelo PSM, foram listados indicadores que serão medidos no projeto, apresentados na Tabela 1. </p>
-
-| Objetivo               | Categoria                          | Indicadores                                  |
-|------------------------|------------------------------------|----------------------------------------------|
-| Qualidade do produto   | Com relação às funcionalidades     | 1. Defeitos 2. Código duplicado              |
-|                        | Suportabilidade e manutenibilidade | 3. Complexidade ciclomática                  |
-|                        | Portabilidade                      | 4. Aderência a padrões                       |
-|                        | Eficiência                         | 5. Tempo 6. Desempenho técnico               |
-|                        | Dependência e confiabilidade       | 7. Bugs 8. Public API 9. Cobertura de código |
-|                        | Documentação                       | 10. Linhas comentadas                        |
-| Desempenho de processo | Eficiência                         | 11. Produtividade                            |
-|                        | Efetividade                        | 12. Retrabalho                               |
-
-
-# 4. Ferramentas
-
-
-# 5. PSM
+# 2. PSM
 
 <p align="justify">&emsp;&emsp; Practical Software and Systems Measurement (PSM) é uma abordagem que surgiu a partir de uma iniciativa do Departamento da Defesa norte-americano, é destinada aos gerentes de projetos de software e utilizada para o gerenciamento a partir de fatos. Tem como alvo especificar uma série de práticas, ferramentas e serviços. </p>
 <p align="justify">&emsp;&emsp; Segundo Barry Boehm, o PSM é baseado em décadas de experiência de dezenas de organizações, no aprendizado da melhor forma de implementação de um programa de medição de software. Seus princípios e práticas tem sido usados, com sucesso, em uma ampla variedade de projetos com ênfase em software. </p>
 <p align="justify">&emsp;&emsp; O PSM é um guia de implementação para ISO/IEC 15939 e Medição e Análise nos níveis 2/3 da CMMI. </p>
 
 
+# 3. Ferramentas
 
+## 3.1 SonarQube 
+<p align="justify">&emsp;&emsp; SonarQube é uma plataforma <i>open-source</i> utilizada para gerenciar a qualidade do código-fonte, possibilitando um grande número de métricas de software, e ainda apontando uma série possível de <i>bugs</i>.</p>
+
+## 3.2 Google Sheets
+<p align="justify">&emsp;&emsp; Ferramenta utilizada para criar planilhas utilizadas para auxiliar o acompanhamento do trabalho dos membros da equipe em horas. </p>
+
+
+# 4. Métricas
+	
+<p align="justify">&emsp;&emsp;   Com base nas medidas sugeridas pelo PSM, foram listados indicadores que serão medidos no projeto, apresentados na Tabela 1. </p>
+
+<table class="tg">
+  <tr>
+    <th class="tg-wsnc">Objetivo</th>
+    <th class="tg-wsnc">Categoria</th>
+    <th class="tg-v7c1">Indicadores</th>
+  </tr>
+  <tr>
+    <td class="tg-e3zv" rowspan="6">Qualidade do produto</td>
+    <td class="tg-031e">Com relação às funcionalidades</td>
+    <td class="tg-yw4l">1. Defeitos<br>2. Código duplicado</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">Suportabilidade e manutenibilidade</td>
+    <td class="tg-yw4l">3. Complexidade ciclomática</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">Portabilidade</td>
+    <td class="tg-yw4l">4. Aderência a padrões</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">Eficiência<br></td>
+    <td class="tg-yw4l">5. Tempo<br>6. Desempenho técnico</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">Dependência e confiabilidade</td>
+    <td class="tg-yw4l">7. <i>Bugs</i><br>8. <i>Public API</i><br>9. Cobertura de código</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Documentação</td>
+    <td class="tg-yw4l">10. Linhas comentadas</td>
+  </tr>
+  <tr>
+    <td class="tg-9hbo" rowspan="2">Desempenho de processo</td>
+    <td class="tg-yw4l">Eficiência</td>
+    <td class="tg-yw4l">11. Produtividade</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Efetividade</td>
+    <td class="tg-yw4l">12. Retrabalho</td>
+  </tr>
+</table>
+
+# 5. Inspeção e Validação dos Artefatos
+<p align="justify">&emsp;&emsp;</p>
 
 # 6. Referências
+
+https://umovme.cc/2013/09/02/analise-de-codigo-utilizando-sonarqube/
