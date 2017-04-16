@@ -21,9 +21,7 @@
 
  >[1.2 Definições, Acrônimos e Abreviações](#12-definições-acrônimos-e-abreviações)
 
- >[1.3 Referências](#13-referências)
-
- >[1.4 Visão Geral](#14-visão-geral)
+ >[1.3 Visão Geral](#14-visão-geral)
 
 [2. Escopo do projeto](#2-escopo-do-projeto)
 
@@ -53,6 +51,8 @@
 
 [13. Planos de Gerenciamento](#13-planos-de-gerenciamento)
 
+[14. Referências](#14-referências)
+
 ----
 
 ## 1. Introdução
@@ -69,21 +69,7 @@
 * CPI - <i>Cost Performance Index</i>
 * EAP - Estrutura analítica do projeto
 
-### 1.3 Referências
-
-* PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: <i>Project Management Institute</i>, 2013.
-
-* MONTES, Eduardo. Plano de Gerenciamento do Projeto, 2017. Disponível em <https://escritoriodeprojetos.com.br/plano-de-gerenciamento-do-projeto>. Acesso em: 18 de março 2017.
-
-* HERINGER, Cristiano. Entendendo indicadores de Prazo e Custos de Projeto. Disponível em <http://www.linhadecodigo.com.br/artigo/3318/entendendo-indicadores-de-prazo-e-custo-de-projetos.aspx>. Acesso em: 17 de março 2017.
-
-* PRESSMAN, R. S."Engenharia de <i>software</i>: uma abordagem profissional", 7a edição.
-
-* MENDES, Diego. Ciclo de Vida do Projeto, 2016. Disponível em <https://www.linkedin.com/pulse/ciclo-de-vida-do-projeto-gerenciamento-projetos-mendes-rodrigues>. Acesso em: 18 de março 2017.
-
-* PORTILLO, Cesar. Gerenciamento eficaz do escopo do projeto. Livraria Virtual PMI, 2010.
-
-### 1.4 Visão Geral
+### 1.3 Visão Geral
 
 <p align="justify"> &emsp;&emsp; Este documento apresenta de forma simples e direta as linhas de base para a elaboração e construção do projeto Trezentos, passando o escopo, ciclo de vida escolhida, características de organização e responsabilidades, gestão de cronograma, comunicação, mudanças, progresso e riscos, e principalmente o planejamento geral com os planos auxiliares.</p>
 
@@ -239,3 +225,17 @@ Planos auxiliares em acordo com as áreas de conhecimento do PMBOK:
 * <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-dos-Custos">Plano de Gerenciamento dos Custos</a> (custo)
 
 Lembrando que este Plano de Gerenciamento de Projeto está na área de integração.
+
+## 14. Referências
+
+* PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: <i>Project Management Institute</i>, 2013.
+
+* MONTES, Eduardo. Plano de Gerenciamento do Projeto, 2017. Disponível em <https://escritoriodeprojetos.com.br/plano-de-gerenciamento-do-projeto>. Acesso em: 18 de março 2017.
+
+* HERINGER, Cristiano. Entendendo indicadores de Prazo e Custos de Projeto. Disponível em <http://www.linhadecodigo.com.br/artigo/3318/entendendo-indicadores-de-prazo-e-custo-de-projetos.aspx>. Acesso em: 17 de março 2017.
+
+* PRESSMAN, R. S."Engenharia de <i>software</i>: uma abordagem profissional", 7a edição.
+
+* MENDES, Diego. Ciclo de Vida do Projeto, 2016. Disponível em <https://www.linkedin.com/pulse/ciclo-de-vida-do-projeto-gerenciamento-projetos-mendes-rodrigues>. Acesso em: 18 de março 2017.
+
+* PORTILLO, Cesar. Gerenciamento eficaz do escopo do projeto. Livraria Virtual PMI, 2010.
