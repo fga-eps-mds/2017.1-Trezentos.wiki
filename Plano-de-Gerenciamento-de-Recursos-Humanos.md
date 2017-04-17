@@ -3,7 +3,7 @@
 |    Data    | Versão |        Descrição        |               Autor              |
 |:----------:|:------:|:-----------------------:|:--------------------------------:|
 | 13/03/2017 |   1.0  |   Adicionando tópicos ao documento, referências e início reconhecimentos e recompensas | Elmar Roberto |
-| 30/03/2017 |   1.1  |   Tópicos 1, 3 , 4, 5 e 6 | Cecilia Dib |
+| 30/03/2017 |   1.1  |   Tópicos 1, 2, 3 , 4 e 5 | Cecilia Dib |
 | 30/03/2017 |   1.1  |   Revisão do documento | Maria Carolina |
 ----
 
@@ -64,7 +64,7 @@
 <p align="justify"> &emsp;&emsp; O <a href=”https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Planejamento-de-Treinamentos-do-Projeto”>Plano de Treinamento</a> especifica detalhadamente como foram planejadas as atividades dos treinamentos. </p>
 
 ## 5. Gerenciamento da Equipe
-<p align="justify"> &emsp;&emsp; O gerenciamento das atividades da equipe será baseado no<a href=”https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Cronograma-do-Projeto”> Cronograma</a> do projeto e às reuniões, tanto virtuais quanto presenciais, estabelecidas no <a href=”https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o”>Plano de Gerenciamento de Comunicação</a>. </p>
+<p align="justify"> &emsp;&emsp; O gerenciamento das atividades da equipe será baseado no<a href=”https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Cronograma-do-Projeto”> Cronograma</a> do projeto e nas reuniões, tanto virtuais quanto presenciais, estabelecidas no <a href=”https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o”>Plano de Gerenciamento de Comunicação</a>. </p>
 
 ## 6. Reconhecimentos e Recompensas
 <p align="justify"> &emsp;&emsp; Com base nos estudos da área de gamificação e nos métodos de Arco de Charlez Maguerez, Mendonça et. al. (2010) e Bordenave e Pereira (1982), foi possível elaborar um plano didático para os dojos … </p>

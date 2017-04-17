@@ -45,7 +45,7 @@
 
 ### 2.2 Ferramenta
 
-<p align="justify"> &emsp;&emsp; A ferramenta escolhida para desenvolvimento do cronograma foi o <i>Gantter</i>, por proporcionar edição online e simultânea entre todos os membros do grupo e também pelo motivo da maioria dos membros possuírem experiência prévia com a ferramenta.</p>
+<p align="justify"> &emsp;&emsp; A ferramenta escolhida para desenvolvimento do cronograma foi o <i><a href="https://gantter.com/">Gantter</a></i>, por proporcionar edição online e simultânea entre todos os membros do grupo e também pelo motivo da maioria dos membros possuir experiência prévia com a ferramenta.</p>
 
 ## 3. Nível de precisão necessário e unidades de medidas que serão utilizadas
 
@@ -57,7 +57,7 @@
 
 <p align="justify"> &emsp;&emsp; Para realizar o correto controle do cronograma, serão utilizados como base o <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-do-Projeto">Plano de Gerenciamento do Projeto</a> com foco no <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Escopo">Plano de Gerenciamento do Escopo</a>, o <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Cronograma-do-Projeto">cronograma do projeto</a> e os dados a respeito do desempenho da equipe durante o desenvolvimento do projeto.</p>
 
-<p align="justify"> &emsp;&emsp; O Plano de Gerenciamento do Projeto contém o núcleo de informações para execução do projeto, mais especificamente o Plano de Gerenciamento de Escopo contém a <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Estrutura-Anal%C3%ADtica-do-Projeto-(EAP)">Estrutura Analítica do Projeto (EAP)</a>, que diz respeito às atividades a serem realizadas durante a realização do projeto, e como gerenciá-la. O cronograma do projeto é uma extensão da EAP contendo as datas para sua execução e os recursos necessários. Por fim, os dados coletados a respeito do desempenho são utilizadas para garantir correta execução do projeto e tomada de ações para mitigar riscos caso necessário.</p>
+<p align="justify"> &emsp;&emsp; O Plano de Gerenciamento do Projeto contém o núcleo de informações para execução do projeto, mais especificamente o Plano de Gerenciamento de Escopo contém a <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Estrutura-Anal%C3%ADtica-do-Projeto-(EAP)">Estrutura Analítica do Projeto (EAP)</a>, que diz respeito às atividades a serem realizadas durante a realização do projeto, e como gerenciá-las. O cronograma do projeto é uma extensão da EAP contendo as datas para sua execução e os recursos necessários. Por fim, os dados coletados a respeito do desempenho são utilizados para garantir correta execução do projeto e tomada de ações para mitigar riscos caso necessário.</p>
 
 ## 5. Processos para definição e manutenção do cronograma
 
