@@ -92,11 +92,11 @@
 
 # 1. Introdução
 
-<p align="justify"> &emsp;&emsp;O documento de visão define o escopo de alto nível e o propósito do programa a ser desenvolvido. Este visa estabelecer as expectativas e reduzir os riscos do produto protegendo o cliente e os desenvolvedores do projeto.</p>
+<p align="justify"> &emsp;&emsp;O documento de visão define o escopo de alto nível e o propósito do software a ser desenvolvido. Esse visa estabelecer as expectativas e reduzir os riscos do produto protegendo o cliente e os desenvolvedores do projeto.</p>
 
 ## 1.1 Finalidade
 
-<p align="justify"> &emsp;&emsp;O documento presente tem, por finalidade, apresentar e estabelecer uma visão ampla sobre o aplicativo Trezentos de modo que deixe claro a proposta, as características e utilidade do aplicativo.</p>
+<p align="justify"> &emsp;&emsp;O documento presente tem, por finalidade, apresentar e estabelecer uma visão ampla sobre o aplicativo Trezentos de modo que deixe claro sua proposta, características e utilidade.</p>
 
 
 ## 1.2 Escopo
