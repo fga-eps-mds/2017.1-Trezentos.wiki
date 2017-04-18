@@ -40,7 +40,7 @@
  * :white_check_mark: [Diagrama de Classe](https://cloud.githubusercontent.com/assets/18364727/24933057/b6deed26-1eea-11e7-8193-5f8458b105d8.jpg)
  * :white_check_mark: [Protótipos](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Prot%C3%B3tipos)
 * :white_check_mark: [Especificação de Casos de Teste](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Teste)
-* :ballot_box_with_check: [Relatório de Teste]()
+* :white_check_mark: [Relatório de Teste](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Relat%C3%B3rio-de-Teste)
 * :ballot_box_with_check: [API]()
 
 ## Encerramento
