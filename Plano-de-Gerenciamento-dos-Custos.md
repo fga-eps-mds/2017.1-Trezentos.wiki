@@ -18,7 +18,7 @@
 
 [2. Processos para Gerenciamento dos Custos do Projeto](#2-processos-para-gerenciamento-dos-custos-do-projeto)
 
->[2.1 Planejar o Gerenciamento dos Custos](#21-planejar-o-gerenciamento-dos-custos)
+>[2.1 Estimar Custo](#21-estimar-custos)
 
 >>[2.1.1 Entradas](#211-entradas)
 
@@ -26,7 +26,7 @@
 
 >>[2.1.3 Saídas](#213-saídas)
 
->[2.2 Estimar Custo](#22-estimar-custos)
+>[2.2 Determinar Orçamento](#22-determinar-orçamento)
 
 >>[2.2.1 Entradas](#221-entradas)
 
@@ -34,21 +34,13 @@
 
 >>[2.2.3 Saídas](#223-saídas)
 
->[2.3 Determinar Orçamento](#23-determinar-orçamento)
+>[2.3 Controlar Custos](#23-controlar-custos)
 
 >>[2.3.1 Entradas](#231-entradas)
 
->>[2.3.2 Ferramentas e Técnias](#232-ferramentas-e-técnias)
+>>[2.3.2 Ferramentas e Técnicas](#232-ferramentas-e-técnicas)
 
 >>[2.3.3 Saídas](#233-saídas)
-
->[2.4 Controlar Custos](#24-controlar-custos)
-
->>[2.4.1 Entradas](#241-entradas)
-
->>[2.4.2 Ferramentas e Técnicas](#242-ferramentas-e-técnicas)
-
->>[2.4.3 Saídas](#243-saídas)
 
 [3. Unidades de Medida e Precisão](#3-unidades-de-medida-e-precisão)
 
@@ -72,40 +64,10 @@
 <p align="justify">&emsp;&emsp;Para realizar todo o processo de forma concentrada, organizada e útil, o planejamento será baseado nas quatro etapas definidas pelo PmBok, <b>planejar, estimar, determinar e controlar</b> os custos, onde este documento se concentra na primeira etapa, e será usado como base para a realização das etapas restantes.</p>
 <p align="justify">&emsp;&emsp;É definido também, no PmBok, que no processo de gerência de custos cada etapa é dividida em três setores principais, as <b>Entradas</b>, onde são os documentos e informações bases para iniciar a atividade requerida, as <b>Ferramentas e Técnicas</b>, atividades para manter a etapa rodando, e por último as <b>Saídas</b>.</p>
 
-## 2.1 Planejar o Gerenciamento dos Custos
-<p align="justify">&emsp;&emsp;Relacionando as definições do guia PmBok e as decisões feitas pela equipe, planejar o gerenciamento dos custos é o processo de estabelecer as <b>políticas</b>¹, foram definidos o preenchimento de <u>planilhas de horas trabalhas</u>¹, <u>porcentagem de recursos utilizados</u>¹ e <u>estimativa da porcentagem de serviço entregue</u>¹, <b>os procedimentos</b>², <u>estimar custos</u>², <u>determinar orçamento</u>² e <u>controlar custos</u>² e a <b>documentação</b>³ necessários para o planejamento, gerenciamento, despesas, e controle dos custos do projeto, <u>plano de gerenciamento dos custos</u>³ e <u>relatórios</u>³.</p>
-
-### 2.1.1 Entradas
-* **Termo de abertura**
-<p align="justify">&emsp;&emsp;O termo de abertura é base para se construir qualquer outro documento, pois nele consta a visão geral de alto nível de todo o projeto</p>
-
-* **Linha de base do escopo**
-<p align="justify">&emsp;&emsp;Esta linha servirá para se ter base de quais procedimentos, processos e técnicas serão melhor encaixados neste tipo de escopo.</p>
-
-* **Linha de base do cronograma**
-<p align="justify">&emsp;&emsp;É necessário se ter uma noção da linha cronológica que seguirá o projeto para que assim, se tenha o planejamento dos recursos dentro da linha de tempo.</p> 
-
-### 2.1.2 Ferramentas e Técnias
-* **Opinião Especializada**
-<p align="justify">&emsp;&emsp;De acordo com o PmBok, as fontes destas opiniões podem sugerir sobre se seria recomendável combinar métodos para planejmento e como reconciliar as diferenças entre eles. Neste projeto as fontes principais serão, formando da área de Economia Thayrone Silveira [3], o patrocinador e o coach da equipe.</p>
-
-* **Técnicas Analíticas**
-<p align="justify">&emsp;&emsp;Tomadas erradas de decisões que detalham maneiras de financiar recursos, podem afetar o projeto de maneira a afetar negativamente o cronograma do projeto e/ou riscos. Por isso são definidas técnicas financeiras em cima de tais decições. Tendo este projeto um contexto sem fins lucrativos, foi necessária a escolha de apenas uma técnica para que ao menos não haja grandes perdas das partes interessadas.</p>    
-
-1. **Período de Reembolso** 
-<p align="justify">&emsp;&emsp;Passado o período de entrega definida junto com a margem de erro esperado e negociações complementares, o dinheiro investido até o momento pelo patrocinador será totalmente devolvido. Como o sistema será construído sem fins lucrativos, não haverá acréscimos de reembolso.</p>
-
-* **Reuniões**
-<p align="justify">&emsp;&emsp;Serão realizadas reuniões com o integrantes da equipe, <i>coach</i> e patrocinador para elaboração, revisão e validação do plano de gerenciamento dos custos.</p>
-
-### 2.1.3 Saídas
-* **Plano de Gerenciamento dos Custos**
-    * [Visão Geral](#13-visão-geral)
-
-## 2.2 Estimar Custos
+## 2.1 Estimar Custos
 <p align="justify">&emsp;&emsp;Segundo o Pmbok, estimar os custos é desenvolver uma estimativa dos recursos necessários para executar as atividades do projeto, essas estimativas incluem a identificação e a consideração das alternativas de custo para iniciar e terminar o projeto. Compensações de custos e riscos devem ser consideradas, tais como <b>fazer versus comprar</b>, <b>comprar versus alugar</b>, e o <b>compartilhamento de recursos</b> para alcançar custos otimizados para o projeto. Deve ser feito a estimativa do custo de todos os recursos.</p>
 
-### 2.2.1 Entradas
+### 2.1.1 Entradas
 * [Plano de Gerênciamento dos Custos]()
 <p align="justify">&emsp;&emsp;Define como os custos do projeto serão gerenciados e controlados. Ele inclui o método usado e o nível de exatidão exigido para estimar o custo das atividades [1].</p>
 
@@ -121,7 +83,7 @@
 * **Registro dos Riscos**
 <p align="justify">&emsp;&emsp;O registro dos riscos deve ser revisto para considerar os custos de respostas aos riscos. [1]</p>
 
-### 2.2.2 Ferramentas e Técnias
+### 2.1.2 Ferramentas e Técnias
 * **Opinião especializada**
 <p align="justify">&emsp;&emsp;Tem o mesmo objetivo descrito no tópico 2.1.2, com a diferença que as fontes serão apenas o <i>coach</i> e o patrocinador.</p>
 
@@ -141,7 +103,7 @@
 * **Técnicas de tomada de decisão em grupo**
 <p align="justify">&emsp;&emsp;Utilização de <i>brainstormings</i> e reuniões para que a equipe em conjunto possa melhorar o nível das estimativas.
 
-### 2.2.3 Saídas
+### 2.1.3 Saídas
 * Estimativas de custos das atividades
 * Documentação das bases para a estimativa
 * Documentação de todas as premissas adotadas
@@ -149,10 +111,10 @@
 * Indicação da faixa das estimativas possíveis
 * Indicação do nível de confiança da estimativa final
 
-## 2.3 Determinar Orçamento
+## 2.2 Determinar Orçamento
 <p align="justify">&emsp;&emsp;Segundo o guia PmBok, Determinar o orçamento é o processo de agregação dos custos estimados de atividades individuais ou pacotes de trabalho para estabelecer uma linha de base dos custos autorizada.</p>
 
-### 2.3.1 Entradas
+### 2.2.1 Entradas
 * [Plano de gerenciamento dos custos]()
 <p align="justify">&emsp;&emsp;Descreve como os custos do projeto serão gerenciados e controlados [1].</p>
 
@@ -177,20 +139,20 @@
 * **Ativos de Processos Organizacionais**
 <p align="justify">&emsp;&emsp;Esse tópico fornece as políticas e procesimentos de alocação e uso de recursos, formais ou informais. Fornece também a base para escolha de ferramentas para orçamento e elaboração de relatório.</p>
 
-### 2.3.2 Ferramentas e Técnicas
+### 2.2.2 Ferramentas e Técnicas
 * **Opiniões Especializadas**
 <p align="justify">&emsp;&emsp;Será guiada pela experiências do <i>coach</i> e patrocinador, além de usar trabalhos passados como base.</p>
 
 * **Reconciliação dos Limites de Recursos Financeiros**
 <p align="justify">&emsp;&emsp;Caso ocorra um furo nos limites impostos na linha de base de escopo em relação a orçamento, este tópico fornece a base para reagendamento das atividades visando reequilibrar o planejamento.</p>
 
-### 2.3.3 Saídas
+### 2.2.3 Saídas
 * Atualização de Documentos 
 
-## 2.4 Controlar Custos
+## 2.3 Controlar Custos
 <p align="justify">&emsp;&emsp;Segundo o guia PmBok, é o processo de monitoramento do andamento do projeto para atualização no seu orçamento e gerenciamento das mudanças feitas na linha de base de custo.</p>
 
-### 2.4.1 Entradas
+### 2.3.1 Entradas
 * [Plano de gerenciamento dos custos]()
 <p align="justify">&emsp;&emsp;O plano de gerenciamento dos custos descreve como os custos do projeto serão gerenciados e controlados[1].</p>
 
