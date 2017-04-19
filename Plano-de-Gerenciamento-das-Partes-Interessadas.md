@@ -13,13 +13,13 @@
 
 [1. Introdução](#1-introdução)
 
-[2. Requisitos de comunicação das Partes Interessadas](#1-requisitos-de-comunicação-das-partes-interessadas)
+[2. Requisitos de comunicação das Partes Interessadas](#2-requisitos-de-comunicação-das-partes-interessadas)
 
-[3. Inter-relações e sobreposições entre Partes Interessadas](#1-metodologia)
+[3. Inter-relações e sobreposições entre Partes Interessadas](#3-metodologia)
 
-[4. Procedimentos organizacionais relacionados](#1-metodologia)
+[4. Processos de Gerenciamento das Partes Interessadas](#4-metodologia)
 
-[5. Processos relacionados à estratégia para gerenciamento das Partes Interessadas](#1-metodologia)
+[5. Referências](#5-)
 
 # 1. Introdução
 
@@ -29,13 +29,22 @@
 # 2. Requisitos de comunicação das Partes Interessadas
 
 
+
 # 3. Inter-relações e sobreposições entre Partes Interessadas
 
 
-# 4. Procedimentos organizacionais relacionados
 
+# 4. Processos de Gerenciamento das Partes Interessadas
 
-# 5. Processos relacionados à estratégia para gerenciamento das Partes Interessadas
+- <b>Identificar as partes interessadas:</b>
+- <b>Registrar as partes interessadas:</b>
+- <b>Analisar e avaliar as partes interessadas:</b>
+- <b>Planejar as comunicações entre as partes interessadas:</b>
+- <b>Planejar engajamento:</b>
+- <b>Planejar estratégia para quebra de resistências:</b>
+- <b>Controlar:</b>
+
+# 5. Referências
 
 
 
