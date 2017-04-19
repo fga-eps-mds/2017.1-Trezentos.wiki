@@ -13,6 +13,7 @@
 | 05/04/2017 | 1.8 | Revisão Textual | Bruna Pinos |
 | 09/04/2017 | 1.9 | Revisão do documento | Ana Carolina Carvalho |
 | 15/04/2017 | 2.0 | Atualização do diagrama de caso de uso | Guilherme Lacerda e Weyler Almeida  | 
+| 19/04/2017 | 2.1 | Retirada do tópico 5.2 | Ana Carolina Carvalho  | 
 
 # Sumário
 
@@ -43,8 +44,6 @@
 [5. Visão Lógica](#5-visão-lógica)
 
  >[5.1 Visão Geral](#51-visão-geral)
-
- >[5.2 Pacotes de <i>Design</i> Significativos do Ponto de Vista de Arquitetura](#52-pacotes-de-design-significativos-do-ponto-de-vista-de-arquitetura)
 
 
 ***
@@ -165,8 +164,6 @@ As metas do projeto são:
 * O pacote <i>androidTest</i> apresenta as classes para o teste instrumental.
 
 * Já o pacote <i>test</i> apresenta as classes para o teste unitário.
-
-## 5.2 Pacotes de <i>Design</i> Significativos do Ponto de Vista de Arquitetura
 
 
 
