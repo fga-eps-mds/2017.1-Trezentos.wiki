@@ -31,7 +31,8 @@
 
 ### Descrição
 
-<p align="justify"> &emsp;&emsp;O Sistema verificará a inserção de dados para saber se o usuário preencheu todos os campos obrigatórios para o registro.</p>
+<p align="justify"> &emsp;&emsp;O Sistema verificará a inserção de dados para saber se o usuário preencheu todos os campos obrigatórios para o registro.
+</p>
 
 ### Pré-condições
 
@@ -39,7 +40,12 @@
 
 ### Pós-condições
 
-<p align="justify"> &emsp;&emsp;Todos os campos de texto e senha devem estar obrigatoriamente preenchidos.</p>
+<p align="justify"> &emsp;&emsp;Todos os campos de texto e senha devem estar obrigatoriamente preenchidos. Na condição de não preenchimento, as seguintes mensagens aparecerão:</p>
+
+* Nome do Usuario: "O nome não pode estar vazio".
+* Email: "O email não pode estar vazio"".
+* Senha:"A senha não pode estar vazia".
+* Confirmação de Senha: "Preencha todos os campos!".
 
 ### Dados necessários
 
@@ -59,7 +65,13 @@
 
 ### Pós-condições
 
-<p align="justify"> &emsp;&emsp;Dependendo da opção e da entrada invalida, aparecerão mensagens de erro como:  “Nome possui caracteres inválidos”, ”Confirmação de senha incorreta” ou “Formato de email inválido”. No caso de sucesso, segue para o TC03 do UC01 para certificação de dados inseridos.</p>
+<p align="justify"> &emsp;&emsp;Dependendo da opção e da entrada invalida, aparecerão mensagens de erro, especificadas abaixo:</p>
+
+* Nome do Usuario: "O nome deve ter de 3 a 50 caracteres".
+* Email: "O email deve ter entre 5 e 50 caracteres válidos"; "Email com caracteres inválidos. Tente novamente".
+* Senha: "A senha deve ter entre 6 e 16 caracteres"; "A senha deve ter ao menos um caracter maiusculo".
+* Confirmação de Senha: "Senhas não coincidem, tente novamente".
+
 
 ### Dados necessários
 
