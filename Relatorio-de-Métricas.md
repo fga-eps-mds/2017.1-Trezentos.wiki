@@ -16,7 +16,7 @@
 
 # 1. Introdução
 
-<p align="justify">&emsp;&emsp; O presente documento tem por finalidade documentar as análises das métricas propostas no [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Qualidade) realizadas com as ferramentas descritas no mesmo e analisadas pela equipe de gerenciamento do projeto, a fim de tangenciar a qualidade do produto e o desempenho do processo.</p>
+<p align="justify">&emsp;&emsp; O presente documento tem por finalidade documentar as análises das métricas propostas no <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Qualidade">Plano de Gerenciamento de Qualidade</a> realizadas com as ferramentas descritas no mesmo e analisadas pela equipe de gerenciamento do projeto, a fim de tangenciar a qualidade do produto e o desempenho do processo.</p>
 
 # 2. Acompanhamento das métricas
 
