@@ -4,8 +4,6 @@
 |:----------:|:------:|:-----------------------:|:-----------------:|
 | 25/03/2017 |   1.0  |   Estrutura de Tópicos  |    Cecilia Dib    |
 | 25/03/2017 |   1.1  |     Tópicos 1, 2 e 3    |    Cecilia Dib    |
-| 26/03/2017 |   1.2  |   Revisão do Documento  |   Elmar Roberto   |
-
 ----
 
 ## Índice
