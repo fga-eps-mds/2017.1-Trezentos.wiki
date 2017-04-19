@@ -46,12 +46,6 @@
 | TC03         | Senha   | Senha válida de acordo com as regras de negócio  citadas anteriormente. | Senha inválida ou nula.            |
 
 ***
-### Classes de Equivalência TC-04
-| Caso de Teste | Entrada | Classes de Equivalência Válidas               | Classes de  Equivalência Inválidas               |
-|---------------|---------|-----------------------------------------------|--------------------------------------------------|
-| TC04         | E-mail  | E-mail cadastrado no Facebook.                | E-mail cadastrado no Facebook.                   |
-| TC04         | Senha   | Senha válida relacionada à conta do Facebook. | Senha inválida relacionada  à conta do Facebook. |
-***
 ## UC02 - Gerenciar Login
 
 ### Classes de equivalência TC-01 e TC-02
@@ -69,6 +63,14 @@
 | TC01-02_04 | Email Inválido                |                  O sistema identifica o erro,  notifica o usuário e solicita o preenchimento  do campo novamente.                 |               Notificação de  email inválido. | Sucesso |
 | TC01-02_05 | Senha Válida                  | Usuário <i>logado</i> no sistema                                                                 | Usuário é <i>logado</i> com sucesso.                  | Sucesso |
 | TC01-02_06 | Senha Inválida                | O sistema informa ao usuário que a senha digita é inválida e solicita a digitação de uma nova senha.                              | Notificação de senha inválida.                | Sucesso |
+
+***
+
+### Classes de Equivalência TC-04
+| Caso de Teste | Entrada | Classes de Equivalência Válidas               | Classes de  Equivalência Inválidas               |
+|---------------|---------|-----------------------------------------------|--------------------------------------------------|
+| TC04         | E-mail  | E-mail cadastrado no Facebook.                | E-mail não cadastrado no Facebook.                   |
+| TC04         | Senha   | Senha válida relacionada à conta do Facebook. | Senha inválida relacionada  à conta do Facebook. |
 
 ***
 ## UC04 - Gerenciar salas
