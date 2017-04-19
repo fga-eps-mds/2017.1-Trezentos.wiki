@@ -32,7 +32,7 @@
 | TC01-02_03       | Email Válido  | Email do usuário validado e cadastrado com sucesso.                                                                       | Email do usuário cadastrado com sucesso. | Sucesso  |
 | TC01-02_04 | Email Inválido                |                  O sistema identifica o erro,  notifica o usuário e solicita o preenchimento  do campo novamente.                 |               Notificação de  email inválido. | Sucesso |
 | TC01-02_05 | Senha Válida                  | Senha do usuário validada,confirmada e  cadastrada com sucesso.                                                                   | Senha do usuário cadastrada.                  | Sucesso |
-| TC01-02_06 | Senha Inválida                | O sistema informa ao usuário que a senha digita é inválida e solicita a digitação de uma nova senha.                              | Notificação de senha inválida.                | Sucesso |
+| TC01-02_06 | Senha Inválida                | O sistema informa ao usuário que a senha digitada é inválida e solicita a digitação de uma nova senha.                              | Notificação de senha inválida.                | Sucesso |
 | TC01-02_07 | Confirmação de  senha válida  | Senha confirmada e cadastrada com sucesso.                                                                                        | Senha confirmada e cadastrada.                | Sucesso |
 | TC01-02_08 | Confirmação de senha inválida | O sistema compara as senhas digitadas e  informa ao usuário que a as senhas estão inválidas e solicita nova confirmação de senha. | Notificação de confirmação de senha inválida. | Sucesso |
 
@@ -68,7 +68,7 @@
 | TC01-02_03       | Email Válido  | Usuário <i>logado</i> no sistema.                                                                       | Usuário é <i>logado</i> com sucesso. | Sucesso  |
 | TC01-02_04 | Email Inválido                |                  O sistema identifica o erro,  notifica o usuário e solicita o preenchimento  do campo novamente.                 |               Notificação de  email inválido. | Sucesso |
 | TC01-02_05 | Senha Válida                  | Usuário <i>logado</i> no sistema                                                                 | Usuário é <i>logado</i> com sucesso.                  | Sucesso |
-| TC01-02_06 | Senha Inválida                | O sistema informa ao usuário que a senha digita é inválida e solicita a digitação de uma nova senha.                              | Notificação de senha inválida.                | Sucesso |
+| TC01-02_06 | Senha Inválida                | O sistema informa ao usuário que a senha digitada é inválida e solicita a digitação de uma nova senha.                              | Notificação de senha inválida.                | Sucesso |
 
 ***
 
