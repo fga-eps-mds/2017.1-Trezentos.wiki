@@ -20,10 +20,6 @@
 	
  >[3. TC03: Verificação no banco de dados](#3-tc03-verificação-no-banco-de-dados)
 
-[Cadastro de usuário via <i>Facebook</i>](#cadastro-de-usuário-via-facebook)
-.
- >[4. TC04: Registro do <i>token</i> no banco de dados](#4-tc04-registro-do-token-no-banco-de-dados)
-
 ***
 
 # Cadastro de usuário no aplicativo
