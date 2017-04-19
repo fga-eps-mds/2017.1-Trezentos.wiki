@@ -6,7 +6,7 @@
 | 31/03/2017 |   1.1  | Revisão Textual                                                                          | Bruna Pinos                       |
 |05/04/2017 |   1.2  | Revisão Textual                                                                          | Bruna Pinos e Guilherme Lacerda                       |
 |19/04/2017 |   1.3  | Revisão Textual                                                                          | Bruna Pinos                       |
-|19/04/2017 |   1.4  | Atualização                                                                          | Weyler Almeida Gomes                       |
+|19/04/2017 |   1.4  | Atualização                                                                          | Weyler Almeida                       |
 
 ***
 
