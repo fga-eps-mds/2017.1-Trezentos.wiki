@@ -13,7 +13,7 @@
  >[ 2. TC02: Verificar informações externas sobre as salas](#2-tc02-verificar-informações-externas-sobre-as-salas)
 
 
- >[ 3. TC03: Verificar salas a partir dos dados no campo de busca](#3-tc03---verificar-salas-a-partir-dos-dados-no-campo-de-busca)
+ >[ 3. TC03: Conferir salas a partir dos dados no campo de busca](#3-tc03-conferir-salas-a-partir-do-campo-de-busca)
 
 
 ## 1. TC01: Verificar as salas existentes
@@ -36,40 +36,40 @@
 <p align="justify"> &emsp;&emsp;Não se aplica.</p>
 
 
-# 2. TC02: Verificar informações externas sobre as salas
+## 2. TC02: Verificar informações externas sobre as salas
 
 
-## Descrição
+### Descrição
 
 <p align="justify"> &emsp;&emsp;O sistema tem como função verificar os dados de descrição correspondentes a cada sala pertencente, de alguma forma, pelo usuário.</p>
 
-## Pré-condições
+### Pré-condições
 
 <p align="justify"> &emsp;&emsp;Ter feito o cadastro e estar logado no aplicativo.</p>
 
-## Pós-condições
+### Pós-condições
 
 <p align="justify"> &emsp;&emsp;Será mostrado  as informações descritivas de cada grupo, como o nome da sala, o nome do professor e a instituição em que o professor ministra as aulas.</p>
 
-## Dados necessários
+### Dados necessários
 
 <p align="justify"> &emsp;&emsp;Não se aplica.</p>
 
-# 3. TC03: Conferir salas a partir do campo de busca
+## 3. TC03: Conferir salas a partir do campo de busca
 
 
-## Descrição
+### Descrição
 
 <p align="justify"> &emsp;&emsp;O sistema aferirá as salas existentes em seu banco de dados a partir da filtragem dada por sua ferramenta de busca.</p>
 
-## Pré-condições
+### Pré-condições
 
 <p align="justify"> &emsp;&emsp;Ter feito o cadastro e estar logado no aplicativo.</p>
 
-## Pós-condições
+### Pós-condições
 
 <p align="justify"> &emsp;&emsp;Dados correspondentes às salas cadastradas, que contem em sua descrição nome, professor responsavel e, como informação opcional, o nome da instituição onde é aplicada a matéria.</p>
 
-## Dados necessários
+### Dados necessários
 
 <p align="justify"> &emsp;&emsp;Não se aplica.</p>
