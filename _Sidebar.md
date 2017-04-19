@@ -28,7 +28,6 @@
   * :ballot_box_with_check: [Relatório de Métricas]()
 * :white_check_mark: [Plano de Gerenciamento dos Custos](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-dos-Custos)
   * :ballot_box_with_check: [Registro de Custos]()
-* :ballot_box_with_check: [Plano de Melhoria de Processos](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Melhorias-no-Processo)
 
 ## Artefatos de Desenvolvimento
 
