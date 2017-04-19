@@ -4,6 +4,7 @@
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:---------------------------------:|
 | 30/03/2017 |   1.0  | Criação da Especificação dos Casos de Teste referente ao caso de uso 04                  | Weyler Almeida                    |
 | 05/04/2017 |   1.1  | Revisão Textual                 | Bruna Pinos e Guilherme Lacerda                    |
+| 19/04/2017 |   1.2  | Revisão Textual                 | Bruna Pinos                    |
 
 
 # Sumário
@@ -25,7 +26,7 @@
 
 ## Descrição
 
-<p align="justify"> &emsp;&emsp;O sistema verifica se o usuário preencheu corretamente todos os dados para a criação de uma sala. O campo para o nome da sala não deve estar em branco ou exceder o número limite de caracteres, assim como o campo relacionado ao número de alunos por grupo.</p>
+<p align="justify"> &emsp;&emsp;O sistema verifica se o usuário preencheu corretamente todos os dados para a criação de uma sala. Apenas o campo destinado a instituição poderá ficar em branco para que se tenha o sucesso na criação. Todos as informações apresentam restrições quanto tamanho e quantidade.</p>
 
 ## Pré-condições
 
@@ -33,11 +34,20 @@
 
 ## Pós-condições
 
-<p align="justify"> &emsp;&emsp;Dependendo da situação não esperada, mensagens como “Nome Inválido”,  “Limite de caracteres excedido” e “Número Inválido” aparecerão. Em caso de sucesso, o usuário será levado para o menu da sala.</p>
+<p align="justify"> &emsp;&emsp;Segue descrito abaixo as mensagens de erro em caso de insucesso no cadastro da sala. Em caso de sucesso, esta entrará no banco de dados da aplicação.</p>
+
+* Nome da Sala: "O nome da sala deve ter de 3 a 20 caracteres."
+* Instituição: "O nome da instituicao deve ter de 3 a 20 caracteres."
+* Senha da sala: "A senha deve ter entre 6 e 16 caracteres"
+* Nota de corte: "A nota de corte nao pode ser zero."
+* Tamanho dos grupos: "O tamanho do grupo nao pode ser zero."
+* Acréscimo: "O acrescimo nao pode ser zero." 
+<p align="justify"> &emsp;&emsp; Exceto o campo da instituição, em caso de não preenchimento aparecerá a seguinte mensagem: "Preencha todos os campos!" 
+</p>
 
 ## Dados necessários
 
-<p align="justify"> &emsp;&emsp;Nome da sala e número de alunos por grupo.</p>
+<p align="justify"> &emsp;&emsp;Nome da sala, nome a instituição(opcional), senha da sala, nota de corte, acréscimo de notas aos ajudantes e número de alunos por grupo.</p>
 
 
 # 2. TC02: Criação de provas
