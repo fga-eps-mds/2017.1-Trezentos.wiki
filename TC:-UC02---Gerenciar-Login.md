@@ -4,7 +4,7 @@
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:---------------------------------:|
 | 28/03/2017 |   1.0  | Criação da Especificação dos Casos de Teste referente ao caso de uso 02                  | Guilherme Augusto                 |
 | 05/04/2017 |   1.1  | Revisão Textual                  | Bruna Pinos Guilherme Lacerda                 |
-| 19/04/2017 |   1.2  | Atualização                  | Weyler Almeida Gomes                 |
+| 19/04/2017 |   1.2  | Atualização                  | Weyler Almeida                 |
 
 # Sumário
 
