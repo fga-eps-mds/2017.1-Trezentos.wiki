@@ -21,6 +21,7 @@
 # 2. Acompanhamento das métricas
 
 ## 2.1 Iteração 1
+
 ### Qualidade do produto: 
 <p align="justify">&emsp;&emsp; Por não haver desenvolvimento de código nessa iteração, não houve necessidade de acompanhamento das métricas.</p>
 
@@ -28,6 +29,7 @@
 
 
 ## 2.2 Iteração 2
+
 ### Qualidade do produto: 
 <p align="justify">&emsp;&emsp; Por não haver desenvolvimento de código nessa iteração, não houve necessidade de acompanhamento das métricas.</p>
 
@@ -35,13 +37,26 @@
 
 
 ## 2.3 Iteração 3
+
 ### Qualidade do produto: 
 <p align="justify">&emsp;&emsp; Apesar de nessa iteração ter ocorrido a primeira etapa de desenvolvimento, não se pode realizar o acompanhamento das métricas devido à problemas encontrados pela equipe de gerência do projeto. </p>
+
 ### Desempenho do processo:
 
 
 ## 2.4 Iteração 4
+
 ### Qualidade do produto: 
-<p align="justify">&emsp;&emsp; De acordo com a análise do produto e seu código-fonte utilizando o SonarQube, podemos elicitar como aspectos negativos 429 potenciais defeitos no código (Code Smells),  </p>
+<p align="justify">&emsp;&emsp; De acordo com a análise do produto e seu código-fonte utilizando o SonarQube, apesar do código apresentar boa manutenibilidade, podemos elicitar como aspectos negativos: </p> 
+
+- 429 potenciais defeitos no código (Code Smells)
+- 22.1% de código duplicado
+- 32 vulnerabilidades 
+- 99 bugs
+- Complexidade alta em alguns arquivos de View e Model
+- Necessidade de melhora na confiabilidade do software
+
+Levando em conta estes aspectos, faz-se necessário a intervenção da equipe de gerência para a amenização destes indicadores no decorrer das próximas iterações.
+
 ### Desempenho do processo:
 
