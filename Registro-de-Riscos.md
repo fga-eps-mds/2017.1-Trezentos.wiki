@@ -37,6 +37,8 @@
 
 ![new swot analysis of a ngo](https://cloud.githubusercontent.com/assets/18271197/25182274/79cce5fe-24ea-11e7-9c1d-225f64c10f35.png)
 
+* link para ampliação da imagem <https://cloud.githubusercontent.com/assets/18271197/25182274/79cce5fe-24ea-11e7-9c1d-225f64c10f35.png>
+
 ## 1.2 _What If_
 
 |Atividade|O que aconteceria se?|Causas|Consequências|Observações|
