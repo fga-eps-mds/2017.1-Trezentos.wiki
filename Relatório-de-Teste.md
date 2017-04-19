@@ -6,6 +6,7 @@
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:---------------------------------:|
 | 18/04/2017 |   1.0  | Criação do Documento                 |Ícaro Oliveira e Ana Carolina |
 | 18/04/2017 |   1.1  | Criação das classes de Equivalência e Análise de Resultados do UC01 | Ícaro Oliveira, Ana Carolina e Guilherme Lacerda |
+| 19/04/2017 |   1.2  | Criação da classe de Equivalência e Análise de Resultados do TC-01 do UC04 | Guilherme Augusto |
 
  
 
@@ -52,3 +53,39 @@
 | TC04         | Senha   | Senha válida relacionada à conta do Facebook. | Senha inválida relacionada  à conta do Facebook. |
 ***
 ## UC02 - Gerenciar Login
+
+
+## UC04 - Gerenciar salas
+
+### Classe de equivalência TC-01
+
+| Caso de Teste | Entrada               | Classes de Equivalência Válidas                                                                              | Classes de  Equivalência Inválidas                                                                                |
+|---------------|-----------------------|--------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|
+|  TC-01  | Nome da sala | Número de caracteres de nome da sala sendo de 3 a 20 (A-Z, 0-9 e todos os caracteres especiais do teclado tipo QWERTY). | Número de caracteres menor de que 3, maior do que 20 ou nulo. |
+|  TC-01  | Nome da instituição | Campo vazio ou se preenchido com o número de caracteres de instituição sendo de 3 a 20 (A-Z, 0-9 e todos os caracteres especiais do teclado tipo QWERTY).  | Número de caracteres menor que 3 ou maior que 20, com a condição de estar preenchido. |
+|  TC-01  | Senha da sala | Número de caracteres de senha sendo entre 6 a 16 (A-Z, 0-9 e todos os caracteres especiais do teclado tipo QWERTY). | Número de caracteres menor que 6 ou maior que 16 ou nulo. |
+|  TC-01  | Nota de corte | Número maior do que zero. | Número zero ou campo vazio. |
+|  TC-01  | Tamanho dos grupos | Número inteiro maior do que zero. | Número zero ou campo vazio. |
+|  TC-01  | Acréscimo | Número maior do que zero. | Número zero ou campo vazio. |
+
+### Análise de resultados TC-01
+
+| Caso de Teste | Entrada       | Resultado Esperado                                                                                                        | Resultado Obtido                         | Status   |
+|---------------|---------------|---------------------------------------------------------------------------------------------------------------------------|------------------------------------------|----------|
+|  TC-01  | Nome da sala válido | Nome da sala validado e cadastrado. | Nome da sala cadastrado com sucesso. | Sucesso |
+|  TC-01  | Nome da sala inválido | Sistema identifica e notifica o usuário informando que o dado do campo do nome da sala está inválido, solicitando um novo preenchimento. | Notificação de nome da sala inválido. | Sucesso |
+|  TC-01  | Nome da instituição válido | Nome da instituição validado e cadastrado. | Nome da instituição cadastrado com sucesso. | Sucesso |
+|  TC-01  | Nome da instituição inválido | Sistema identifica e notifica o usuário informando que o dado do campo da instituição está inválido, solicitando um novo preenchimento. | Notificação de nome da instituição inválido. | Sucesso |
+|  TC-01  | Senha válida | Senha validada e cadastrada. | Senha cadastrada com sucesso. | Sucesso |
+|  TC-01  | Senha inválida | Sistema identifica e notifica o usuário informando que o dado do campo da senha está inválido, solicitando um novo preenchimento. | Notificação de senha inválida. | Sucesso |
+|  TC-01  | Nota de corte válida | Nota de corte validada e cadastrada. | Nota de corte cadastrada com sucesso. | Sucesso |
+|  TC-01  | Nota de corte inválida | Sistema identifica e notifica o usuário informando que o dado do campo da nota de corte está inválido, solicitando um novo preenchimento. | Notificação de nota de corte inválida. | Sucesso |
+|  TC-01  | Tamanho válido | Tamanho dos grupos validado e cadastrado | Tamanho dos grupos cadastrado com sucesso. | Sucesso |
+|  TC-01  | Tamanho inválido | Sistema identifica e notifica o usuário informando que o dado do campo do tamanho dos grupos está inválido, solicitando um novo preenchimento | Notificação de tamanho inválido | Sucesso |
+|  TC-01  | Acréscimo válido | Acréscimo validado e cadastrado | Acréscimo validado e cadastrado com sucesso. | Sucesso |
+|  TC-01  | Acréscimo inválido | Sistema identifica e notifica o usuário informando que o dado do campo do acréscimo está inválido, solicitando um novo preenchimento | Notificação de acréscimo inválido | Sucesso |
+
+
+
+
+
