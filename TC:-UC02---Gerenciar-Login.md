@@ -7,9 +7,9 @@
 
 # Sumário
 
->[ 1. TC01: Verificação dos dados inseridos](#1-tc01---verificação-dos-dados-inseridos)
+>[ 1. TC01: Verificação dos dados inseridos](#1-tc01-verificação-dos-dados-inseridos)
 
->[ 2. TC02: Verificação no bando de dados](#2-tc02---validação-no-bando-de-dados)
+>[ 2. TC02: Validação no banco de dados](#2-tc02-validação-no-banco-de-dados)
 
 
 
