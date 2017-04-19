@@ -11,6 +11,10 @@
 | 19/04/2017 |   1.4  | Criação das classes de Equivalência e Análise de Resultados TC01-02-03 do UC02 | Weyler Almeida |
  
 
+## Testes de Aceitação Automatizados
+
+[Vídeo dos testes Instrumentais](https://youtu.be/Qi3vgibY9yQ)
+
 ***
 ## UC01 - Cadastrar Usuário
 
