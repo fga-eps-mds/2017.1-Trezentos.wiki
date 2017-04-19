@@ -50,6 +50,25 @@
 
 # 4. Registro das Partes Interessadas
 
+| ID |                 Nome                 |   Tipo  | Organização | Posição na organização | Principal papel no projeto | Principal responsabilidade no projeto     |
+|:--:|:------------------------------------:|:-------:|:-----------:|:----------------------:|:--------------------------:|-------------------------------------------|
+| 1  | Júlio César Xavier Portela de Souza  | Interno |     GPP     | Estudante              | Gerente                    | Gerenciar o projeto e a equipe.           |
+| 2  | Gabriel de Souza Clímaco             | Interno |     GPP     | Estudante              | Gerente                    | Gerenciar o projeto e a equipe.           |
+| 3  | Cecilia França Dib de Oliveira Bessa | Interno |     GPP     | Estudante              | Gerente                    | Gerenciar o projeto e a equipe.           |
+| 4  | Maria Carolina Machado Ferreira      | Interno |     GPP     | Estudante              | Gerente                    | Gerenciar o projeto e a equipe.           |
+| 5  | Elmar Roberto Caixeta Filho          | Interno |     GPP     | Estudante              | Gerente                    | Gerenciar o projeto e a equipe.           |
+| 6  | Guilherme Augusto Nunes Silva        | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
+| 7  | Bruna Pinos de Oliveira              | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
+| 8  | Ana Carolina Carvalho da Silva       | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
+| 9  | Arthur Barbosa Diniz                 | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
+| 10 | Guilherme Guimarães Lacerda          | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
+| 11 | Weyler Almeida Gomes                 | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
+| 12 | Ícaro Pereira de Oliveira            | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
+| 13 | Mateus Manuel Rodrigues Bezerra      | Externo |     MDS     | Estudante              | Monitor                    | Arquitetura e desenvolvimento do projeto. |
+| 14 | João Vitor Araujo Moura              | Externo |     GPP     | Estudante              | Monitor                    | Arquitetura e desenvolvimento do projeto. |
+| 15 | Ricardo Ramos Fragelli              | Externo |     UnB     | Professor             | Cliente                    | Levantar e validar necessidades e requisitos |
+| 16 | Carla Silva Rocha Aguiar              | Externo |     UnB    | Professor              | Orientadora                    | Orientar e guiar a equipe sobre a metodologia e gerência. |
+
 
 # 5. Processos de Gerenciamento das Partes Interessadas
 
