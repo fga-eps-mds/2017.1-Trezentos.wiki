@@ -17,9 +17,11 @@
 
 [3. Inter-relações e sobreposições entre Partes Interessadas](#3-metodologia)
 
-[4. Processos de Gerenciamento das Partes Interessadas](#4-metodologia)
+[4. Registro das Partes Interessadas](#5-)
 
-[5. Referências](#5-)
+[5. Processos de Gerenciamento das Partes Interessadas](#5-metodologia)
+
+[6. Referências](#5-)
 
 # 1. Introdução
 
@@ -46,18 +48,19 @@
 
 <p align="justify"> &emsp;&emsp; </p>
 
+# 4. Registro das Partes Interessadas
 
-# 4. Processos de Gerenciamento das Partes Interessadas
 
-- <b>Identificar as partes interessadas:</b>
-- <b>Registrar as partes interessadas:</b>
-- <b>Analisar e avaliar as partes interessadas:</b>
-- <b>Planejar as comunicações entre as partes interessadas:</b>
-- <b>Planejar engajamento:</b>
-- <b>Planejar estratégia para quebra de resistências:</b>
-- <b>Controlar:</b>
+# 5. Processos de Gerenciamento das Partes Interessadas
 
-# 5. Referências
+- <b>Identificar as partes interessadas:</b> Identificação de todas as partes interessadas no projeto.
+- <b>Registrar as partes interessadas:</b> Registro de acordo com os dados explicitados no tópico de Registro das Partes Interessadas.</b>
+- <b>Planejar as comunicações entre as partes interessadas:</b> Identificação de necessidades de comunicação e relacionamentos dessas com as partes interessadas.
+- <b>Planejar engajamento:</b> Elaboração de estratégias para manter e/ou aumentar o engajamento das partes interessadas descritas no [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos).
+- <b>Planejar estratégia para quebra de resistências:</b> Planejamento de estratégias para controlar e sanar riscos, presentes no [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Registro-de-Riscos).
+- <b>Controlar:</b> Monitorar o relacionamento, a comunicação e o engajamento das partes interessadas.
+
+# 6. Referências
 
 PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
 
