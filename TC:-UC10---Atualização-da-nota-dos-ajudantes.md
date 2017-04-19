@@ -5,10 +5,11 @@
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:---------------------------------:|
 | 01/04/2017 |   1.0  | Criação da Especificação dos Casos de Teste referente ao caso de uso 10                  | Weyler Almeida                    |
 | 05/04/2017 |   1.1  | Revisão Textual                 | Bruna Pinos e Guilherme Lacerda          |
+| 19/04/2017 |   1.2  | Revisão de Markdown                 | Guilherme Lacerda          |
 
 # Sumário
 
- >[1. TC01: Validação da alteração das notas dos ajudantes](#1-tc01---validação-da-nota-dos-ajudantes)
+>[1. TC01: Validação da alteração das notas dos ajudantes](#1-tc01-validação-da-alteração-das-notas-dos-ajudantes)
 
 
 # 1. TC01: Validação da alteração das notas dos ajudantes

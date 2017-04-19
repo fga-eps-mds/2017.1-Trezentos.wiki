@@ -4,6 +4,7 @@
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:---------------------------------:|
 | 28/03/2017 |   1.0  | Criação da Especificação dos Casos de Teste referente ao caso de uso 02                  | Guilherme Augusto                 |
 | 05/04/2017 |   1.1  | Revisão Textual                  | Bruna Pinos Guilherme Lacerda                 |
+| 19/04/2017 |   1.2  | Atualização                  | Weyler Almeida                 |
 
 # Sumário
 
@@ -11,6 +12,7 @@
 
 >[ 2. TC02: Validação no banco de dados](#2-tc02-validação-no-banco-de-dados)
 
+>[ 3. TC03: Registro do token no banco de dados](#3-tc03-registro-do-token-no-banco-de-dados)
 
 
 ## 1. TC01: Verificação dos dados inseridos
@@ -49,3 +51,24 @@ Em situação de fracasso aparecerá: "Ocorreu um erro ao entrar" ou "Login Canc
 ### Dados necessários
 
 <p align="justify"> &emsp;&emsp;E-mail e senha.</p>
+
+# Login de usuário via <i>Facebook</i>
+
+## 3. TC03: Registro do <i>token</i> no banco de dados
+
+
+### Descrição
+
+<p align="justify"> &emsp;&emsp;O sistema registrará o usuário a partir do <i>token</i> fornecido pelo login no facebook.</p>
+
+### Pré-condições
+
+<p align="justify"> &emsp;&emsp;Ter entrado no aplicativo e pressionado o botão “Login com Facebook”.</p>
+
+### Pós-condições
+
+<p align="justify"> &emsp;&emsp;O sistema fará o <i>login</i> automaticamente e redirecionará para a tela de menu do aplicativo onde são mostradas as salas vinculadas à ele.</p>
+
+### Dados necessários
+
+<p align="justify"> &emsp;&emsp;E-mail e senha do Facebook.</p>

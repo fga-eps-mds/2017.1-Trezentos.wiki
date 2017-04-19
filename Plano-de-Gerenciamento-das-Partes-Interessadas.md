@@ -18,13 +18,13 @@
 
 [2. Requisitos de comunicação das Partes Interessadas](#2-requisitos-de-comunicação-das-partes-interessadas)
 
-[3. Inter-relações e sobreposições entre Partes Interessadas](#3-metodologia)
+[3. Inter-relações e sobreposições entre Partes Interessadas](#3-inter---relações-e-sobreposições-entre-partes-interessadas)
 
-[4. Registro das Partes Interessadas](#5-)
+[4. Registro das Partes Interessadas](#4-registro-das-partes-interessadas)
 
-[5. Processos de Gerenciamento das Partes Interessadas](#5-metodologia)
+[5. Processos de Gerenciamento das Partes Interessadas](#5-processos-de-gerenciamento-das-partes-interessadas)
 
-[6. Referências](#5-)
+[6. Referências](#6-referências)
 
 # 1. Introdução
 

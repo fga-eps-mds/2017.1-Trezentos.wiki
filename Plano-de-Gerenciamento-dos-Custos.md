@@ -5,6 +5,7 @@
 | 01/04/2017 |  1.0   |  Estrutura de Tópicos   |  Elmar Roberto  |
 | 02/04/2017 |  1.1   |     Tópicos 1 e 2    |  Elmar Roberto  |
 | 06/04/2017 |  1.2   |     Tópicos 2 e 3    |  Elmar Roberto  |
+| 19/04/2017 |  1.3   |     Revisão do documento    |  Cecilia Dib |
 
 # Índice
 
@@ -68,22 +69,22 @@
 <p align="justify">&emsp;&emsp;Segundo o Pmbok, estimar os custos é desenvolver uma estimativa dos recursos necessários para executar as atividades do projeto, essas estimativas incluem a identificação e a consideração das alternativas de custo para iniciar e terminar o projeto. Compensações de custos e riscos devem ser consideradas, tais como <b>fazer versus comprar</b>, <b>comprar versus alugar</b>, e o <b>compartilhamento de recursos</b> para alcançar custos otimizados para o projeto. Deve ser feito a estimativa do custo de todos os recursos.</p>
 
 ### 2.1.1 Entradas
-* [Plano de Gerênciamento dos Custos]()
+* [Plano de Gerenciamento dos Custos]()
 <p align="justify">&emsp;&emsp;Define como os custos do projeto serão gerenciados e controlados. Ele inclui o método usado e o nível de exatidão exigido para estimar o custo das atividades [1].</p>
 
-* [Plano de Gerênciamento dos Recursos Humanos]()
+* [Plano de Gerenciamento dos Recursos Humanos]()
 <p align="justify">&emsp;&emsp;Fornece os atributos de recrutamento do projeto, índices de pessoal e reconhecimentos/prêmios relacionados que são componentes necessários para o desenvolvimento das estimativas de custos do projeto [1].</p>
 
 * **Linhas de Base do Escopo**
-<p align="justify">&emsp;&emsp;A especificação do escopo em conjunto com a EAP e seu dicionário, servirão para se ter base de quais recursos serão necessários, suas quantidades e qualidades e relações entre os os componentes do projeto. Além de ter noção da descrição do produto, critérios de aceitação, critérios, premissas, limites e restrições.</p>
+<p align="justify">&emsp;&emsp;A especificação do escopo em conjunto com a <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Estrutura-Anal%C3%ADtica-do-Projeto-(EAP)">EAP</a> e seu dicionário, servirão para se ter base de quais recursos serão necessários, suas quantidades e qualidades e relações entre os componentes do projeto. Além de ter noção da descrição do produto, critérios de aceitação, premissas, limites e restrições.</p>
 
-* **Cronograma do Projeto**
+* **<a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Cronograma-do-Projeto">Cronograma do Projeto</a>**
 <p align="justify">&emsp;&emsp;O cronograma é fundamental para que se obtenha as faixas de tempo que se pode alocar recursos e assim, saber como distribuir o investimento do patrocinador.</p>
 
-* **Registro dos Riscos**
+* **<a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Registro-de-Riscos">Registro dos Riscos</a>**
 <p align="justify">&emsp;&emsp;O registro dos riscos deve ser revisto para considerar os custos de respostas aos riscos. [1]</p>
 
-### 2.1.2 Ferramentas e Técnias
+### 2.1.2 Ferramentas e Técnicas
 * **Opinião especializada**
 <p align="justify">&emsp;&emsp;Tem o mesmo objetivo descrito no tópico 2.1.2, com a diferença que as fontes serão apenas o <i>coach</i> e o patrocinador.</p>
 
@@ -112,7 +113,9 @@
 * Indicação do nível de confiança da estimativa final
 
 ## 2.2 Determinar Orçamento
-<p align="justify">&emsp;&emsp;Segundo o guia PmBok, Determinar o orçamento é o processo de agregação dos custos estimados de atividades individuais ou pacotes de trabalho para estabelecer uma linha de base dos custos autorizada.</p>
+<p align="justify">&emsp;&emsp;Segundo o guia PmBok, determinar o orçamento é o processo de agregação dos custos estimados de atividades individuais ou pacotes de trabalho para estabelecer uma linha de base dos custos autorizada.</p>
+
+>* <p align="justify">&emsp;&emsp;Para se obter o Valor Planejado (VP) é feito o cálculo: <i>Horas Estimadas * Preço da Hora</i>.</p>
 
 ### 2.2.1 Entradas
 * [Plano de gerenciamento dos custos]()
@@ -169,11 +172,11 @@
 * **Gerenciamento do Valor Agregado**
 <p align="justify">&emsp;&emsp;Essa é umas das metodologias mais conhecidas e usadas na gerência dos custos, que combina as linhas de escopo, cronograma e custos para gerar a de medição do desempenho, que orienta o time na análise de produtividade do projeto. É imposta três dimensões chave monitoramento e controle dos pacotes de trabalho, <u>valor planejado (VP)</u>, <u>valor agregado (VA)</u> e <u>custo real (CR)</u>.</p>
 
->* <p align="justify">&emsp;&emsp;Para o monitoramento da variações da linha de base que é a diferença entre o valor agregado e o valor planejado, é definida a <u>variação de prazos (VPR)</u> com a seguinte equação, <b>VPR = VA - VP.</b></p>
+>* <p align="justify">&emsp;&emsp;Para se obter o valor agregado (VA) é feito o cálculo: <i>Porcentagem de conclusão * Valor da Atividade</i>.</p>
+
+>* <p align="justify">&emsp;&emsp;Para se obter o custo real (CR) é feito o cálculo: <i>Preço da Atividade * Tempo Gasto / Tempo Planejado</i>.</p>
 
 > * <p align="justify">&emsp;&emsp;Para medir o déficit orçamentário em determinado momento, é imposta a <u>variação de custos (VC)</u> que é a diferença entre o valor agregado e o custo real, <b>VC = VA - CR</b>.</p>
-
-> * <p align="justify">&emsp;&emsp;Para medir eficiência do cronograma, ou seja, o uso do tempo pela equipe, é imposto o <u>índice de desempenho de prazos (IDP)</u> que é a razão entre o valor agregado e o valor planejado, <b>IDP = VA / VP</b> em que se der mnor que 1.0, indica faixa de trabalho inferior ao planejado, e maior que 1.0, o contrário.</p>
 
 > * <p align="justify">&emsp;&emsp;Para medir a eficiência de custos dos recursos orçados, é imposto o <u>índice de desempenho dos custos (IDC)</u> que é a razão do valor agregado e o custo real, <b>IDC = VA / CR</b> em que se der menor que 1.0, indica custo maior do que o planejado para determinado trabalho, e maior que 1.0, o contrário.</p>
 

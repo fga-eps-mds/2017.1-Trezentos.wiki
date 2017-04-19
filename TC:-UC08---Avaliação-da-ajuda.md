@@ -4,10 +4,11 @@
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:---------------------------------:|
 | 31/03/2017 |   1.0  | Criação da Especificação dos Casos de Teste referente ao caso de uso 08                  | Weyler Almeida                    |
 | 05/04/2017 |   1.1  | Revisão Textual                 | Bruna Pinos e Guilherme Lacerda                 |
+| 19/04/2017 |   1.2  | Revisão de Markdown                 | Guilherme Lacerda                 |
 
 # Sumário
 
- >[1. TC01: Validação no banco de dados](#1-tc01---validação-no-banco-de-dados)
+ >[1. TC01: Validação no banco de dados](#1-tc01-validação-no-banco-de-dados)
 
 # 1. TC01: Validação no banco de dados
 
@@ -21,7 +22,7 @@
 
 ## Pós-condições
 
-<p align="justify"> &emsp;&emsp;Bem sucessido ou não, aparecerá uma mensagem para usuário sobre o acontecimento.</p>
+<p align="justify"> &emsp;&emsp;Bem sucedido ou não, aparecerá uma mensagem para usuário sobre o acontecimento.</p>
 
 ## Dados necessários
 

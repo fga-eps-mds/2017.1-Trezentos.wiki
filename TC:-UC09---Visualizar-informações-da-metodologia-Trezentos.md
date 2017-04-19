@@ -4,10 +4,12 @@
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:---------------------------------:|
 | 31/03/2017 |   1.0  | Criação da Especificação dos Casos de Teste referente ao caso de uso 09                  | Weyler Almeida                    |
 | 05/04/2017 |   1.1  | Revisão Textual                 | Bruna Pinos e Guilherme Lacerda          |
+| 19/04/2017 |   1.2  | Revisão de Markdown                 | Guilherme Lacerda          |
 
 # Sumário
 
- >[1. TC01: Visualizar informações sobre a metodologia Trezentos](#1-tc01---visualizar-informações-sobre-a-metodologia-trezentos)
+>[1. TC01: Visualizar informações sobre a metodologia Trezentos](#1-tc01-visualizar-informações-sobre-a-metodologia-trezentos)
+
 
 
 ## 1. TC01: Visualizar informações sobre a metodologia Trezentos
