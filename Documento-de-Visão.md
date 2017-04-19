@@ -17,6 +17,7 @@
 | 30/03/2017 |   2.2  | Inclusão do <i>Coach</i> no tópico 3.2 - Resumo dos envolvidos e adaptação de informações | Guilherme Augusto e Weyler Almeida  | 
 | 04/04/2017 |   2.3  | Alteração no formato textual | Bruna Pinos e Guilherme Lacerda  | 
 | 09/04/2017 |   2.3  | Revisão do documento | Ana Carolina Carvalho  | 
+| 19/04/2017 |   2.3  | Revisão do documento | Ana Carolina Carvalho  | 
 ***
 
 # Sumário
@@ -224,7 +225,7 @@
 
 ## 3.4 Principais Necessidades dos Usuários e dos Envolvidos
 
-<p align="justify"> &emsp;&emsp;Os usuários utilizarão a aplicação em seu celular com o sistema operacional <i>Android API 15</i> ou superior durante o período da matéria ministrada ou enquanto necessitarem das informações contidas no <i>software</i>.</p>
+<p align="justify"> &emsp;&emsp;Os usuários utilizarão a aplicação em seu celular com o sistema operacional <i>Android 4.0.3</i> ou superior durante o período da matéria ministrada ou enquanto necessitarem das informações contidas no <i>software</i>.</p>
 
 ## 3.5 Perfis dos Envolvidos
 
