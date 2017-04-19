@@ -7,7 +7,7 @@
 | 18/04/2017 |   1.0  | Criação do Documento                 |Ícaro Oliveira e Ana Carolina |
 | 18/04/2017 |   1.1  | Criação das classes de Equivalência e Análise de Resultados TC01-02 do UC01 | Ícaro Oliveira, Ana Carolina e Guilherme Lacerda |
 | 19/04/2017 |   1.2  | Criação da classe de Equivalência e Análise de Resultados do TC-01 do UC04 | Guilherme Augusto |
-| 19/04/2017 |   1.3  | Criação da Análise de Resultados do TC-03 do UC01 | Icaro Oliveira |
+| 19/04/2017 |   1.3  | Criação da Análise de Resultados do TC-03 do UC01 | Ícaro Oliveira |
 
  
 
@@ -47,9 +47,9 @@
 ### Análise de resultados TC-03
 | Caso de Teste | Entrada                                                 | Resultado Esperado                                                              | Resultado Obtido                                                                | Status |
 |---------------|---------------------------------------------------------|---------------------------------------------------------------------------------|---------------------------------------------------------------------------------|--------|
-| TC03-01       | E-mail não cadastrado no sistema                        | Aviso de dados inválidos.                                                       | Aviso de dados inválidos.                                                       | Ok     |
-| TC03-02       | E-mail válido e cadastrado no sistema com  senha válida | Usuário é transferido para a tela principal após entrada realizada com sucesso. | Usuário é transferido para a tela principal após entrada realizada com sucesso. | Ok     |
-| TC03-03       | Senha inválida com e-mail cadastrado no sistema.        | Aviso de dados inválidos                                                        | Aviso de dados inválidos                                                        | Ok     |
+| TC03-01       | E-mail não cadastrado no sistema                        | Aviso de dados inválidos.                                                       | Aviso de dados inválidos.                                                       | Sucesso     |
+| TC03-02       | E-mail válido e cadastrado no sistema com  senha válida | Usuário é transferido para a tela principal após entrada realizada com sucesso. | Usuário é transferido para a tela principal após entrada realizada com sucesso. | Sucesso     |
+| TC03-03       | Senha inválida com e-mail cadastrado no sistema.        | Aviso de dados inválidos                                                        | Aviso de dados inválidos                                                        | Sucesso     |
 
 ***
 ## UC02 - Gerenciar Login
