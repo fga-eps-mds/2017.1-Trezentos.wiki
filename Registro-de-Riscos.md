@@ -5,8 +5,9 @@
 |30/03/2017 | 1.0 | Definição do template|Maria Carolina|
 |30/03/2017| 1.1 | Adição de Riscos Negativos e Positivos| Maria Carolina|
 |31/03/2017 | 1.2 | Revisão e preenchimento de riscos negativos e positivos | Júlio Xavier|
-|31/03/2017| 1.3 | Análise e resposta aos riscos| Maria Carolina|
+|31/03/2017| 1.3 | Análise e respostas aos riscos| Maria Carolina|
 |02/04/2017| 1.4 | Finalização do Tópico 2| Maria Carolina |
+|19/04/2017| 1.5 | Resposta aos riscos e identificação dos riscos | Júlio Xavier |
 
 
 ----
@@ -22,7 +23,8 @@
 
 >[2.2 Riscos positivos](#22-riscos-positivos)
 
-[3. Referências Bibliográficas](#3-referências-bibliográficas)
+[3. Identificação de Riscos](#3-identificação-de-riscos)
+
 
 
 # 1. Registro dos Riscos
@@ -54,23 +56,29 @@
 
 |Risco|Probabilidade|Impacto|Prioridade|Ação|
 |:---:|:------------:|:-----:|:--------:|:---:|
-|RN01| Moderado | Baixo | Equilibrado | Controlar |
-|RN02| Improvável | Moderado | Equilibrado | Controlar |
-|RN03| Moderado | Moderado | Alerta | Controlar |
-|RN04| Moderado | Alto | Alerta | Controlar |
-|RN05| Moderado | Alto | Alerta | Controlar |
-|RN06| Moderado | Morderado | Alerta | Controlar |
-|RN07| Moderado | Catastrófico | Crítico | Mitigar |
-|RN08| Improvável | Alto | Alerta | Controlar |
-|RN09| Improvável | Alto | Alerta | Controlar |
-|RN10| Raro | Baixo | Equilibrado | Prevenir |
+|RN01| Moderado | Baixo | Equilibrado | Prevenir - divisão adequada de tarefas e responsabilidades |
+|RN02| Improvável | Moderado | Equilibrado | Controlar - manutenção da relação com o cliente e seu engajamento |
+|RN03| Moderado | Moderado | Alerta | Controlar - engajar e dividir tarefas adequadamente |
+|RN04| Moderado | Alto | Alerta | Controlar - rever planejamento |
+|RN05| Moderado | Alto | Alerta | Controlar - rever escopo|
+|RN06| Moderado | Morderado | Alerta | Controlar - replanejar cronograma |
+|RN07| Moderado | Catastrófico | Crítico | Mitigar - refatoração |
+|RN08| Improvável | Alto | Alerta | Controlar - analisar alterações com cautela |
+|RN09| Improvável | Alto | Alerta | Controlar - dar suporte |
+|RN10| Raro | Baixo | Equilibrado | Prevenir - cautela com os equipamentos |
 
 ## 2.2 Riscos positivos
 
 |Risco|Probabilidade|Impacto|Prioridade|Ação|
 |:---:|:------------:|:-----:|:--------:|:---:|
-|RN01| Provável | Moderado | Crítico | Mitigar |
-|RN02| Moderado | Alto | Alerta | Controlar |
-|RN03| Moderado | Baixo | Equilibrado | Controlar |
+|RP01| Provável | Moderado | Crítico | Manter - continuar motivando |
+|RP02| Moderado | Alto | Alerta | Manter - adequar condições do projeto à produtividade |
+|RP03| Moderado | Baixo | Equilibrado | Manter - continuar com boa comunicação|
 
-# 3. Referências Bibliográficas
+# 3. Identificação de Riscos
+
+| ID | Objetivo Impactado | Causas Raiz | Prioridade | Evento | Status do Risco | Data da identificação | Identificador | Tipo de Risco |
+|----|--------------------|-------------|------------|--------|-----------------|-----------------------|---------------|---------------|
+| 1  |                    |             |            |        |                 |                       |               |               |
+| 2  |                    |             |            |        |                 |                       |               |               |
+| 3  |                    |             |            |        |                 |                       |               |               |
