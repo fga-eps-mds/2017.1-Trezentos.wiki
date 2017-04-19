@@ -12,7 +12,7 @@
   * :white_check_mark: [EAP - Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Estrutura-Anal%C3%ADtica-do-Projeto-(EAP))
 * :white_check_mark: [Plano de Gerenciamento do Cronograma](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Cronograma)
   * :white_check_mark: [Cronograma do Projeto](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Cronograma-do-Projeto)
-* :ballot_box_with_check: [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
+* :white_check_mark: [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
 * :white_check_mark: [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
   * :white_check_mark: <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Matriz-de-Comunica%C3%A7%C3%A3o">Matriz de Comunicação</a>
 * :white_check_mark: [Plano de Gerenciamento das Aquisições](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-das-Aquisi%C3%A7%C3%B5es)
