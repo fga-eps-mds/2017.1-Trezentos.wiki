@@ -119,6 +119,8 @@
 <p align="justify">&emsp;&emsp; <b>Propor Melhorias: </b>Serão feitas propostas de melhorias, caso seja necessário, após a verificação da qualidade dos artefatos.</p>
 
 # 6. Referências
-https://umovme.cc/2013/09/02/analise-de-codigo-utilizando-sonarqube/
-http://sistemas.lactec.org.br/mestrado/dissertacoes/arquivos/OctavioBurgos.pdf
-Livro Engenharia de Software Pressman 2011
+
+><p align="justify">BURGOS, OCTAVIO. Modelo de Processo para medição e análise em desenvolvimento de software baseado no CMMI. Dissertação de Mestrado. Curitiba, 2009. </p>
+><p align="justify">PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013. </p>
+><p align="justify">PRESSMAN, Roger S. Engenharia de Software: uma abordagem profissional. 7. ed. São Paulo: Pearson Makron Books, 2011. </p>
+><p align="justify">SonarQube Blog Oficial. Disponível em: https://umovme.cc/2013/09/02/analise-de-codigo-utilizando-sonarqube/ </p>
