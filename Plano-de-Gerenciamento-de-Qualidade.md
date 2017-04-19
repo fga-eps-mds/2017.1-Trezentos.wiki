@@ -8,6 +8,7 @@
 | 13/04/2017 | 1.1 | Atualização e introdução sobre PSM | Júlio Xavier |
 | 14/04/2017 | 1.2 | Tabela de métricas e ferramentas | Cecilia Dib  e Júlio Xavier |
 | 18/04/2017 | 1.3 | Processo de Qualidade | Júlio Xavier |
+| 19/04/2017 | 1.4 | Referências e Revisão do documento | Cecilia Dib |
 
 
 ----
