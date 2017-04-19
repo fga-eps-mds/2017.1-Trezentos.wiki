@@ -19,18 +19,18 @@
 
 ### 1. Resumo
 
-O aplicativo Trezentos foi desenvolvido du foi executada por 6 alunos da disciplinas de Métodos de Desenvolvimento de _Software_ (MDS) e 4 alunos de Gestão de Portfólios e Projetos de Software (GPP).
+O aplicativo Trezentos foi planejado e desenvolvido durante a release 1, que teve início no dia 06/03/2017 e fim no dia 19/04/2017. Nesse tempo o mesmo foi executado por 7 alunos da disciplinas de Métodos de Desenvolvimento de _Software_ (MDS) e 5 alunos de Gestão de Portfólios e Projetos de Software (GPP).
 
 ### 2. Resultados
 
 #### 2.1 Escopo
 
-Todas as funcionalidades planejadas para esta _release_ foram concluídas, sendo elas: Manter Usuário, Realizar _Login_, Acessar Elemento e Acessar Almanaque.
+Todas os casos de uso planejados para esta _release_ foram concluídos, sendo eles: Cadastrar usuário, Gerenciar _Login_, Visualizar informações da metodologia Trezentos e Gerenciar Salas. Apesar de concluído, o caso de uso Gerenciar Salas possui alguns bugs mais críticos a serem corrigidos na _release_ 2.
 
 #### 2.2 Tempo 
 
-As atividades planejadas foram concluídas, tendo atrasos nas iterações 1 e 2. O tempo planejado foi de 908:40 e o tempo real foi de 1003:05.
+As atividades planejadas foram concluídas, tendo atrasos nas iterações 3 e 4.
 
 #### 2.3 Custo
 
-O custo planejado pra _release_ foi de R$13.902,60 , o custo real de R$15.347,18 e o agregado de R$13.902,60. O custo total da release, juntando as aquisições e o esforço da equipe foi o equivalente a R$37.873,58.
+O custo planejado pra _release_ foi de R$x , o custo real de R$x e o agregado de R$x. O custo total da release, juntando as aquisições e o esforço da equipe foi o equivalente a R$x.
