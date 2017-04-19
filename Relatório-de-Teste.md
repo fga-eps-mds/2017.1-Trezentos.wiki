@@ -8,7 +8,7 @@
 | 18/04/2017 |   1.1  | Criação das classes de Equivalência e Análise de Resultados TC01-02 do UC01 | Ícaro Oliveira, Ana Carolina e Guilherme Lacerda |
 | 19/04/2017 |   1.2  | Criação da classe de Equivalência e Análise de Resultados do TC-01 do UC04 | Guilherme Augusto |
 | 19/04/2017 |   1.3  | Criação da Análise de Resultados do TC-03 do UC01 | Ícaro Oliveira |
-
+| 19/04/2017 |   1.4  | Criação das classes de Equivalência e Análise de Resultados TC01-02 do UC02 | Weyler Almeida |
  
 
 ***
