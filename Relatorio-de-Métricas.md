@@ -3,7 +3,7 @@
 
 |    Data    | Versão |        Descrição        |       Autor     |
 |:----------:|:------:|:-----------------------:|:---------------:|
-| 19/04/2017 | 1.0 | Criação do documento | Júlio Xavier |
+| 19/04/2017 | 1.0 | Construção do documento | Júlio Xavier e Cecilia Dib |
 
 
 ----
