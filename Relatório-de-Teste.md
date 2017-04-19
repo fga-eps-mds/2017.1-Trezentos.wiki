@@ -13,7 +13,7 @@
 
 ## Testes de Aceitação Automatizados
 
-[Vídeo dos testes Instrumentais](https://youtu.be/Qi3vgibY9yQ)
+[Video dos testes Instrumentais](https://youtu.be/Qi3vgibY9yQ)
 
 ***
 ## UC01 - Cadastrar Usuário
