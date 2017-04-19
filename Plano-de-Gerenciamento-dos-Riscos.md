@@ -9,6 +9,7 @@
 | 30/03/2017 |   1.4  |  Tópicos 6, 7, 8, 9 e 10 |  Elmar Roberto  |
 | 02/04/2017 |   1.5  |  Trocando definições de níveis |  Elmar Roberto  |
 | 05/04/2017 |   1.6  |  Modificando tópicos 8 e 9 |  Elmar Roberto  |
+| 18/04/2017 |   1.7  |  Revisão do documento |  Cecilia Dib  |
 
 ----
 
@@ -147,10 +148,10 @@
 <p align="justify">&emsp;&emsp;Como foi definido no tópico de metodologia, ao final de cada iteração ou sprint será realizada a análise e o planejamento das respostas. O monitoramento será feito ao longo de todo o processo. Mais precisamente, dois dias do final do tempo de iteração ou sprint, começará a gerência daquele ciclo de trabalho, no primeiro dia acontecerão as análises e planejamentos e no segundo dia terá e reavaliação para mudanças, pedido formal (volátil) e atualização de documentos (volátil).</p>
 
 # 6. Categoria de Riscos
-<p align="justify">&emsp;&emsp;O trabalho de Cláudio Bezerra e Denis [5] visa apresentar uma classificação alternativa de fatores abrangentes de risco com base em análise fatorial exploratória, utilizando o método PCA (Principal Component Analysis), na área de desenvolvimento de software. Com essa pesquisa, foram encontrados 7 fatores que podem aparecer potenciais riscos, onde 6 são relacionados internamente e um externamente. Para complementar os fatores externos, foi utilizado o PmBok que fornece um exemplo de EAR com algumas colocações externas.</p> 
+<p align="justify">&emsp;&emsp;O trabalho de Cláudio Bezerra e Denis [5] visa apresentar uma classificação alternativa de fatores abrangentes de risco com base em análise fatorial exploratória, utilizando o método PCA (Principal Component Analysis), na área de desenvolvimento de software. Com essa pesquisa, foram encontrados 7 fatores que podem aparecer potenciais riscos, onde 6 são relacionados internamente e um externamente. Para complementar os fatores externos, foi utilizado o PmBok que fornece um exemplo de EAR (Estrutura Analítica de Riscos) com algumas colocações externas.</p> 
 <p align="justify">&emsp;&emsp;A escolha da montagem da EAR veio pelo fato de dividir os riscos por meio de categorias facilita a ter uma visão mais ampla dos pontos “fracos” do projeto e que devem possuir uma maior atenção dos gestores. Essa categorização é possível de ser feita utilizando esse modelo, a qual ilustra bem as categorias dos riscos e sua hierarquia.</p>
 
-## 6.1 Detalhamento da EAR ()
+## 6.1 Detalhamento da EAR
 
 ![ear](https://cloud.githubusercontent.com/assets/18271197/24579485/fd56b6ce-16cc-11e7-8368-9d597ecc51ac.png)
 
