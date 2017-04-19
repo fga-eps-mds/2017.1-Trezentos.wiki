@@ -6,6 +6,8 @@
 |:----------:|:------:|:-----------------------:|:---------------:|
 | 18/04/2017 | 1.0 | Estrutura do documento | Júlio Xavier |
 | 18/04/2017 | 1.1 | Mudança na estrutura e tópicos 1, 4 e 5 | Júlio Xavier |
+| 18/04/2017 | 1.2 | Tópico 2 | Cecilia Dib |
+| 19/04/2017 | 1.3 | Tópico 3 e complementação do Tópico 4 | Cecilia Dib |
 
 
 ----
@@ -37,9 +39,7 @@
 |:------------------------:|:------------:|-----------:|
 | <i>Telegram</i> |  utilizado para comunicações rápidas entre a equipe de desenvolvimento e gerência  | Constante |
 | <i>Messenger</i> | utilizado para comunicações rápidas com o cliente                     | Quinzenal |
-| <i>Google Drive</i> | usado para compartilhar e armazenar documentos e arquivos          | Constante |
 | <i>Hangouts</i> | empregado para reuniões não-presenciais pela equipe de desenvolvimento  e gerência | Semanal |
-| <i>GitHub</i> | usado para produção dos artefatos e versionamento de código              | Constante |
 
 
 <p align="justify"> &emsp;&emsp; A comunicação entre as outras partes interessadas é feita através de reuniões presenciais para sanar dúvidas e também validar artefatos.</p>
@@ -47,29 +47,32 @@
 
 # 3. Inter-relações e sobreposições entre Partes Interessadas
 
-<p align="justify"> &emsp;&emsp; </p>
+<p align="justify"> &emsp;&emsp; Os relacionamentos entre as partes interessadas está ilustrada abaixo:</p>
+
+![partes-interessadas](https://cloud.githubusercontent.com/assets/15203823/25180856/ee40ca4a-24e5-11e7-95fc-714b612cc549.png)
 
 # 4. Registro das Partes Interessadas
 
 | ID |                 Nome                 |   Tipo  | Organização | Posição na organização | Principal papel no projeto | Principal responsabilidade no projeto     |
 |:--:|:------------------------------------:|:-------:|:-----------:|:----------------------:|:--------------------------:|-------------------------------------------|
-| 1  | Júlio César Xavier Portela de Souza  | Interno |     GPP     | Estudante              | Gerente                    | Gerenciar o projeto e a equipe.           |
-| 2  | Gabriel de Souza Clímaco             | Interno |     GPP     | Estudante              | Gerente                    | Gerenciar o projeto e a equipe.           |
-| 3  | Cecilia França Dib de Oliveira Bessa | Interno |     GPP     | Estudante              | Gerente                    | Gerenciar o projeto e a equipe.           |
-| 4  | Maria Carolina Machado Ferreira      | Interno |     GPP     | Estudante              | Gerente                    | Gerenciar o projeto e a equipe.           |
-| 5  | Elmar Roberto Caixeta Filho          | Interno |     GPP     | Estudante              | Gerente                    | Gerenciar o projeto e a equipe.           |
-| 6  | Guilherme Augusto Nunes Silva        | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
-| 7  | Bruna Pinos de Oliveira              | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
-| 8  | Ana Carolina Carvalho da Silva       | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
-| 9  | Arthur Barbosa Diniz                 | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
-| 10 | Guilherme Guimarães Lacerda          | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
-| 11 | Weyler Almeida Gomes                 | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
-| 12 | Ícaro Pereira de Oliveira            | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
-| 13 | Mateus Manuel Rodrigues Bezerra      | Externo |     MDS     | Estudante              | Monitor                    | Arquitetura e desenvolvimento do projeto. |
-| 14 | João Vitor Araujo Moura              | Externo |     GPP     | Estudante              | Monitor                    | Arquitetura e desenvolvimento do projeto. |
-| 15 | Ricardo Ramos Fragelli              | Externo |     UnB     | Professor             | Cliente                    | Levantar e validar necessidades e requisitos |
-| 16 | Carla Silva Rocha Aguiar              | Externo |     UnB    | Professor              | Orientadora                    | Orientar e guiar a equipe sobre a metodologia e gerência. |
-
+| 1 | Ricardo Ramos Fragelli              | Externo |     UnB     | Professor             | Cliente                    | Levantar e validar necessidades e requisitos |
+| 2 | Carla Silva Rocha Aguiar              | Externo |     UnB    | Professor              | Orientadora                    | Orientar e guiar a equipe sobre a metodologia e gerência. |
+| 3 | Mateus Manuel Rodrigues Bezerra      | Externo |     MDS     | Estudante              | Monitor                    | Arquitetura e desenvolvimento do projeto. |
+| 4 | João Vitor Araujo Moura              | Externo |     GPP     | Estudante              | Monitor                    | Arquitetura e desenvolvimento do projeto. |
+| 5  |  Alunos |     Externo     | **             | **  | Usuário do aplicativo        | Usar o produto entregue.            |
+| 6  |  Professores |     Externo     | **              | **  | Usuário do aplicativo        | Usar o produto entregue.            |
+| 7  | Cecilia França Dib de Oliveira Bessa | Interno |     GPP     | Estudante              | Gerente                    | Gerenciar o projeto e a equipe.           |
+| 8  | Elmar Roberto Caixeta Filho          | Interno |     GPP     | Estudante              | Gerente                    | Gerenciar o projeto e a equipe.           |
+| 9  | Gabriel de Souza Clímaco             | Interno |     GPP     | Estudante              | Gerente                    | Gerenciar o projeto e a equipe.           |
+| 10  | Júlio César Xavier Portela de Souza  | Interno |     GPP     | Estudante              | Gerente                    | Gerenciar o projeto e a equipe.           |
+| 11  | Maria Carolina Machado Ferreira      | Interno |     GPP     | Estudante              | Gerente                    | Gerenciar o projeto e a equipe.           |
+| 12  | Ana Carolina Carvalho da Silva       | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
+| 13  | Arthur Barbosa Diniz                 | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
+| 14  | Bruna Pinos de Oliveira              | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
+| 15  | Guilherme Augusto Nunes Silva        | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
+| 16 | Guilherme Guimarães Lacerda          | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
+| 17 | Ícaro Pereira de Oliveira            | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
+| 18 | Weyler Almeida Gomes                 | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
 
 # 5. Processos de Gerenciamento das Partes Interessadas
 
