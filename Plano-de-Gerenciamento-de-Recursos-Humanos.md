@@ -67,7 +67,9 @@
 <p align="justify"> &emsp;&emsp; O gerenciamento das atividades da equipe será baseado no<a href=”https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Cronograma-do-Projeto”> Cronograma</a> do projeto e nas reuniões, tanto virtuais quanto presenciais, estabelecidas no <a href=”https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o”>Plano de Gerenciamento de Comunicação</a>. </p>
 
 ## 6. Reconhecimentos e Recompensas
-<p align="justify"> &emsp;&emsp; Com base nos estudos da área de gamificação e nos métodos de Arco de Charlez Maguerez, Mendonça et. al. (2010) e Bordenave e Pereira (1982), foi possível elaborar um plano didático para os dojos … </p>
+<p align="justify"> &emsp;&emsp; O reconhecimento dos membros do time sempre será uma assertiva na relação entre as equipes de gerência com a de desenvolvimento. Com essa finalidade definiu-se que ao final de cada iteração em que se produza casos de uso será oferecido uma recompensa para o grupo, com o objetivo de estimular todos da equipe de uma maneira geral.</p>
+
+<p align="justify"> &emsp;&emsp; Essa proposta foi idealizada na análise do perfil dos desenvolvedores, pois observou-se uma motivação para trabalhar quando estão em um ambiente lúdico. Tendo isso em mente, atividades como essa não dão margem para qualquer tipo de empecilho no andamento do projeto.</p>
 
 ## 7. Referências
 * PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a.ed. - EUA: Project Management Institute, 2013.
