@@ -6,6 +6,7 @@
 | 31/03/2017 |   1.1  | Revisão Textual                                                                          | Bruna Pinos                       |
 |05/04/2017 |   1.2  | Revisão Textual                                                                          | Bruna Pinos e Guilherme Lacerda                       |
 |19/04/2017 |   1.3  | Revisão Textual                                                                          | Bruna Pinos                       |
+|19/04/2017 |   1.4  | Atualização                                                                          | Weyler Almeida                       |
 
 ***
 
@@ -97,25 +98,3 @@
 ### Dados necessários
 
 <p align="justify"> &emsp;&emsp;Nome, email e senha.</p>
-
-
-# Cadastro de usuário via <i>Facebook</i>
-
-## 4. TC04: Registro do <i>token</i> no banco de dados
-
-
-### Descrição
-
-<p align="justify"> &emsp;&emsp;O sistema registrará o usuário a partir do <i>token</i> fornecido pelo cadastro no facebook.</p>
-
-### Pré-condições
-
-<p align="justify"> &emsp;&emsp;Ter entrado no aplicativo e pressionado o botão “Login com Facebook”.</p>
-
-### Pós-condições
-
-<p align="justify"> &emsp;&emsp;O sistema fará o <i>login</i> automaticamente e redirecionará para a tela de menu do aplicativo onde são mostradas as salas vinculadas à ele.</p>
-
-### Dados necessários
-
-<p align="justify"> &emsp;&emsp;E-mail e senha do Facebook.</p>
