@@ -8,6 +8,7 @@
 
 # 1. Objetivo
 <p> Esse documento explicita o andamento das iteraçẽos do projeto, para acompanhamento e análise de dieversos fatores como por exemplo como prazos, eficiência da equipe, entre outros.</p>
+
 # 2. Relatório
 
 ## 2.1 Iteração 1
