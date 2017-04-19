@@ -6,13 +6,15 @@ Casos de teste do UC07
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:---------------------------------:|
 | 02/04/2017 |   1.0  | Criação da Especificação dos Casos de Teste referente ao caso de uso 07                  | Guilherme Augusto                 |
 | 05/04/2017 |   1.1  | Revisão Textual                 | Bruna Pinos e Guilherme Lacerda                 |
+| 19/04/2017 |   1.2  | Revisão de Markdown                 | Guilherme Lacerda                 |
+
 # Sumário
 
- >[1. TC01: Apuração das notas dos alunos](#1-tc01---apuração-das-notas-dos-alunos)
+ >[1. TC01: Apuração das notas dos alunos](#1-tc01-apuração-das-notas-dos-alunos)
 
- >[2. TC02: Confirmação da ordenação pré-definida pelo sistema](#2-confirmação-da-ordenação-pré-definida-pelo-sistema)
+ >[2. TC02: Confirmação da ordenação pré-definida pelo sistema](#2-tc02-confirmação-da-ordenação-pré-definida-pelo-sistema)
 
- >[3. TC03: Alteração dos integrantes dos grupos]
+ >[3. TC03: Alteração dos integrantes dos grupos](#3-tc03-alteração-dos-integrantes-dos-grupos)
 
 # 1. TC01: Apuração das notas dos alunos
 
@@ -50,7 +52,7 @@ Os grupos
 ## Dados necessários
 
 
-# 3. TC03: Alteração dos integrantes dos grupos
+# 3. TC03: Alteração dos integrantes dos grupos 
 
 ## Descrição
 
