@@ -7,7 +7,7 @@
 | 06/04/2017 |  1.0   |  Estrutura de Tópicos e definição da Metodologia   | Júlio Xavier |
 | 13/04/2017 | 1.1 | Atualização e introdução sobre PSM | Júlio Xavier |
 | 14/04/2017 | 1.2 | Tabela de métricas e ferramentas | Cecilia Dib  e Júlio Xavier |
-| 18/04/2017 | 1.3 | Inspeção e Validação dos Artefatos | Júlio Xavier |
+| 18/04/2017 | 1.3 | Processo de Qualidade | Júlio Xavier |
 
 
 ----
@@ -22,7 +22,7 @@
 
 [4. Métricas](#4-métricas-de-código)
 
-[5. Inspeção e Validação dos Artefatos](#5-inspeção-e-validação-dos-artefatos)
+[5. Processo de Qualidade](#5-processo-de-qualidade)
 
 [6. Referências](#6-referências)
 

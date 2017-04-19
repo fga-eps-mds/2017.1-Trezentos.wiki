@@ -24,7 +24,7 @@
 * :white_check_mark: [Plano de Gerenciamento dos Riscos](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-dos-Riscos)
   * :white_check_mark: [Registro de riscos](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Registro-de-Riscos)
 * :ballot_box_with_check: [Plano de Gerenciamento de Configuração de Software]()
-* :ballot_box_with_check: [Plano de Gerenciamento da Qualidade](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Qualidade)
+* :white_check_mark: [Plano de Gerenciamento da Qualidade](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Qualidade)
   * :ballot_box_with_check: [Relatório de Métricas]()
 * :white_check_mark: [Plano de Gerenciamento dos Custos](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-dos-Custos)
   * :ballot_box_with_check: [Registro de Custos]()
