@@ -10,6 +10,7 @@
 | 02/04/2017 |   1.5  |  Trocando definições de níveis |  Elmar Roberto  |
 | 05/04/2017 |   1.6  |  Modificando tópicos 8 e 9 |  Elmar Roberto  |
 | 18/04/2017 |   1.7  |  Revisão do documento |  Cecilia Dib  |
+| 19/04/2017 |   1.8  |  Revisão tópico 2 |  Elmar  |
 
 ----
 
@@ -49,8 +50,27 @@
 
 # 2. Metodologia
 <p align="justify">&emsp;&emsp;A metodologia para o gerenciamento dos riscos será baseada no modelo espiral definido por Boehm em 2004, onde a cada ciclo da espiral, é feito uma análise de riscos para validação. Neste projeto, será feito uma adaptação do modelo, tanto para a parte inicial quanto para a final do projeto. Na parte inicial, as análises serão realizadas ao final de cada iteração e na parte final, as análises serão feitas ao final de cada sprint.</p> 
-<p align="justify">&emsp;&emsp;As ferramentas que serão utilizadas para a gerência dos riscos seguem uma ordem de apoio bem sincronizada, a primeira é o What if, que “é uma técnica qualitativa de cunho geral, de simples aplicação e muito útil como primeira abordagem, na identificação e detecção de riscos, em qualquer fase do projeto ou processo.” [2], esta técnica será usada ao início do projeto para levantar os riscos. A segunda é o Checklist, onde “trata-se de uma ferramenta de contribuição, uma vez que precisa que os riscos já tenham sido identificados anteriormente em outros processos. Serve para verificar a aplicação das medidas recomendadas em processos de análise de risco anteriores. ”[4], ou seja, é uma ótima técnica para complementar o levantamento e monitoramento de aplicações de medidas contra os riscos. As outras ferramentas para concluir o controle dos riscos estão listadas no PmBok, onde serão detalhadas dentro do processo no tópico seguinte.</p>
-<p align="justify">&emsp;&emsp;Todos os dados que serão utilizados para definir objetivos, escalas e papéis, são vindos do estudo feito por Cláudio Bezerra e Denis [5], onde no periódico deles são listados riscos comuns em projetos de software baseado no estudo de grandes nomes na área e também em pesquisas feitas por eles próprios e do PmBok.</p>
+<p align="justify">&emsp;&emsp;As ferramentas que serão utilizadas para a gerência dos riscos seguem uma ordem de apoio bem sincronizada, a primeira é o What if, que “é uma técnica qualitativa de cunho geral, de simples aplicação e muito útil como primeira abordagem, na identificação e detecção de riscos, em qualquer fase do projeto ou processo.” [2], esta técnica será usada ao início do projeto para levantar os riscos. Método de utilização:</p> 
+
+* Construir a seguinte tabela em grupo pensando nas atividades mais influenciadoras para sequência do projeto:
+
+|Atividade|O que aconteceria se?|Causas|Consequências|Observações|
+|:-------:|:-------------------:|:----:|:-----------:|:---------:|
+|-|-|-|-|-|
+
+<p align="justify">&emsp;&emsp;A segunda é o Checklist, onde “trata-se de uma ferramenta de contribuição, uma vez que precisa que os riscos já tenham sido identificados anteriormente em outros processos. Serve para verificar a aplicação das medidas recomendadas em processos de análise de risco anteriores. ”[4], ou seja, é uma ótima técnica para complementar o levantamento e monitoramento de aplicações de medidas contra os riscos. As outras ferramentas para concluir o controle dos riscos estão listadas no PmBok, onde serão detalhadas dentro do processo no tópico seguinte. Método de uso do <i>checklist</i>:</p>
+
+* Após identificado os riscos, usando o <i>What If</i> e o registro dos riscos, deve-se elaborar uma lista com <i>checklists</i> verificando se as respostas ao riscos encontrados surtiram efeito. Então as ações de sucesso ficam guardadas. Exemplo:
+
+|Risco|Situação|Resposta|Resultado|
+|:-:|:-:|:-:|:-:|
+|RN1 - Falha de domínio da tecnologia|Identificado|Mitigar - aplicar treinamentos|Mitigado|
+
+<p align="justify">&emsp;&emsp;Todos os dados que serão utilizados para definir objetivos, escalas e papéis, são vindos do estudo feito por Cláudio Bezerra e Denis [5], onde no periódico deles são listados riscos comuns em projetos de software baseado no estudo de grandes nomes na área e também em pesquisas feitas por eles próprios e do PmBok. A tabela abaixo advém do estudo do periódico, onde mostra os riscos mais apontados em projetos de TI:</p>
+
+![tab](https://cloud.githubusercontent.com/assets/18271197/25181067/a3a8f2a4-24e6-11e7-8681-d6bb53fc5dde.png)
+
+<p align="justify">&emsp;&emsp;No caso deste projeto, será adaptado desconsiderando a parte do estudo baseada no cálculo dos valores do alfa de <i>Crombach</i>, mostrados na última coluna, considerando apenas o estudo de forma empírica.</p>
 
 # 3. Processo de Gerência de Riscos
 <p align="justify">&emsp;&emsp;É definido, ainda no PMBOK, como será realizada a gerência, ou seja, a sequência de atividades que possibilitará o monitoramento dos riscos. Abaixo se encontra um diagrama que demonstra o processo que envolve este plano e logo em seguida é explicado cada etapa e sua associação com as ferramentas e fontes de dados escolhidos. O planejamento da gerência não é listado, pois já está fazendo parte da elaboração deste documento.</p>
