@@ -5,6 +5,7 @@
 | 22/03/2017 |   1.0  | Criação e elaboração do documento de especificação suplementar                        | Ana Carolina Carvalho e Bruna Pinos|
 | 05/04/2017 |   1.0  | Alteração no formato textual e inclusão de informações no tópico 1.3                                   | Bruna Pinos e Guilherme Lacerda |
 | 09/04/2017 |   1.0  | Revisão do documento | Ana Carolina Carvalho |
+| 19/04/2017 |   1.0  | Revisão do tópico 8.3 | Ana Carolina Carvalho |
 ***
 
 # Sumário
@@ -197,8 +198,8 @@
 
 ## 8.3 Interfaces de <i>Software</i>
 
- * <i>Facebook</i>;
- * Servidor Fragelli.
+ * <i>Facebook</i> - O <i>login</i> pode ser feito atráves de validação do <i>Facebook</i>;
+ * Servidor Fragelli - Os dados estatísiticos gerados serão armazenados no servidor do professor Ricardo Fragelli.
 
 ## 8.4 Interfaces de Comunicação
 
