@@ -39,9 +39,12 @@
 
 | Caso de Teste | Entrada | Classes de Equivalência Válidas                                         | Classes de  Equivalência Inválidas |
 |---------------|---------|-------------------------------------------------------------------------|------------------------------------|
-| TC002         | Nome    | Nome válido de acordo com as regras de negócio citadas anteriormente.   | Nome inválido ou nulo.             |
-| TC002         | E-mail  | E-mail não cadastrado no sistema.                                       | E-mail cadastrado no sistema.      |
-| TC002         | Senha   | Senha válida de acordo com as regras de negócio  citadas anteriormente. | Senha inválida ou nula.            |
+| TC003         | Nome    | Nome válido de acordo com as regras de negócio citadas anteriormente.   | Nome inválido ou nulo.             |
+| TC003         | E-mail  | E-mail não cadastrado no sistema.                                       | E-mail cadastrado no sistema.      |
+| TC003         | Senha   | Senha válida de acordo com as regras de negócio  citadas anteriormente. | Senha inválida ou nula.            |
+
+***
+### Classes de Equivalência TC-04
 
 ***
 ### UC03 - Gerenciar Login
