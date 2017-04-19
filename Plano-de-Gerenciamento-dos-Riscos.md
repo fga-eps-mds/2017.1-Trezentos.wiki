@@ -52,7 +52,7 @@
 <p align="justify">&emsp;&emsp;Todos os dados que serão utilizados para definir objetivos, escalas e papéis, são vindos do estudo feito por Cláudio Bezerra e Denis [5], onde no periódico deles são listados riscos comuns em projetos de software baseado no estudo de grandes nomes na área e também em pesquisas feitas por eles próprios e do PmBok.</p>
 
 # 3. Processo de Gerência de Riscos
-<p align="justify">&emsp;&emsp;É definido, ainda no PMBOK, como será realizada a gerência, ou seja,a sequência de atividades que possibilitará o monitoramento dos riscos. Abaixo se encontra um diagrama que demonstra o processo que envolve este plano e logo em seguida é explicado cada etapa e sua associação com as ferramentas e fontes de dados escolhidos. O planejamento da gerência não é listado, pois já está fazendo parte da elaboração deste documento.</p>
+<p align="justify">&emsp;&emsp;É definido, ainda no PMBOK, como será realizada a gerência, ou seja, a sequência de atividades que possibilitará o monitoramento dos riscos. Abaixo se encontra um diagrama que demonstra o processo que envolve este plano e logo em seguida é explicado cada etapa e sua associação com as ferramentas e fontes de dados escolhidos. O planejamento da gerência não é listado, pois já está fazendo parte da elaboração deste documento.</p>
 
 ![etapasRiscos](https://cloud.githubusercontent.com/assets/18271197/24564316/d793807a-1627-11e7-829f-7f1d1ff5ea19.png)
 
@@ -81,7 +81,7 @@
     * <u>Ferramentas:</u> Reavaliação de riscos, revisão técnica em pares e reuniões.
 
 # 4. Papéis e Responsabilidades
-<p align="justify">&emsp;&emsp;Os papéis e responsabilidades do projeto foram determinadas de forma que todos os membro do time de gerência participem em conjunto do processo, nas áreas de identificação, no planejamento de respostas e no monitoramento colocando em prática as ferramentas escolhidas. Apenas no graus de análise qualitativa e quantitativa, o grupo será dividido para realizar essa atividade e assim, deixar partes da equipe para desenvolvimento de outras responsabilidades.</p>
+<p align="justify">&emsp;&emsp;Os papéis e responsabilidades do projeto foram determinadas de forma que todos os membros do time de gerência participem em conjunto do processo, nas áreas de identificação, no planejamento de respostas e no monitoramento colocando em prática as ferramentas escolhidas. Apenas no graus de análise qualitativa e quantitativa, o grupo será dividido para realizar essa atividade e assim, deixar partes da equipe para desenvolvimento de outras responsabilidades.</p>
 
 * **Planejar o Gerenciamento dos Riscos**
     * **Papéis** 
@@ -150,7 +150,7 @@
 <p align="justify">&emsp;&emsp;O trabalho de Cláudio Bezerra e Denis [5] visa apresentar uma classificação alternativa de fatores abrangentes de risco com base em análise fatorial exploratória, utilizando o método PCA (Principal Component Analysis), na área de desenvolvimento de software. Com essa pesquisa, foram encontrados 7 fatores que podem aparecer potenciais riscos, onde 6 são relacionados internamente e um externamente. Para complementar os fatores externos, foi utilizado o PmBok que fornece um exemplo de EAR com algumas colocações externas.</p> 
 <p align="justify">&emsp;&emsp;A escolha da montagem da EAR veio pelo fato de dividir os riscos por meio de categorias facilita a ter uma visão mais ampla dos pontos “fracos” do projeto e que devem possuir uma maior atenção dos gestores. Essa categorização é possível de ser feita utilizando esse modelo, a qual ilustra bem as categorias dos riscos e sua hierarquia.</p>
 
-## 6.1 Destalhamento da EAR
+## 6.1 Detalhamento da EAR ()
 
 ![ear](https://cloud.githubusercontent.com/assets/18271197/24579485/fd56b6ce-16cc-11e7-8368-9d597ecc51ac.png)
 
@@ -160,7 +160,7 @@
 
 ### 6.1.2 Externo
 
-<p align="justify">&emsp;&emsp;Fatores externos são atribuições que podem afetar o projeto de fora do contexto da equipe. Podem ser influciados pelo líder, mas não é possível controlá-los [6]. Sendo assim, são colocadas formas de preveção contra esses tipos de riscos.</p>
+<p align="justify">&emsp;&emsp;Fatores externos são atribuições que podem afetar o projeto de fora do contexto da equipe. Podem ser influenciados pelo líder, mas não é possível controlá-los [6]. Sendo assim, são colocadas formas de preveção contra esses tipos de riscos.</p>
 <p align="justify">&emsp;&emsp;Tópicos definidos pela equipe para análise e prevenção dos riscos: Cliente, Patrocinador, Mercado, Disciplinas Acadêmicas e Valor/Importância Atribuidos ao Projeto.</p>
 
 # 7. Análise dos Riscos
@@ -243,10 +243,10 @@ Com base na matriz elaborada, é possível definir o cenário do projeto para ca
 |**0.8**|Prevenir|Controlar|Mitigar|Mitigar|Mitigar|
 |**1.0**|Controlar|Mitigar|Mitigar|Mitigar|Mitigar|
 
-<p align="justify">&emsp;&emsp;Caso se tenha que escolher entre dois riscos que tenha o mesmo cenário e a mesma reposta, a prioridade é do com o maior valor de peso, e se esse valor também for igual, os riscos analisados devem ser avaliados ao mesmo tempo.</p>
+<p align="justify">&emsp;&emsp;Caso se tenha que escolher entre dois riscos que tenha o mesmo cenário e a mesma resposta, a prioridade é do com o maior valor de peso, e se esse valor também for igual, os riscos analisados devem ser avaliados ao mesmo tempo.</p>
 
 # 10. Controle e Rastreabilidade
-<p align="justify">&emsp;&emsp;Utilizando este documento como base, é possível elaborar o Registro dos Riscos (RR) para se ter noção de todos os riscos que podem afetar o projeto de forma negativa ou positiva. Os riscos sendo mapeados no RR, é possível ter a noção da prioridade e forma de controle de cada um criando assim, a rastreabilidade de todos. Para garantir a qualidade das atividades de controle sobre os riscos, serão feitas inspeções informais ao final de toda iteração ou sprint elaborando assim, um relatório de controle com situação de combate, prioridade e pedidos de mudanças sobre os riscos monitorados.</p>
+<p align="justify">&emsp;&emsp;Utilizando este documento como base, é possível elaborar o <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Registro-de-Riscos">Registro dos Riscos</a> (RR) para se ter noção de todos os riscos que podem afetar o projeto de forma negativa ou positiva. Os riscos sendo mapeados no RR, é possível ter a noção da prioridade e forma de controle de cada um criando assim, a rastreabilidade de todos. Para garantir a qualidade das atividades de controle sobre os riscos, serão feitas inspeções informais ao final de toda iteração ou sprint elaborando assim, um relatório de controle com situação de combate, prioridade e pedidos de mudanças sobre os riscos monitorados.</p>
 
 # 11. Referências
 
