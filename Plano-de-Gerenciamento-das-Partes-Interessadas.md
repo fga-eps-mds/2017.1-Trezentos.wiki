@@ -5,6 +5,7 @@
 |    Data    | Versão |        Descrição        |       Autor     |
 |:----------:|:------:|:-----------------------:|:---------------:|
 | 18/04/2017 | 1.0 | Estrutura do documento | Júlio Xavier |
+| 18/04/2017 | 1.1 | Mudança na estrutura e tópicos 1, 4 e 5 | Júlio Xavier |
 
 
 ----
