@@ -61,7 +61,7 @@
 
 # 4. Métricas
 	
-<p align="justify">&emsp;&emsp;   Com base nas medidas sugeridas pelo PSM, foram listados indicadores que serão medidos no projeto, apresentados na Tabela 1. </p>
+<p align="justify">&emsp;&emsp;   Com base nas medidas sugeridas pelo PSM, foram listados indicadores que serão medidos no projeto, apresentados na Tabela 1. Os indicadores foram definidos no <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Relat%C3%B3rio-de-M%C3%A9tricas">Relatório de Métricas</a>.</p>
 
 <table class="tg">
   <tr>
