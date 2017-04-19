@@ -65,10 +65,10 @@
 
 | Caso de Teste | Entrada       | Resultado Esperado                                                                                                        | Resultado Obtido                         | Status   |
 |---------------|---------------|---------------------------------------------------------------------------------------------------------------------------|------------------------------------------|----------|
-| TC01-02_03       | Email Válido  | Usuário <i>logado</i> no sistema.                                                                       | Usuário é <i>logado</i> com sucesso. | Sucesso  |
-| TC01-02_04 | Email Inválido                |                  O sistema identifica o erro,  notifica o usuário e solicita o preenchimento  do campo novamente.                 |               Notificação de  email inválido. | Sucesso |
-| TC01-02_05 | Senha Válida                  | Usuário <i>logado</i> no sistema                                                                 | Usuário é <i>logado</i> com sucesso.                  | Sucesso |
-| TC01-02_06 | Senha Inválida                | O sistema informa ao usuário que a senha digitada é inválida e solicita a digitação de uma nova senha.                              | Notificação de senha inválida.                | Sucesso |
+| TC01-02_01       | Email Válido  | Usuário <i>logado</i> no sistema.                                                                       | Usuário é <i>logado</i> com sucesso. | Sucesso  |
+| TC01-02_02 | Email Inválido                |                  O sistema identifica o erro,  notifica o usuário e solicita o preenchimento  do campo novamente.                 |               Notificação de  email inválido. | Sucesso |
+| TC01-02_03 | Senha Válida                  | Usuário <i>logado</i> no sistema                                                                 | Usuário é <i>logado</i> com sucesso.                  | Sucesso |
+| TC01-02_04 | Senha Inválida                | O sistema informa ao usuário que a senha digitada é inválida e solicita a digitação de uma nova senha.                              | Notificação de senha inválida.                | Sucesso |
 
 ***
 
@@ -77,6 +77,12 @@
 |---------------|---------|-----------------------------------------------|--------------------------------------------------|
 | TC03         | E-mail  | E-mail cadastrado no Facebook.                | E-mail não cadastrado no Facebook.                   |
 | TC03         | Senha   | Senha válida relacionada à conta do Facebook. | Senha inválida relacionada  à conta do Facebook. |
+
+### Análise de resultados TC-03
+| Caso de Teste | Entrada                                                 | Resultado Esperado                                                              | Resultado Obtido                                                                | Status |
+|---------------|---------------------------------------------------------|---------------------------------------------------------------------------------|---------------------------------------------------------------------------------|--------|
+| TC03-01       | E-mail e senha cadastrados no Facebook                       | O usuário é <i>logado</i> no sistema  | Usuário <i>logado</i> com sucesso         | Sucesso     |
+| TC03-02       | E-mail ou senha não cadastrados no Facebook | O sistema informa o usuário que os dados inseridos não correspondem a nenhuma conta e pede o cadastro de uma nova conta. | Notificação de dados inválidos. | Sucesso     |
 
 ***
 ## UC04 - Gerenciar salas
