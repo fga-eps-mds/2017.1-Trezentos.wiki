@@ -46,7 +46,7 @@
 | ![hangouts](https://cloud.githubusercontent.com/assets/15203823/24332140/bacf3a6a-1217-11e7-94b0-b743f8188709.png)  | <i>Hangouts</i> - empregado para reuniões não-presenciais pela equipe de desenvolvimento. |
 | ![github](https://cloud.githubusercontent.com/assets/15203823/24335784/2ceab506-125a-11e7-8b5b-313da8168547.png)    | <i>GitHub</i> - usado para produção dos artefatos e versionamento de código.              |
 
-O registro das comunicações pode ser acessado através do <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Registro-das-comunica%C3%A7%C3%B5es">link</a>.
+O registro das comunicações pode ser acessado através do <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Matriz-de-Comunica%C3%A7%C3%A3o">link</a>.
 
 ## 4. Referências
 <p align="justify">PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013. </p>
