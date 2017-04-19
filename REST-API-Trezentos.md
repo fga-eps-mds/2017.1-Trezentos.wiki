@@ -1,0 +1,1 @@
+Uma REST API para realizar a comunicação entre o aplicativo oficial do Trezentos e o banco de dados foi desenvolvida e pode ser encontrada no [repositório](https://github.com/fga-gpp-mds/2017.1-Trezentos-RestAPI).
