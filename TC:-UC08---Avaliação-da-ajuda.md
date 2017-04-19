@@ -22,7 +22,7 @@
 
 ## Pós-condições
 
-<p align="justify"> &emsp;&emsp;Bem sucessido ou não, aparecerá uma mensagem para usuário sobre o acontecimento.</p>
+<p align="justify"> &emsp;&emsp;Bem sucedido ou não, aparecerá uma mensagem para usuário sobre o acontecimento.</p>
 
 ## Dados necessários
 
