@@ -58,9 +58,9 @@
 
 <table class="tg">
   <tr>
-    <th class="tg-wsnc">Objetivo</th>
-    <th class="tg-wsnc">Categoria</th>
-    <th class="tg-v7c1">Indicadores</th>
+    <th class="tg-wsnc">Categorias de Informação</th>
+    <th class="tg-wsnc">Conceitos Mensuráveis</th>
+    <th class="tg-wsnc">Métricas</th>
   </tr>
   <tr>
     <td class="tg-e3zv" rowspan="6">Qualidade do produto</td>
