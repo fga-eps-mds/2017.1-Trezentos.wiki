@@ -6,7 +6,8 @@
 |:----------:|:------:|:-----------------------:|:---------------:|
 | 06/04/2017 |  1.0   |  Estrutura de Tópicos e definição da Metodologia   | Júlio Xavier |
 | 13/04/2017 | 1.1 | Atualização e introdução sobre PSM | Júlio Xavier |
-| 14/04/2017 | 1.2 | Tabela de métricas | Cecilia Dib |
+| 14/04/2017 | 1.2 | Tabela de métricas e ferramentas | Cecilia Dib  e Júlio Xavier |
+| 18/04/2017 | 1.3 | Inspeção e Validação dos Artefatos | Júlio Xavier |
 
 
 ----
@@ -96,9 +97,28 @@
   </tr>
 </table>
 
-# 5. Inspeção e Validação dos Artefatos
-<p align="justify">&emsp;&emsp;</p>
+# 5. Processo de qualidade
+
+## 5.1 Qualidade do produto
+<p align="justify">&emsp;&emsp; O processo a seguir foi definido como forma de avaliar e propor melhorias acerca da qualidade do produto: </p>
+
+![Qualidade do produto](images/produto.png "Qualidade do produto")
+
+<p align="justify">&emsp;&emsp; <b>Realizar Medições:  </b>Coletar métricas definidas com relação ao produto, utilizando a ferramenta proposta.</p>
+<p align="justify">&emsp;&emsp; <b>Elaborar relatório: </b> Documentar métricas e indicadores obtidos a fim de observação da qualidade do produto.</p>
+<p align="justify">&emsp;&emsp; <b>Revisar código e funcionalidade: </b> A equipe de gestão é responsável pela revisão do código-fonte e do desempenho da funcionalidade implementada. </p>
+<p align="justify">&emsp;&emsp; <b>Propor melhorias: </b>Baseando-se na revisão do código, das funcionalidades e observação das métricas, são propostas melhorias, caso necessário.</p>
+
+## 5.2 Desempenho do processo
+<p align="justify">&emsp;&emsp; O processo a seguir foi definido como forma de avaliar e propor melhorias acerca do desempenho do processo: </p>
+
+![Desempenho de processo](images/artefatos.png "Desempenho de processo")
+
+<p align="justify">&emsp;&emsp; <b>Produzir Artefatos: </b>Tem por finalidade a elaboração dos Planos de Gerenciamento, feitos pela equipe de gestão do projeto, bem como demais artefatos do RUP. Os artefatos do RUP devem ser baseados em modelos definidos pela IBM e os Planos de Gerenciamento devem estar alinhados às sugestões de tópicos do PMBOK.</p>
+<p align="justify">&emsp;&emsp; <b>Verificar Qualidade dos artefatos: </b>Revisão dos artefatos produzidos, tendo como responsáveis a equipe de gerenciamento e coaches.</p>
+<p align="justify">&emsp;&emsp; <b>Propor Melhorias: </b>Serão feitas propostas de melhorias, caso seja necessário, após a verificação da qualidade dos artefatos.</p>
 
 # 6. Referências
-
 https://umovme.cc/2013/09/02/analise-de-codigo-utilizando-sonarqube/
+http://sistemas.lactec.org.br/mestrado/dissertacoes/arquivos/OctavioBurgos.pdf
+Livro Engenharia de Software Pressman 2011
