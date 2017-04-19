@@ -46,7 +46,7 @@
 
 >>[2.4.1 Entradas](#241-entradas)
 
->>[2.4.2 Ferramentas e Técnias](#242-ferramentas-e-técnias)
+>>[2.4.2 Ferramentas e Técnicas](#242-ferramentas-e-técnicas)
 
 >>[2.4.3 Saídas](#243-saídas)
 
@@ -65,12 +65,12 @@
 * EAP: Estrutura Analítica de Projeto
 
 ## 1.3 Visão Geral
-<p align="justify">&emsp;&emsp;A linha lógica deste documento segue com o detalhamento dos processo para gerenciar os custos, unidades definidas para medida e precisão, procedimentos organizacionais e regras de medição.</p>
+<p align="justify">&emsp;&emsp;A linha lógica deste documento segue com o detalhamento dos processos para gerenciar os custos, unidades definidas para medida e precisão, procedimentos organizacionais e regras de medição.</p>
 
 # 2. Processos para Gerenciamento dos Custos do Projeto
-<p align="justify">&emsp;&emsp;A importância deste tópico esta concentrado no objetivo de definir os processos, técnicas, ferramentas e etapas cronológicas que serão utilizadas para gerenciar os custos do projeto.</p>
+<p align="justify">&emsp;&emsp;A importância deste tópico está concentrada no objetivo de definir os processos, técnicas, ferramentas e etapas cronológicas que serão utilizadas para gerenciar os custos do projeto.</p>
 <p align="justify">&emsp;&emsp;Para realizar todo o processo de forma concentrada, organizada e útil, o planejamento será baseado nas quatro etapas definidas pelo PmBok, <b>planejar, estimar, determinar e controlar</b> os custos, onde este documento se concentra na primeira etapa, e será usado como base para a realização das etapas restantes.</p>
-<p align="justify">&emsp;&emsp;E definido também, no PmBok, que no processo de gerência de custos cada etapa é divida em três setores principais, as <b>Entradas</b>, onde são os documento e informações bases para iniciar a atividade requerida, as <b>Ferramentas e Técnicas</b>, atividades para manter a etapa rodando, e por último as <b>Saídas</b>.</p>
+<p align="justify">&emsp;&emsp;É definido também, no PmBok, que no processo de gerência de custos cada etapa é dividida em três setores principais, as <b>Entradas</b>, onde são os documentos e informações bases para iniciar a atividade requerida, as <b>Ferramentas e Técnicas</b>, atividades para manter a etapa rodando, e por último as <b>Saídas</b>.</p>
 
 ## 2.1 Planejar o Gerenciamento dos Custos
 <p align="justify">&emsp;&emsp;Relacionando as definições do guia PmBok e as decisões feitas pela equipe, planejar o gerenciamento dos custos é o processo de estabelecer as <b>políticas</b>¹, foram definidos o preenchimento de <u>planilhas de horas trabalhas</u>¹, <u>porcentagem de recursos utilizados</u>¹ e <u>estimativa da porcentagem de serviço entregue</u>¹, <b>os procedimentos</b>², <u>estimar custos</u>², <u>determinar orçamento</u>² e <u>controlar custos</u>² e a <b>documentação</b>³ necessários para o planejamento, gerenciamento, despesas, e controle dos custos do projeto, <u>plano de gerenciamento dos custos</u>³ e <u>relatórios</u>³.</p>
