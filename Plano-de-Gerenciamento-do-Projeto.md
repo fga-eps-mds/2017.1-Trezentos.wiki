@@ -8,7 +8,7 @@
 | 20/03/2017 |   1.3  |       Tópicos 4, 5 e 8        |              Maria Carolina               |
 | 20/03/2017 |   1.4  |        Tópicos 11 e 12        |                Cecilia Dib                |
 | 20/03/2017 |   1.5  |           Tópico 9            |                Júlio Xavier                |
-| 20/03/2017 |   1.6  | Elaboração da matriz de rastreabilidade        |                   Todos                   |
+| 20/03/2017 |   1.6  | Elaboração da matriz de responsabilidade        |                   Todos                   |
 | 28/03/2017 |   2.0  | Revisão do documento        |             Cecilia Dib                  |
 
 ----
