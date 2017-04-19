@@ -27,8 +27,8 @@
 * :white_check_mark: [Plano de Gerenciamento da Qualidade](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Qualidade)
   * :white_check_mark: [Relatório de Métricas](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Relatorio-de-M%C3%A9tricas)
 * :white_check_mark: [Plano de Gerenciamento dos Custos](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-dos-Custos)
-  * :white_check_mark: [Registro de Custos]()
-  * :white_check_mark: [Relatório de Desemepnho das Iterações]()
+  * :white_check_mark: [Registro de Custos](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Registro-de-Custos)
+  * :white_check_mark: [Relatório de Desemepnho das Iterações](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Relatorios-de-Desempenho-das-Itera%C3%A7%C3%B5es)
 
 ## Artefatos de Desenvolvimento
 
