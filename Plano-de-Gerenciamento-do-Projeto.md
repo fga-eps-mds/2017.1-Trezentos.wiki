@@ -109,7 +109,7 @@ Para maior detalhamento: [Adequação do Modelo Proposto pelo PMBOK](https://doc
 
 ![image](https://cloud.githubusercontent.com/assets/8144779/24156740/2fab5610-0e36-11e7-99ef-21b4fc74896a.png)
 
-Para acesso detalhado da [Matriz de Responsabilidade](https://docs.google.com/spreadsheets/d/1K8e1t2TIM0yB01UtJYzKu9iPy2GAtSUaRRoWyxQjON4/edit?usp=drive_web).
+Para acesso detalhado da [Matriz de Responsabilidade](https://docs.google.com/spreadsheets/d/1K8e1t2TIM0yB01UtJYzKu9iPy2GAtSUaRRoWyxQjON4/edit?usp=sharing).
 
 <p align="justify"> &emsp;&emsp; Para maior detalhamento da organização e responsabilidades do projeto: <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Escopo">Plano de Gerenciamento do Escopo</a>, <a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Estrutura-Anal%C3%ADtica-do-Projeto-(EAP)">EAP</a>, Dicionário da EAP e Plano de Gerenciamento das Partes Interessadas.</p>
 
