@@ -11,9 +11,24 @@
 ***
 ## UC01 - Cadastrar Usuário
 
+### Classes de equivalência TC-01 e TC-02
+
 | Caso de Teste | Entrada               | Classes de Equivalência Válidas                                                                              | Classes de  Equivalência Inválidas                                                                                |
 |---------------|-----------------------|--------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|
-| CT001         | Nome                  | Número de caracteres de nomes entre 3 e 16 (A-Z).                                                            | Número de caracteres menores que 3,  maiores que 16 ou nulo.                                                      |
-| CT001         | E-mail                | Número de caracteres de e-mail entre 5-50 (A-Z, 0-9  e caracteres especiais: ".", "-", "_").                 | Número de caracteres menores que 5,  maiores que 50 e com caracteres  iválidos (ex "!","&", "$") ou nulo.         |
-| CT001         | Senha                 | Número de caracteres de senha entre 6-16  (A-Z, 0-9 e todos os caracteres especiais do teclado tipo QWERTY). | Número de caracteres menores que 6, maiores que 16 ou nulo.                                                       |
-| CT001         | Confirmação  de Senha | Número de caracteres de senha entre 6-16  (A-Z, 0-9 e todos os caracteres especiais do teclado tipo QWERTY). | Número de caracteres menores que 6, maiores que 16, nulo e dados diferentes da senha inserida no campo anterior.  |
+| TC001         | Nome                  | Número de caracteres de nomes entre 3 e 16 (A-Z).                                                            | Número de caracteres menores que 3,  maiores que 16 ou nulo.                                                      |
+| TC001         | E-mail                | Número de caracteres de e-mail entre 5-50 (A-Z, 0-9  e caracteres especiais: ".", "-", "_").                 | Número de caracteres menores que 5,  maiores que 50 e com caracteres  iválidos (ex "!","&", "$") ou nulo.         |
+| TC001         | Senha                 | Número de caracteres de senha entre 6-16  (A-Z, 0-9 e todos os caracteres especiais do teclado tipo QWERTY). | Número de caracteres menores que 6, maiores que 16 ou nulo.                                                       |
+| TC001         | Confirmação  de Senha | Número de caracteres de senha entre 6-16  (A-Z, 0-9 e todos os caracteres especiais do teclado tipo QWERTY). | Número de caracteres menores que 6, maiores que 16, nulo e dados diferentes da senha inserida no campo anterior.  |
+
+****
+
+### Classes de Equivalência TC-03
+
+| Caso de Teste | Entrada | Classes de Equivalência Válidas                                         | Classes de  Equivalência Inválidas |
+|---------------|---------|-------------------------------------------------------------------------|------------------------------------|
+| TC002         | Nome    | Nome válido de acordo com as regras de negócio citadas anteriormente.   | Nome inválido ou nulo.             |
+| TC002         | E-mail  | E-mail não cadastrado no sistema.                                       | E-mail cadastrado no sistema.      |
+| TC002         | Senha   | Senha válida de acordo com as regras de negócio  citadas anteriormente. | Senha inválida ou nula.            |
+
+***
+### UC03 - Gerenciar Login
