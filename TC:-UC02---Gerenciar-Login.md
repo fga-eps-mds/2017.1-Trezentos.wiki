@@ -25,7 +25,8 @@
 
 ### Pós-condições
 
-<p align="justify"> &emsp;&emsp;Mostrar mensagem de aviso: “ Preencha todos os campos” em caso de insuficiência de informações, ou mostrar mensagem de sucesso: “Login efetuado com sucesso!”.</p>
+<p align="justify"> &emsp;&emsp;Mostrar mensagem de aviso: “Preencha todos os campos!” em caso de insuficiência de informações, ou mostrar mensagem de sucesso: “Login efetuado com sucesso!”.
+Em situação de fracasso aparecerá: "Ocorreu um erro ao entrar" ou "Login Cancelado"</p>
 
 ### Dados necessários
 
