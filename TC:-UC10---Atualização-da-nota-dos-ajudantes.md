@@ -8,7 +8,7 @@
 
 # Sumário
 
- >[1. TC01: Validação da alteração das notas dos ajudantes](#1-tc01---validação-da-nota-dos-ajudantes)
+ >[1. TC01: Validação da alteração das notas dos ajudantes](#1-tc01---validação-da-alteração-das-notas-dos-ajudantes)
 
 
 # 1. TC01: Validação da alteração das notas dos ajudantes
