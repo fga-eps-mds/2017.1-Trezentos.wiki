@@ -11,7 +11,7 @@
 
 # Índice
 
-[1. Escopo e impacto das mudanças](#1-escopo-e-impacto-das-mudanças)
+[1. Introdução](#1-introdução)
 
 [2. Requisitos de comunicação das Partes Interessadas](#1-requisitos-de-comunicação-das-partes-interessadas)
 
@@ -21,7 +21,9 @@
 
 [5. Processos relacionados à estratégia para gerenciamento das Partes Interessadas](#1-metodologia)
 
-# 1. Escopo e impacto das mudanças
+# 1. Introdução
+
+<p align="justify">&emsp;&emsp; Pessoas envolvidas diretamente ou indiretamente no projeto são as partes interessadas. O presente documento tem por finalidade elucidar informações e planejamento acerca das partes interessadas no projeto Trezentos. </p>
 
 
 # 2. Requisitos de comunicação das Partes Interessadas
