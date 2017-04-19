@@ -4,6 +4,7 @@
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:---------------------------------:|
 | 31/03/2017 |   1.0  | Criação da Especificação dos Casos de Teste referente ao caso de uso 09                  | Weyler Almeida                    |
 | 05/04/2017 |   1.1  | Revisão Textual                 | Bruna Pinos e Guilherme Lacerda          |
+| 19/04/2017 |   1.2  | Revisão de Markdown                 | Guilherme Lacerda          |
 
 # Sumário
 
