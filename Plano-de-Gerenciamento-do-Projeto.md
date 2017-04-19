@@ -103,7 +103,7 @@ A Tabela abaixo mostra como o PMBOK foi utilizado em nosso projeto:
 
 ![image](https://cloud.githubusercontent.com/assets/8144779/24156634/d6a0fce6-0e35-11e7-9897-8ab5decd54a8.png)
 
-Para maior detalhamento: [Adequação do Modelo Proposto pelo PMBOK](https://docs.google.com/spreadsheets/d/1CvgpWKfZfcXwWbr_yKC2GoAc-b-K39OSOHePADqLp9U/edit#gid=0).
+Para maior detalhamento: [Adequação do Modelo Proposto pelo PMBOK](https://docs.google.com/spreadsheets/d/1CvgpWKfZfcXwWbr_yKC2GoAc-b-K39OSOHePADqLp9U/edit?usp=sharing).
 
 ## 5. Organização do Projeto e Matriz de Responsabilidade
 
