@@ -40,7 +40,14 @@
 
 <p align="justify">&emsp;&emsp; Practical Software and Systems Measurement (PSM) é uma abordagem que surgiu a partir de uma iniciativa do Departamento da Defesa norte-americano, é destinada aos gerentes de projetos de software e utilizada para o gerenciamento a partir de fatos. Tem como alvo especificar uma série de práticas, ferramentas e serviços. </p>
 <p align="justify">&emsp;&emsp; Segundo Barry Boehm, o PSM é baseado em décadas de experiência de dezenas de organizações, no aprendizado da melhor forma de implementação de um programa de medição de software. Seus princípios e práticas tem sido usados, com sucesso, em uma ampla variedade de projetos com ênfase em software. </p>
-<p align="justify">&emsp;&emsp; O PSM é um guia de implementação para ISO/IEC 15939 e Medição e Análise nos níveis 2/3 da CMMI. </p>
+<p align="justify">&emsp;&emsp; O PSM é um guia de implementação para ISO/IEC 15939 e Medição e Análise nos níveis 2/3 da CMMI. Ele é suportado por dois fortes alicerces: </p>
+
+* Definição estrutural das medidas que serão utilizadas;
+* Política de medição e análise.
+
+<p align="justify">&emsp;&emsp; As atividades principais do PSM são: planejar, executar, avaliar e, por fim, institucionalizar e manter comprometimento. </p>
+
+<p align="justify">&emsp;&emsp; O PSM pode ser dividido em três níveis: Categorias de Informação, Conceitos Mensuráveis e Medidas de Software. Sendo assim, ele organiza as necessidades de informação através dos atributos do produto ou do processo a serem medidos (BURGOS, 2009). Portanto, a utilização desta abordagem é mais adequada para projetos ainda em nível de desenvolvimento.</p>
 
 
 # 3. Ferramentas
@@ -60,7 +67,7 @@
   <tr>
     <th class="tg-wsnc">Categorias de Informação</th>
     <th class="tg-wsnc">Conceitos Mensuráveis</th>
-    <th class="tg-wsnc">Métricas</th>
+    <th class="tg-wsnc">Medidas de Software</th>
   </tr>
   <tr>
     <td class="tg-e3zv" rowspan="6">Qualidade do produto</td>
