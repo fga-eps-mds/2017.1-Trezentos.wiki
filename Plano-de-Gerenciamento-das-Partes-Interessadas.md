@@ -49,14 +49,12 @@
 
 <p align="justify"> &emsp;&emsp; Os relacionamentos entre as partes interessadas está ilustrada abaixo:</p>
 
-* <b>Trezentos</b>:
+* <b>Trezentos</b>: Representa a "organização" do cliente, ou seja, a parte da equipe que não lida com a construção dos processos de <i>software</i>.
 * <b>UnB</b>: Representa a organização UnB (Universidade de Brasília) que engloba as partes interessadas de números 1-4 e 7-18.
-* <b><i>Coaches</i></b>: Representa os monitores do grupo que englobam as partes interessadas de números 3 e 4.
 * <b>GPP</b>: Representa a equipe de gerência, identificadas pelas partes interessadas de números 7-11.
 * <b>MDS</b>: Representa a equipe de desenvolvimento, identificados pelas partes interessadas de números 12-18.
-* <b>Usuários</b>: Representada pelos usuários da aplicação, identificadas pelas partes interessadas de números 5 e 6.
 
-![partes-interessadas 2](https://cloud.githubusercontent.com/assets/15203823/25181371/baf20aee-24e7-11e7-91d8-ba842a93eb3f.png)
+![versao1](https://cloud.githubusercontent.com/assets/15203823/25204374/a2d257c4-2533-11e7-9964-722df4846f87.png)
 
 
 # 4. Registro das Partes Interessadas
