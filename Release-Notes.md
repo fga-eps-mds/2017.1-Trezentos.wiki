@@ -33,4 +33,4 @@ As atividades planejadas foram concluídas, tendo atrasos nas iterações 3 e 4.
 
 #### 2.3 Custo
 
-O custo planejado pra _release_ foi de R$x , o custo real de R$x e o agregado de R$x. O custo total da release, juntando as aquisições e o esforço da equipe foi o equivalente a R$x.
+O custo planejado pra _release_ foi de R$ 162.260,33 , o custo real de R$ 130.279,50 e o agregado de R$ 125.610,24. O custo total da release, juntando as aquisições e o esforço da equipe foi o equivalente a R$ 175.404,70.
