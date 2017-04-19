@@ -54,13 +54,23 @@
 ***
 ## UC02 - Gerenciar Login
 
-### Classes de equivalência TC-01
+### Classes de equivalência TC-01 e TC-02
 
 | Caso de Teste | Entrada               | Classes de Equivalência Válidas                                                                              | Classes de  Equivalência Inválidas                                                                                |
 |---------------|-----------------------|--------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|
-| TC01         | E-mail                | Número de caracteres de e-mail entre 5-50 (A-Z, 0-9  e caracteres especiais: ".", "-", "_").                 | Número de caracteres menores que 5,  maiores que 50 e com caracteres  inválidos (ex "!","&", "$") ou nulo.         |
-| TC01         | Senha                 | Número de caracteres de senha entre 6-16  (A-Z, 0-9 e todos os caracteres especiais do teclado tipo QWERTY). | Número de caracteres menores que 6, maiores que 16 ou nulo.                                                       |
+| TC01-02         | E-mail                | Número de caracteres de e-mail entre 5-50 (A-Z, 0-9  e caracteres especiais: ".", "-", "_").                 | Número de caracteres menores que 5,  maiores que 50 e com caracteres  inválidos (ex "!","&", "$") ou nulo.         |
+| TC01-02         | Senha                 | Número de caracteres de senha entre 6-16  (A-Z, 0-9 e todos os caracteres especiais do teclado tipo QWERTY). | Número de caracteres menores que 6, maiores que 16 ou nulo.                                                       |
 
+### Análise de resultados TC-01 e TC-02:
+
+| Caso de Teste | Entrada       | Resultado Esperado                                                                                                        | Resultado Obtido                         | Status   |
+|---------------|---------------|---------------------------------------------------------------------------------------------------------------------------|------------------------------------------|----------|
+| TC01-02_03       | Email Válido  | Usuário <i>logado</i> no sistema.                                                                       | Usuário é <i>logado</i> com sucesso. | Sucesso  |
+| TC01-02_04 | Email Inválido                |                  O sistema identifica o erro,  notifica o usuário e solicita o preenchimento  do campo novamente.                 |               Notificação de  email inválido. | Sucesso |
+| TC01-02_05 | Senha Válida                  | Usuário <i>logado</i> no sistema                                                                 | Usuário é <i>logado</i> com sucesso.                  | Sucesso |
+| TC01-02_06 | Senha Inválida                | O sistema informa ao usuário que a senha digita é inválida e solicita a digitação de uma nova senha.                              | Notificação de senha inválida.                | Sucesso |
+
+***
 ## UC04 - Gerenciar salas
 
 ### Classe de equivalência TC-01
