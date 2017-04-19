@@ -95,6 +95,8 @@
 |RP02| Moderado | Alto | Alerta | Manter - adequar condições do projeto à produtividade |
 |RP03| Moderado | Baixo | Equilibrado | Manter - continuar com boa comunicação|
 
+
+<!--
 # 4. Identificação de Riscos
 
 | ID | Objetivo Impactado | Causas Raiz | Prioridade | Evento | Status do Risco | Data da identificação | Identificador | Tipo de Risco |
@@ -102,3 +104,6 @@
 | 1  |                    |             |            |        |                 |                       |               |               |
 | 2  |                    |             |            |        |                 |                       |               |               |
 | 3  |                    |             |            |        |                 |                       |               |               |
+
+
+-->
