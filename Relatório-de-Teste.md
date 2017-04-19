@@ -66,11 +66,11 @@
 
 ***
 
-### Classes de Equivalência TC-04
+### Classes de Equivalência TC-03
 | Caso de Teste | Entrada | Classes de Equivalência Válidas               | Classes de  Equivalência Inválidas               |
 |---------------|---------|-----------------------------------------------|--------------------------------------------------|
-| TC04         | E-mail  | E-mail cadastrado no Facebook.                | E-mail não cadastrado no Facebook.                   |
-| TC04         | Senha   | Senha válida relacionada à conta do Facebook. | Senha inválida relacionada  à conta do Facebook. |
+| TC03         | E-mail  | E-mail cadastrado no Facebook.                | E-mail não cadastrado no Facebook.                   |
+| TC03         | Senha   | Senha válida relacionada à conta do Facebook. | Senha inválida relacionada  à conta do Facebook. |
 
 ***
 ## UC04 - Gerenciar salas
