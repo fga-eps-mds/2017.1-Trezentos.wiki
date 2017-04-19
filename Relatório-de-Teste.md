@@ -80,10 +80,10 @@
 |  TC-01  | Senha inválida | Sistema identifica e notifica o usuário informando que o dado do campo da senha está inválido, solicitando um novo preenchimento. | Notificação de senha inválida. | Sucesso |
 |  TC-01  | Nota de corte válida | Nota de corte validada e cadastrada. | Nota de corte cadastrada com sucesso. | Sucesso |
 |  TC-01  | Nota de corte inválida | Sistema identifica e notifica o usuário informando que o dado do campo da nota de corte está inválido, solicitando um novo preenchimento. | Notificação de nota de corte inválida. | Sucesso |
-|  TC-01  | Tamanho válido | Tamanho dos grupos validado e cadastrado | Tamanho dos grupos cadastrado com sucesso. | Sucesso |
-|  TC-01  | Tamanho inválido | Sistema identifica e notifica o usuário informando que o dado do campo do tamanho dos grupos está inválido, solicitando um novo preenchimento | Notificação de tamanho inválido | Sucesso |
-|  TC-01  | Acréscimo válido | Acréscimo validado e cadastrado | Acréscimo validado e cadastrado com sucesso. | Sucesso |
-|  TC-01  | Acréscimo inválido | Sistema identifica e notifica o usuário informando que o dado do campo do acréscimo está inválido, solicitando um novo preenchimento | Notificação de acréscimo inválido | Sucesso |
+|  TC-01  | Tamanho válido | Tamanho dos grupos validado e cadastrado. | Tamanho dos grupos cadastrado com sucesso. | Sucesso |
+|  TC-01  | Tamanho inválido | Sistema identifica e notifica o usuário informando que o dado do campo do tamanho dos grupos está inválido, solicitando um novo preenchimento. | Notificação de tamanho inválido. | Sucesso |
+|  TC-01  | Acréscimo válido | Acréscimo validado e cadastrado. | Acréscimo validado e cadastrado com sucesso. | Sucesso |
+|  TC-01  | Acréscimo inválido | Sistema identifica e notifica o usuário informando que o dado do campo do acréscimo está inválido, solicitando um novo preenchimento. | Notificação de acréscimo inválido. | Sucesso |
 
 
 
