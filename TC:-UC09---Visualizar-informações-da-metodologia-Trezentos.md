@@ -10,20 +10,20 @@
  >[1. TC01: Visualizar informações sobre a metodologia Trezentos](#1-tc01---visualizar-informações-sobre-a-metodologia-trezentos)
 
 
-# 1. TC01: Visualizar informações sobre a metodologia Trezentos
+## 1. TC01: Visualizar informações sobre a metodologia Trezentos
 
-## Descrição
+### Descrição
 
 <p align="justify"> &emsp;&emsp;O usuário solicita a visualização sobre o método Trezentos.</p>
 
-## Pré-condições
+### Pré-condições
 
 <p align="justify"> &emsp;&emsp;O aplicativo deve estar aberto.</p>
 
-## Pós-condições
+### Pós-condições
 
 <p align="justify"> &emsp;&emsp;O usuário será levado para uma tela onde será disponibilizado informações sobre o Trezentos, como vídeos e artigos sobre a metodologia.</p>
 
-## Dados necessários
+### Dados necessários
 
 <p align="justify"> &emsp;&emsp;Não se aplica.</p>
