@@ -8,8 +8,9 @@
 | 01/04/2017 |   1.4  | Alteração dos tópicos 3.10               |Weyler Almeida                  |
 | 02/04/2017 |   1.5  | Alteração dos tópicos restantes             |Guilherme Augusto e Weyler Almeida                  |
 | 05/04/2017 |   1.6  | Revisão Textual                 |Bruna Pinos e Guilherme Lacerda                    |
+| 09/04/2017 |   1.6  | Revisão do Documento               |Ana Carolina   
+|
 
-| 09/04/2017 |   1.6  | Revisão do Documento               |Ana Carolina   |
 # Sumário
 
 >[1. Introdução](#1-introdução)
