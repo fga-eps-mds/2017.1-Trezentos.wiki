@@ -84,14 +84,17 @@
 
 ## 2.4 Iteração 4
 ### Qualidade do produto: 
-<p align="justify">&emsp;&emsp; De acordo com a análise do produto e seu código-fonte utilizando o SonarQube, apesar do código apresentar boa manutenibilidade, podemos elicitar como aspectos negativos: </p> 
 
-- 429 potenciais defeitos no código (Code Smells)
-- 22.1% de código duplicado
-- 32 vulnerabilidades 
-- 99 bugs
-- Complexidade alta em alguns arquivos de View e Model
-- Necessidade de melhora na confiabilidade do software
+<p align="justify">&emsp;&emsp; De acordo com a análise do produto e seu código-fonte utilizando o SonarQube, obteve-se os dados a seguir. </p> 
+
+![Visão Geral](images/visao-geral.png "Visão Geral")
+
+![Tamanho](images/tamanho.png "Tamanho")
+
+![Duplications](images/duplications.png "Duplications")
+
+![Classificações](images/classificacoes.png "Classificações")
+
 
 ### Desempenho do processo:
 
