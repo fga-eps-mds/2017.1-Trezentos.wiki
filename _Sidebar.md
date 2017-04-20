@@ -45,9 +45,9 @@
 
 ## Encerramento
 
-* ✅  [_Postmortem_](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Postmortem)
-* ✅  [_Release Notes_](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Release-Notes)
-* ☑️  [Apresentação]()
+* :white_check_mark: [_Postmortem_](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Postmortem)
+* :white_check_mark:  [_Release Notes_](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Release-Notes)
+* :white_check_mark:  [Apresentação](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Apresenta%C3%A7%C3%A3o)
 
 <!--
 # Release 02
