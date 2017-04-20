@@ -63,6 +63,8 @@
 
 ![matriz de rastreabilidade](https://cloud.githubusercontent.com/assets/18271197/25071316/3c04b9ca-228a-11e7-85fb-2ea4d7b0eee8.png)
 
+[Para visão mais detalhada.](https://cloud.githubusercontent.com/assets/18271197/25071316/3c04b9ca-228a-11e7-85fb-2ea4d7b0eee8.png)
+
 ### 2.3.1 Descrição da Matriz
 
 <p align="justify">&emsp;&emsp;Logo embaixo se encontram as tabelas descritivas referentes a matriz de rastreabilidade:</p>
