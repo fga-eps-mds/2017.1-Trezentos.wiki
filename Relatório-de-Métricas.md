@@ -87,13 +87,13 @@
 
 <p align="justify">&emsp;&emsp; De acordo com a análise do produto e seu código-fonte utilizando o SonarQube, obteve-se os dados a seguir. </p> 
 
-![Visão Geral](images/visao-geral.png "Visão Geral")
+![Visão Geral](images/visao-geral.jpg "Visão Geral")
 
-![Tamanho](images/tamanho.png "Tamanho")
+![Tamanho](images/tamanho.jpg "Tamanho")
 
-![Duplications](images/duplications.png "Duplications")
+![Duplications](images/duplications.jpg "Duplications")
 
-![Classificações](images/classificacoes.png "Classificações")
+![Classificações](images/classificacoes.jpg "Classificações")
 
 
 ### Desempenho do processo:
