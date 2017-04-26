@@ -1,5 +1,3 @@
-### Planejamento da Release
-
 <p align = "justify">A release 2 tem início no dia 24 de abril de 2017 e vai até o dia 15 de junho de 2017.</p>
 
 <p align = "justify">A primeira semana (24 de abril até 30 de abril) foi dedicada para a realização do planejamento da release. Foi definido que o ponto a ser considerado seria o da implementação de uma ListView no Android com dados recuperados da API.</p>
