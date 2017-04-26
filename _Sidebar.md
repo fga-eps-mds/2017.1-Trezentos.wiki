@@ -1,3 +1,13 @@
+# Release 02
+
+## Planejamento
+
+- [Planejamento da Release]()
+
+## Sprints
+
+-----
+
 # Release 01
 
 * :white_check_mark: [Folha de Estilo](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Folhas-de-Estilo)
@@ -48,13 +58,3 @@
 * :white_check_mark: [_Postmortem_](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Postmortem)
 * :white_check_mark:  [_Release Notes_](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Release-Notes)
 * :white_check_mark:  [Apresentação](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Apresenta%C3%A7%C3%A3o)
-
-<!--
-# Release 02
-
-## Planejamento
-
-- [Planejamento da Release]()
-
-## Sprints
--->
