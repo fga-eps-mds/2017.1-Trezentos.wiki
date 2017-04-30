@@ -6,5 +6,8 @@
 
 <p align="justify">Tomando como base o escopo total do projeto, foi definido um product backlog contendo histórias de usuário e suas respectivas pontuações. O product backlog pode ser visualizado abaixo.</p>
 
-![image](https://cloud.githubusercontent.com/assets/8144779/25414215/a25cb5a0-2a06-11e7-9b71-dfeb8ea74f84.png)
+![image](https://cloud.githubusercontent.com/assets/8144779/25564868/a56ef746-2d92-11e7-8016-8d707d8db417.png)
 
+### Quadro de conhecimento inicial
+
+![image](https://cloud.githubusercontent.com/assets/8144779/25564660/80eeb5cc-2d8e-11e7-8bcd-06caf89e405d.png)
