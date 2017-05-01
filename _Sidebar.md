@@ -5,7 +5,7 @@
 - [Planejamento da Release](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Planejamento-da-Release)
 - [Indicadores](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Indicadores)
 
-## Sprints
+### Sprints
 
 #### Sprint 0
 
