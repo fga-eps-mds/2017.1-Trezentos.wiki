@@ -4,15 +4,13 @@
 
 - [Planejamento da Release](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Planejamento-da-Release)
 - [Indicadores](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Indicadores)
-- [EVM]()
+- [EVM](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Earned-Value-Management)
 
 ### Sprints
 
 **Sprint 0**
 
 - [Planejamento](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Planejamento-Sprint-0)
->>>>>>> b6be6a575cd55217dab5491c8dbc184c17f1c30a
-
 -----
 
 # Release 01
