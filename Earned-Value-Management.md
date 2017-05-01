@@ -1,10 +1,10 @@
 # Acompanhamento da EVM
 ----
 <p align="justify">Em cada uma das <i>Sprints</i> foi feita a análise da EVM, para acompanhamento da situação atual do projeto.</p>
-<p align="justify">A execução do EVM será explicado abaixo, e sua versão completa pode ser encontrada [aqui](https://docs.google.com/spreadsheets/d/1_GJeIADeEUDr1Oo4R6U-GlzMPz8XSDfRUF-QmwciUwg/edit?usp=sharing).</p>
+<p align="justify">A execução do EVM será explicado abaixo, e sua versão completa pode ser encontrada <a href="https://docs.google.com/spreadsheets/d/1_GJeIADeEUDr1Oo4R6U-GlzMPz8XSDfRUF-QmwciUwg/edit?usp=sharing">aqui</a>.</p>
 
 ## Sprints
-<p align="justify">Segundo o definido no [Termo de Abertura](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Termo-de-Abertura-do-Projeto), o custo por semana de cada integrante da equipe é de R$ 153,00. A partir disso o custo de uma <i>sprint</i> com duração de uma semana é de R$ 1836,00, considerando um total de 12 integrantes. Nas <i>sprints</i> com duração de 2 semanas o custo é de R$ 3672,00. Como o previsto temos 7 semanas de desenvolvimento, totalizando R$ 12852,00, o valor planejado para release (BAC).</p>
+<p align="justify">Segundo o definido no<a href="https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Termo-de-Abertura-do-Projeto"> Termo de Abertura</a>, o custo por semana de cada integrante da equipe é de R$ 153,00. A partir disso o custo de uma <i>sprint</i> com duração de uma semana é de R$ 1836,00, considerando um total de 12 integrantes. Nas <i>sprints</i> com duração de 2 semanas o custo é de R$ 3672,00. Como o previsto temos 7 semanas de desenvolvimento, totalizando R$ 12852,00, o valor planejado para release (BAC).</p>
 
 ## Valor Planejado (PV) e Custo Real (AC)
 <p align="justify">Como a EVM foi baseada no valor da <i>sprint</i>, independente dos pontos planejados, o custo dela não mudaria com a equipe não entregando ou entregando além do planjeado. Resumindo o Custo Real o Custo Planjeado serão os mesmos.</p>
