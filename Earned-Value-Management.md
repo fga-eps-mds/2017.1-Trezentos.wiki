@@ -42,7 +42,7 @@ Onde:
 # Custo da Release
 |                 Recursos                |   Preço Unitário   |       Quantidade      | Preço Total |
 |:---------------------------------------:|:------------------:|:---------------------:|:-----------:|
-| Integrante da equipe de desenvolvimento | R$ 153,00 / semana |  12 durante 7 semanas | R$ 12852,00 |
-|      Plano de Internet Banda Larga      |   R$ 84,90 / mês   | 12 durante 1,75 meses |  R$ 1782,90 |
-|                  <i>Coach<i>                  |  R$ 30,60 / semana |  2 durante 7 semanas  |  R$ 428,40  |
-|               Custo Total               |          -         |           -           | R$ 15063,30 |
+| Integrante da equipe de desenvolvimento | R$ 153,00 / semana |  12 durante 5 semanas | R$ 9180,00 |
+|      Plano de Internet Banda Larga      |   R$ 84,90 / mês   | 12 durante 1,25 meses |  R$ 1273,50 |
+|                  <i>Coach<i>                  |  R$ 30,60 / semana |  2 durante 5 semanas  |  R$ 306,00  |
+|               Custo Total               |          -         |           -           | R$ 10759,50 |
