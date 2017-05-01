@@ -7,7 +7,7 @@
 
 ### Sprints
 
-#### Sprint 0
+**Sprint 0**
 
 - [Planejamento](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Planejamento-Sprint-0)
 
