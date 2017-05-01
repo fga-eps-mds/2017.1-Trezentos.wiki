@@ -8,6 +8,11 @@
 
 ![image](https://cloud.githubusercontent.com/assets/8144779/25564868/a56ef746-2d92-11e7-8016-8d707d8db417.png)
 
+### Roadmap
+
+![trezentos roadmap](https://cloud.githubusercontent.com/assets/15203823/25565483/00f0f1ae-2d9e-11e7-805d-101a743faab5.png)
+
+
 ### Quadro de conhecimento inicial
 
 ![image](https://cloud.githubusercontent.com/assets/8144779/25564660/80eeb5cc-2d8e-11e7-8bcd-06caf89e405d.png)
