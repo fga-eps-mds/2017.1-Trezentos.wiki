@@ -88,9 +88,9 @@
 
 #### _**Tasks**_
 
-- [ ] Realizar os testes unitários das classes do pacote Model
+- [ ] Realizar os teste das classes do pacote Model
 
-- [ ] Realizar os teste unitários das classes do pacote DAO
+- [ ] Realizar os teste das classes do pacote DAO
 
 #### **Critérios de Aceitação**
 
@@ -105,9 +105,9 @@
 
 #### _**Tasks**_
 
-- [ ] Realizar os testes unitários das classes do pacote Controller.
+- [ ] Realizar os teste das classes do pacote Controller.
 
-- [ ] Realizar os teste unitários das classes do pacote View.
+- [ ] Realizar os teste das classes do pacote View.
 
 #### **Critérios de Aceitação**
 
