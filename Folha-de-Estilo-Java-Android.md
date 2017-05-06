@@ -4,10 +4,10 @@
 
 ``` Java
 
-    //exemplo bom
+    // Exemplo bom
     private String studentName;
 
-    //exemplo ruim
+    // Exemplo ruim
     private String studentname;
 
 ```
@@ -16,12 +16,12 @@
 
 ``` Java
 
-    //exemplo bom
+    // Exemplo bom
     private void setStudentName(int studentName){
         this.studentName = studentName;
     }
 
-    //exemplo ruim
+    // Exemplo ruim
     private void setstudentname(int studentname){
         this.studentName = studentname;
     }
@@ -31,14 +31,14 @@
 
 ``` Java
 
-    //exemplo bom
+    // Exemplo bom
     private void registerUser(User user){
         UserDAO userDAO = new UserDAO(getActivity());
 
         userDAO.saveUser(user);
     }
 
-    //exemplo ruim
+    // Exemplo ruim
     private void userRegistration(User user){
         UserDAO userDAO = new UserDAO(getActivity());
 
@@ -51,14 +51,14 @@
 
 ``` Java
 
-    //exemplo bom
+    // Exemplo bom
     public class EventException extends Exception{
         public EventException(String message){
             super(message);
         }
     }
 
-    //exemplo ruim
+    // Exemplo ruim
     public class eventexception extends Exception{
         public EventException(String message){
             super(message);
@@ -70,10 +70,10 @@
 
 ``` Java
 
-    //exemplo bom
+    // Exemplo bom
     private EditText emailField;
 
-    //exemplo ruim
+    // Exemplo ruim
     private EditText ef;
 
 ```
@@ -82,10 +82,10 @@
 
 ``` Java
 
-    //exemplo bom
+    // Exemplo bom
     private Button LogginButton;
 
-    //exemplo ruim
+    // Exemplo ruim
     private Button b;
 
 ```
@@ -94,10 +94,10 @@
 
 ``` Java
 
-    //exemplo bom
+    // Exemplo bom
     private static int MINIMUM_PASSWORD_HEIGHT = 6;
 
-    //exemplo ruim
+    // Exemplo ruim
     private static int MINIMUMPASSWORDHEIGHT = 6;
 
 ```
@@ -106,10 +106,10 @@
 
 ``` Java
 
-    //exemplo bom
+    // Exemplo bom
     private String urlPostSaveStudent = https://trezentos-api.herokuapp.com/api/student/save;
 
-    //exemplo ruim
+    // Exemplo ruim
     private String URLPostSaveStudent = https://trezentos-api.herokuapp.com/api/student/save;
 
 ```
@@ -122,12 +122,12 @@
 
 ``` Java
     
-    //exemplo bom
+    // Exemplo bom
     public String getStudentName(){
         return studentName;
     }
 
-    //exemplo ruim
+    // Exemplo ruim
     public String getStudentName(){
     return studentName;
     }
@@ -137,7 +137,7 @@
 
 ``` Java
 
-    //exemplo bom
+    // Exemplo bom
     @Override
     public boolean onCreateOptionsMenu(Menu menu){
         getMenuInflater().inflate(R.menu.menu_event_consultation, menu);
@@ -151,7 +151,7 @@
         return true;
     }
 
-    //exemplo ruim
+    // Exemplo ruim
     @Override
     public boolean onCreateOptionsMenu(Menu menu){
         getMenuInflater().inflate(R.menu.menu_event_consultation, menu);
@@ -169,10 +169,10 @@
 
 ``` Java
 
-    //exemplo bom
-    public String convertStudentToJson(Student studentToSave) {
+    // Exemplo bom
+    public String convertStudentToJson(Student studentToSave){
         JSONStringer studentJson = new JSONStringer();
-        try {
+        try{
             studentJson.object()
                .key("id").value(studentToSave.getId())
                .key("name").value(studentToSave.getName())
@@ -182,13 +182,13 @@
                .key("class").value(studentToSave.getClass())
                .key("photoPath").value(studentToSave.getPhotoPath())
                .endObject();
-        } catch (JSONException e) {
+        }catch (JSONException e){
             e.printStackTrace();
         }
         return studentJson.toString();
     }
 
-    //exemplo ruim
+    // Exemplo ruim
     public String convertStudentToJson(Student studentToSave) {
         JSONStringer studentJson = new JSONStringer();
         try {
@@ -205,12 +205,12 @@
 
 ``` Java
 
-    //exemplo bom
+    // Exemplo bom
     public List<Group> getClassGroups(){
         return groups;
     }
 
-    //exemplo ruim
+    // Exemplo ruim
     public List<Group> getClassGroups()
     {
         return groups;
@@ -218,16 +218,16 @@
 
 ```
 
-**2.5.** Não deve haver espaços entre operadores, comparadores, `=`, `:` e `?`.
+**2.5.** Deve haver espaços entre operadores, comparadores, `=`, `:` e `?`.
 
 ``` Java
     
-    //exemplo bom
+    // Exemplo bom
     private void setClassIdOwner(int idOwner){
         this.idOwner = idOwner;
     }
 
-    //exemplo ruim
+    // Exemplo ruim
     private void setClassIdOwner(int idOwner){
         this.idOwner=idOwner;
     }
@@ -238,12 +238,12 @@
 
 ``` Java
 
-    //exemplo bom
+    // Exemplo bom
     private void setRate(Integer rate){
         this.rate = rate;
     }
 
-    //exemplo ruim
+    // Exemplo ruim
     private void setRate  ( Integer rate ) {
         this.rate = rate;
     }
@@ -254,7 +254,7 @@
 
 ``` Java
 
-    //exemplo bom
+    // Exemplo bom
     for(i = 0; i < students.size(); i++){
         for(int j = 0; j < students.size() - 1; j++){
             if(student.get(j) > student.get(j + 1)){
@@ -265,7 +265,7 @@
 	}
     }
 
-    //exemplo ruim
+    // Exemplo ruim
     for(i = 0;i < students.size();i++){
         for(int j = 0; j < students.size() - 1; j++){
             if(student.get(j) > student.get(j + 1)){
@@ -280,7 +280,7 @@
 
 ``` Java
 
-    //exemplo bom
+    // Exemplo bom
     private boolean getUserLoginStatus(){
        boolean isUserLoggedIn = false;
        LoginUtility loginUtility = new LoginUtility(this.getActivity());
@@ -295,7 +295,7 @@
         return isUserLoggedIn;
     }
 
-    //exemplo ruim
+    // Exemplo ruim
     private boolean getUserLoginStatus () {
        boolean isUserLoggedIn = false;
        LoginUtility loginUtility = new LoginUtility(this.getActivity());
@@ -321,12 +321,12 @@
 
 ``` Java
     
-    //exemplo bom
-    //Sets the required adapter to adapt items of the places array in items of the places list
+    // Exemplo bom
+    // Sets the required adapter to adapt items of the places array in items of the places list
     PlaceAdapter placeAdapter = new PlaceAdapter(getActivity(),places);
 
-    //exemplo ruim
-    //Sets the required adapter to adapt items of the places array in items of the places list
+    // Exemplo ruim
+    // Sets the required adapter to adapt items of the places array in items of the places list
         PlaceAdapter placeAdapter = new PlaceAdapter(getActivity(),places);
 
 ```
@@ -337,11 +337,11 @@
 
 ``` Java
 
-    //exemplo bom
+    // Exemplo bom
     //File: ClassHelper.java
     //Purpose: Contains methods to help class' management
 
-    //exemplo ruim
+    // Exemplo ruim
     /**
     * File: ClassHelper.java
     * Purpose: Contains methods to help class' management
@@ -352,13 +352,13 @@
 
 ``` Java
     
-    //exemplo bom
+    // Exemplo bom
     @Override
     public void onCreate(Bundle savedInstanceState){
         super.onCreate(savedInstanceState);
     }
 
-    //exemplo ruim
+    // Exemplo ruim
     public void onCreate(Bundle savedInstanceState){
         super.onCreate(savedInstanceState);
     }
@@ -372,11 +372,11 @@
 
 ``` Java
     
-    //exemplo bom
+    // Exemplo bom
     private final Double INVALID_LATITUDE = Double.valueOf(91);
     private Double latitude = INVALID_LATITUDE;
 
-    //exemplo ruim
+    // Exemplo ruim
     private Double latitude = Double.valueOf(91);
 ```
 
@@ -384,7 +384,7 @@
 
 ``` Java
     
-    //exemplo bom
+    // Exemplo bom
     public String convertStudentToJson(Student studentToSave) {
         JSONStringer studentJson = new JSONStringer();
         try {
