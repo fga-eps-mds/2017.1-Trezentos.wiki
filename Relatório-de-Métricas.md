@@ -5,7 +5,7 @@
 |:----------:|:------:|:-----------------------:|:---------------:|
 | 19/04/2017 | 1.0 | Criação do documento | Júlio Xavier  |
 | 19/04/2017 | 1.1 | Coleta das métricas de código | Júlio Xavier  |
-| 19/04/2017 | 1.2 | Coleta das métricas de produtividade | Cecilia Dib  |
+| 19/04/2017 | 1.2 | Coleta das métricas de produtividade e retrabalho | Cecilia Dib  |
 
 ----
 
