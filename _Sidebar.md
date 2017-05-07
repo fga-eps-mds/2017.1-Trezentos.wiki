@@ -11,6 +11,9 @@
 **Sprint 0**
 
 - [Planejamento](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Planejamento-Sprint-0)
+
+- [Resultados](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Resultados-Sprint-0)
+
 -----
 
 # Release 01
