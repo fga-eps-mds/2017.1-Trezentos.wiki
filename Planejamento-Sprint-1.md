@@ -1,16 +1,16 @@
-**Número da _Sprint_**: 0
+**Número da _Sprint_**: 1
 
-**Data de Início**: 01/05/2017
+**Data de Início**: 08/05/2017
 
-**Data de Término**: 07/05/2017
+**Data de Término**: 14/05/2017
 
 **Duração**: Uma semana
 
-**Pontos Planejados**: 24
+**Pontos Planejados**: 22
 
-**Pontos Adicionados**: 0
+**Pontos Adicionados**: 8
 
-**Pontos Totais**: 24
+**Pontos Totais**: 30
 
 -------
 [1. Papéis](#1-papéis)
@@ -24,139 +24,132 @@
 ## 1. Papéis
 
 **Scrum Master:**
-- Gabriel Clímaco
+- Cecília Dib
 
 **Product Owner:**
-- Elmar Roberto
+- Maria Carolina
 
 **Desenvolvedores:**
 - Todo o time
 
 ## 2. Pareamento
 
-- Cecília Dib e Guilherme Lacerda
-
-- Júlio Xavier e Ícaro Pereira
-
-- Maria Carolina e Weyler Almeida
-
-- Guilherme Augusto e Bruna Pinos
-
-- Arthur Diniz e Ana Carolina
-
-- Gabriel Clímaco e Elmar Roberto
+![image](https://cloud.githubusercontent.com/assets/8144779/25783946/221f2dc6-333b-11e7-9234-1c9c86bb91c3.png)
 
 ## 3. Histórias da _Sprint_
 
-**US01** - Eu como desenvolvedor desejo refatorar os pacotes Model e DAO para garantir uma melhor qualidade do código.
+**US01** - Eu como usuário desejo buscar as salas existentes para poder me cadastrar em uma delas.
 
 #### _**Tasks**_
 
-- [ ] Aplicar a folha de estilo.
+- [ ] Criar campo para a busca.
 
-- [ ] Aplicar boas práticas de programação.
+- [ ] Recuperar as salas do banco.
 
-- [ ] Modularizar métodos e classes.
-
-- [ ] Melhorar os indicares de qualidade do código.
-
-**Pontos:** 3
-
-**Responsáveis:** Cecília Dib e Guilherme Lacerda.
-
--------
-
-**US02** - Eu como desenvolvedor desejo refatorar os pacotes Controller e View para garantir uma melhor qualidade do código.
-
-#### _**Tasks**_
-
-- [ ] Aplicar a folha de estilo.
-
-- [ ] Aplicar boas práticas de programação.
-
-- [ ] Modularizar métodos e classes.
-
-- [ ] Melhorar os indicares de qualidade do código.
-
-**Pontos:** 3
-
-**Responsáveis:** Júlio Xavier e Ícaro Pereira
-
---------
-
-**US03** - Eu como desenvolvedor desejo testar os pacotes Model e DAO para garantir uma melhor qualidade do código.
-
-#### _**Tasks**_
-
-- [ ] Realizar os teste das classes do pacote Model
-
-- [ ] Realizar os teste das classes do pacote DAO
-
-#### **Critérios de Aceitação**
-
-- [ ]  A cobertura de Teste desses métodos deve ser maior do que 90%.
-
-**Pontos:** 5
-
-**Responsáveis:** Maria Carolina e Weyler Almeida
-
--------
-**US04** - Eu como desenvolvedor desejo testar os pacotes Controller e View para garantir uma melhor qualidade do código.
-
-#### _**Tasks**_
-
-- [ ] Realizar os teste das classes do pacote Controller.
-
-- [ ] Realizar os teste das classes do pacote View.
-
-#### **Critérios de Aceitação**
-
-- [ ]  A cobertura de Teste desses métodos deve ser maior do que 90%.
-
-**Pontos:** 5
-
-**Responsáveis:** Guilherme Augusto e Bruna Pinos.
-
---------------
-
-**US05** - Eu como desenvolvedor desejo refatorar o fluxo de gerenciamento de salas para corrigir os bugs e garantir bom funcionamento da aplicação.
-
-#### **_Tasks_**
-
-- [ ] Garantir que assim que uma sala é salva, a mesma aparece na lista de salas.
-
-- [ ] Salvar e recuperar uma prova no banco de dados.
-
-- [ ] Realizar os testes para o código adicionado.
-
-#### **Critérios de Aceitação**
-
-- [ ] Usuário deve ser capaz de criar uma sala.
-
-- [ ] Usuário deve ser capaz de criar uma prova.
-
-- [ ] Usuário deve ser capaz de visualizar sala criada.
-
-- [ ] Usuário deve ser capaz de visualizar prova criada.
-
-- [ ] Cobertura de teste do código adicionado acima de 90%.
-
-**Pontos:** 5
-
-**Responsáveis:** Arthur Diniz e Ana Carolina.
-
------------
-
-**US06** - Eu como desenvolvedor desejo realizar os testes da API para garantir uma melhor qualidade do código.
-
-#### **_Tasks_**
-
-- [ ] Testar todo o código da API.
+- [ ] Mostrar as salas encontradas numa ListView.
 
 #### Critérios de Aceitação
 
-- [ ]  Cobertura de teste acima de 90%.
+- [ ] O usuário deve ser capaz de buscar uma sala pelo nome.
 
-**Pontos:** 3
+- [ ] O código adicionado deve ser testado.
 
-**Responsáveis:** Gabriel Clímaco e Elmar Roberto.
+**Pontos:** 5
+
+**Responsáveis:** 
+
+-------
+
+**US02** - Eu como aluno desejo me cadastrar em uma sala para poder participar da metodologia.
+
+#### _**Tasks**_
+
+- [ ] Criar campo para inserção de senha.
+
+- [ ] Salvar no banco o usuário cadastrado.
+
+#### Critérios de Aceitação
+
+- [ ] O usuário deve ser capaz de se cadastrar em uma sala.
+
+- [ ] O código adicionado deve ser testado.
+
+**Pontos:** 5
+
+**Responsáveis:** 
+
+--------
+
+**US04** - Eu como aluno desejo visualizar as salas as quais pertenço para poder ter acesso as suas informações.
+
+#### _**Tasks**_
+
+- [ ] Recuperar do banco as salas em que o usuário é aluno.
+
+- [ ] Mostrar as salas recuperadas em uma ListView.
+
+#### **Critérios de Aceitação**
+
+- [ ] O usuário deve ser capaz de visualizar as salas das quais ele é aluno.
+
+- [ ] O código adicionado deve ser testado.
+
+**Pontos:** 1
+
+**Responsáveis:**
+
+-------
+
+**TS07** - Eu como desenvolvedor desejo resgatar do banco as salas existentes para poder mostrá-las ao usuário.
+
+#### **_Tasks_**
+
+- [ ] Devolver as salas em que um usuário é aluno.
+
+#### **Critérios de Aceitação**
+
+- [ ] A API deve devolver as salas de um usuário.
+
+- [ ] O código adicionado deve ser testado.
+
+**Pontos:** 1
+
+**Responsáveis:**
+
+-----------
+
+**TS08** - Eu como desenvolvedor desejo definir um algorítimo para ordenação de alunos para que o usuário possa definir os grupos de estudo.
+
+#### _**Tasks**_
+
+- [ ] Ordenar os alunos por notas.
+
+- [ ] Separa os alunos em grupos de tamanho definido pelo usuário.
+
+#### **Critérios de Aceitação**
+
+- [ ]  Os alunos devem ser ordenados e separados em grupos de acordo com a lógica definida pelo cliente.
+
+- [ ]  O código adicionado deve ser testado.
+
+**Pontos:** 8.
+
+**Responsáveis:** Elmar Roberto e Ícaro Pereira.
+
+--------------
+
+**TS09** - Eu como usuário desejo ter os dados da minha sala salvos na nuvem para poder acessá-los de qualquer dispositivo móvel.
+
+#### **_Tasks_**
+
+- [ ] Dar update de uma sala com os dados novos.
+
+#### Critérios de Aceitação
+
+- [ ] Os dados novos da sala devem ser salvos.
+
+- [ ] O código de adicionado deve ser testado.
+
+**Pontos:** 2
+
+**Responsáveis:**
