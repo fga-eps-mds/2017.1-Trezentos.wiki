@@ -34,17 +34,7 @@
 
 ## 2. Pareamento
 
-- Cecília Dib e Guilherme Lacerda
-
-- Júlio Xavier e Ícaro Pereira
-
-- Maria Carolina e Weyler Almeida
-
-- Guilherme Augusto e Bruna Pinos
-
-- Arthur Diniz e Ana Carolina
-
-- Gabriel Clímaco e Elmar Roberto
+![image](https://cloud.githubusercontent.com/assets/8144779/25784649/3e25cc30-3347-11e7-93ea-0b27645c007f.png)
 
 ## 3. Histórias da _Sprint_
 
