@@ -11,10 +11,6 @@
 
 * [1.5 Quadro de Conhecimento](#15-quadro-de-conhecimento)
 
-* [1.6 Análise do _Scrum Master_](#16-análise-do-scrum-master)
-
-* [1.7 Análise do _Product Owner_](#17-análise-do-product-owner)
-
 [2. Indicadores de Qualidade do Código](#2-indicadores-de-qualidade-do-código)
 
 * [2.1 Métricas](#21-métricas)
@@ -31,28 +27,24 @@
 
 ### 1.1 Fechamento da _Sprint_
 
+![image](https://cloud.githubusercontent.com/assets/8144779/25783490/481afbac-3333-11e7-838d-f07ac4d754a8.png)
 
-**Pontos Concluídos:** 
+**Pontos entregues: 16**
 
 ### 1.2 _Burndown_
 
+![image](https://cloud.githubusercontent.com/assets/8144779/25783505/6db04d04-3333-11e7-94cd-8651622e41d6.png)
 
 ### 1.3 _Velocity_
 
+![image](https://cloud.githubusercontent.com/assets/8144779/25783531/d251a5b4-3333-11e7-8e81-84f151a9c965.png)
 
 ### 1.4 Retrospectiva
 
 
-
 ### 1.5 Quadro de Conhecimento
 
-
-### 1.6 Análise do _Scrum Master_
-
-
-
-### 1.7 Análise do _Product Owner_
-
+![image](https://cloud.githubusercontent.com/assets/8144779/25783536/e8aab7a6-3333-11e7-8c02-98281a64453d.png)
 
 ## 2. Indicadores de Qualidade do Código
 
@@ -82,7 +74,4 @@
 
 #### Gráficos
 
-
-
-### 3.1 Análise do _Scrum Master_
 
