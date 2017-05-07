@@ -15,8 +15,6 @@
 
 * [2.1 Métricas](#21-métricas)
 
-* [2.2 Análise do _Scrum Master_](#22-análise-do-scrum-master)
-
 [3. EVM](#3-evm)
 
 * [3.1 Análise do _Scrum Master_](#31-análise-do-scrum-master)
@@ -65,8 +63,6 @@
 #### _View_
 
 
-
-### 2.2 Análise do _Scrum Master_
 
 ## 3. EVM
 
