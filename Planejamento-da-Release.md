@@ -6,7 +6,7 @@
 
 <p align="justify">Tomando como base o escopo total do projeto, foi definido um product backlog contendo histórias de usuário e suas respectivas pontuações. O product backlog pode ser visualizado abaixo.</p>
 
-![image](https://cloud.githubusercontent.com/assets/8144779/25564868/a56ef746-2d92-11e7-8016-8d707d8db417.png)
+![image](https://cloud.githubusercontent.com/assets/8144779/25781348/7d2d4b98-330f-11e7-8b5a-f65c89b16a32.png)
 
 ### Roadmap
 
