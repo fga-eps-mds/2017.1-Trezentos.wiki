@@ -44,7 +44,7 @@
 
 ### 1.5 Quadro de Conhecimento
 
-![image](https://cloud.githubusercontent.com/assets/8144779/25783536/e8aab7a6-3333-11e7-8c02-98281a64453d.png)
+![image](https://cloud.githubusercontent.com/assets/8144779/25783571/93464df6-3334-11e7-8662-e353008518a7.png)
 
 ## 2. Indicadores de Qualidade do Código
 
