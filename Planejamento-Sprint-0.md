@@ -48,15 +48,13 @@
 
 ## 3. Histórias da _Sprint_
 
-**US01** - Eu como desenvolvedor desejo refatorar os pacotes Model e DAO para garantir uma melhor qualidade do código.
+**TS01** - Eu como desenvolvedor desejo refatorar os pacotes Model e DAO para garantir uma melhor qualidade do código.
 
 #### _**Tasks**_
 
 - [ ] Aplicar a folha de estilo.
 
 - [ ] Aplicar boas práticas de programação.
-
-- [ ] Modularizar métodos e classes.
 
 - [ ] Melhorar os indicares de qualidade do código.
 
@@ -66,15 +64,13 @@
 
 -------
 
-**US02** - Eu como desenvolvedor desejo refatorar os pacotes Controller e View para garantir uma melhor qualidade do código.
+**TS02** - Eu como desenvolvedor desejo refatorar os pacotes Controller e View para garantir uma melhor qualidade do código.
 
 #### _**Tasks**_
 
 - [ ] Aplicar a folha de estilo.
 
 - [ ] Aplicar boas práticas de programação.
-
-- [ ] Modularizar métodos e classes.
 
 - [ ] Melhorar os indicares de qualidade do código.
 
@@ -84,13 +80,13 @@
 
 --------
 
-**US03** - Eu como desenvolvedor desejo testar os pacotes Model e DAO para garantir uma melhor qualidade do código.
+**TS03** - Eu como desenvolvedor desejo testar os pacotes Model e DAO para garantir uma melhor qualidade do código.
 
 #### _**Tasks**_
 
 - [ ] Realizar os teste das classes do pacote Model
 
-- [ ] Realizar os teste das classes do pacote DAO
+- [ ] ~~Realizar os teste das classes do pacote DAO~~
 
 #### **Critérios de Aceitação**
 
@@ -101,7 +97,7 @@
 **Responsáveis:** Maria Carolina e Weyler Almeida
 
 -------
-**US04** - Eu como desenvolvedor desejo testar os pacotes Controller e View para garantir uma melhor qualidade do código.
+**TS04** - Eu como desenvolvedor desejo testar os pacotes Controller e View para garantir uma melhor qualidade do código.
 
 #### _**Tasks**_
 
@@ -119,7 +115,7 @@
 
 --------------
 
-**US05** - Eu como desenvolvedor desejo refatorar o fluxo de gerenciamento de salas para corrigir os bugs e garantir bom funcionamento da aplicação.
+**TS05** - Eu como desenvolvedor desejo refatorar o fluxo de gerenciamento de salas para corrigir os bugs e garantir bom funcionamento da aplicação.
 
 #### **_Tasks_**
 
@@ -147,7 +143,7 @@
 
 -----------
 
-**US06** - Eu como desenvolvedor desejo realizar os testes da API para garantir uma melhor qualidade do código.
+**TS06** - Eu como desenvolvedor desejo realizar os testes da API para garantir uma melhor qualidade do código.
 
 #### **_Tasks_**
 
