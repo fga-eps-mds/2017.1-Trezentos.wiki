@@ -56,7 +56,7 @@
 
 **Pontos:** 5
 
-**Responsáveis:** 
+**Responsáveis:** Arthur Diniz e Guilherme Augusto.
 
 -------
 
@@ -76,7 +76,7 @@
 
 **Pontos:** 5
 
-**Responsáveis:** 
+**Responsáveis:** Gabriel Clímaco e Ana Carolina.
 
 --------
 
@@ -96,7 +96,7 @@
 
 **Pontos:** 1
 
-**Responsáveis:**
+**Responsáveis:** Bruna Pinos e Guilherme Lacerda.
 
 -------
 
@@ -114,7 +114,7 @@
 
 **Pontos:** 1
 
-**Responsáveis:**
+**Responsáveis:** Maria Carolina e Cecília Dib.
 
 -----------
 
@@ -152,4 +152,4 @@
 
 **Pontos:** 2
 
-**Responsáveis:**
+**Responsáveis:** Júlio Xávier e Weyler Almeida.
