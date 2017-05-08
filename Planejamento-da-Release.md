@@ -10,7 +10,7 @@
 
 ### Roadmap
 
-![trezentos roadmap](https://cloud.githubusercontent.com/assets/15203823/25565483/00f0f1ae-2d9e-11e7-805d-101a743faab5.png)
+![trezentos roadmap](https://cloud.githubusercontent.com/assets/15203823/25828711/2478c08a-3428-11e7-9252-002e762bf625.png)
 
 
 ### Quadro de conhecimento inicial
