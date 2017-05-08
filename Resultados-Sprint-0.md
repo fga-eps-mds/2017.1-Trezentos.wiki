@@ -39,6 +39,7 @@
 
 ### 1.4 Retrospectiva
 
+![image](https://cloud.githubusercontent.com/assets/8144779/25789710/1ebfa626-3389-11e7-8e7e-9da8780465f0.png)
 
 ### 1.5 Quadro de Conhecimento
 
