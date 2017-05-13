@@ -1,0 +1,77 @@
+------
+[1. Indicadores de Qualidade do Processo](#1-indicadores-de-qualidade-do-processo)
+
+* [1.1 Fechamento da _Sprint_](#11-fechamento-da-sprint)
+
+* [1.2 _Burndown_](#12-burndown)
+
+* [1.3 _Velocity_](#13-velocity)
+
+* [1.4 Retrospectiva](#14-retrospectiva)
+
+* [1.5 Quadro de Conhecimento](#15-quadro-de-conhecimento)
+
+[2. Indicadores de Qualidade do Código](#2-indicadores-de-qualidade-do-código)
+
+* [2.1 Métricas](#21-métricas)
+
+[3. EVM](#3-evm)
+
+* [3.1 Análise do _Scrum Master_](#31-análise-do-scrum-master)
+
+------
+
+## 1. Indicadores de Qualidade do Processo
+
+### 1.1 Fechamento da _Sprint_
+
+![image](https://cloud.githubusercontent.com/assets/15203823/26029678/bc2913de-3811-11e7-8b85-0929a8b0491d.png)
+
+**Pontos entregues: 38**
+
+### 1.2 _Burndown_
+
+![image](https://cloud.githubusercontent.com/assets/15203823/26029784/cc0324f0-3813-11e7-8aa6-d5aa869f7d2e.png)
+
+### 1.3 _Velocity_
+
+
+### 1.4 Retrospectiva
+
+![image](https://cloud.githubusercontent.com/assets/15203823/26029682/fc64dfc8-3811-11e7-8972-785ec2e2b0e8.png)
+
+### 1.5 Quadro de Conhecimento
+
+![image](https://cloud.githubusercontent.com/assets/15203823/26029703/aee836cc-3812-11e7-9a0c-32406cec6c1c.png)
+
+## 2. Indicadores de Qualidade do Código
+
+### 2.1 Métricas
+
+#### _Model_
+
+
+
+#### _Controller_
+
+
+
+#### _DAO_
+
+
+
+#### _View_
+
+
+
+## 3. EVM
+
+#### Gráficos
+
+![image](https://cloud.githubusercontent.com/assets/15203823/26029719/d551ff28-3812-11e7-82c1-272abcefa7c6.png)
+
+![image](https://cloud.githubusercontent.com/assets/15203823/26029734/f91dd774-3812-11e7-99fe-8e840706d2e7.png)
+
+![image](https://cloud.githubusercontent.com/assets/15203823/26029738/0908a614-3813-11e7-8da4-f51a4c032ef3.png)
+
+![image](https://cloud.githubusercontent.com/assets/15203823/26029742/1a50a138-3813-11e7-8ddc-e9fab2c6f5ec.png)
