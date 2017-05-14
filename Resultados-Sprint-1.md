@@ -31,10 +31,11 @@
 
 ### 1.2 _Burndown_
 
-![image](https://cloud.githubusercontent.com/assets/15203823/26029784/cc0324f0-3813-11e7-8aa6-d5aa869f7d2e.png)
+![burndown](https://cloud.githubusercontent.com/assets/8144779/26034470/6494c0c8-3893-11e7-9eaa-bff4ccbdd08a.png)
 
 ### 1.3 _Velocity_
 
+![velocity](https://cloud.githubusercontent.com/assets/8144779/26034461/4bec36c8-3893-11e7-81fa-43b8919bb167.png)
 
 ### 1.4 Retrospectiva
 
