@@ -35,7 +35,7 @@
 
 ### 1.3 _Velocity_
 
-![image](https://cloud.githubusercontent.com/assets/8144779/25783531/d251a5b4-3333-11e7-8e81-84f151a9c965.png)
+![image](https://cloud.githubusercontent.com/assets/8144779/26034390/5585fae4-3892-11e7-9d94-ffe08ba1d746.png)
 
 ### 1.4 Retrospectiva
 
