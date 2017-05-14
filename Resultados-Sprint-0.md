@@ -31,7 +31,7 @@
 
 ### 1.2 _Burndown_
 
-![image](https://cloud.githubusercontent.com/assets/15203823/26029789/d8496558-3813-11e7-8c1e-2f9e9b248e37.png)
+![burndown](https://cloud.githubusercontent.com/assets/8144779/26034496/c9d0deb8-3893-11e7-9653-2c6df6bcc166.png)
 
 ### 1.3 _Velocity_
 
