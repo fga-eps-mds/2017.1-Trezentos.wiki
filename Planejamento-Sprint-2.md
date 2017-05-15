@@ -54,7 +54,7 @@
 
 **Pontos:** 5
 
-**Responsáveis:** Arthur Diniz e Ícaro Pereira.
+**Responsáveis:** Arthur Diniz e Bruna Pinos.
 
 -------
 
@@ -94,7 +94,7 @@
 
 **Pontos:** 2
 
-**Responsáveis:** Bruna Pinos e Ana Carolina.
+**Responsáveis:** Ícaro Pereira e Ana Carolina.
 
 -------
 
