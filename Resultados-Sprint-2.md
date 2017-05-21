@@ -7,8 +7,6 @@
 
 * [1.3 _Velocity_](#13-velocity)
 
-![image](https://cloud.githubusercontent.com/assets/8144779/26287893/b17f04bc-3e5a-11e7-91a0-e50d440ebb58.png)
-
 * [1.4 Retrospectiva](#14-retrospectiva)
 
 * [1.5 Quadro de Conhecimento](#15-quadro-de-conhecimento)
@@ -37,7 +35,7 @@
 
 ### 1.3 _Velocity_
 
-
+![image](https://cloud.githubusercontent.com/assets/8144779/26287893/b17f04bc-3e5a-11e7-91a0-e50d440ebb58.png)
 
 ### 1.4 Retrospectiva
 
@@ -45,7 +43,7 @@
 
 ### 1.5 Quadro de Conhecimento
 
-![photo4976561065685002161](https://cloud.githubusercontent.com/assets/15203823/26287865/4d0a8bdc-3e5a-11e7-8b39-144ecbfc1e77.jpg)
+![photo4976835020173977542](https://cloud.githubusercontent.com/assets/15203823/26287900/bee748ee-3e5a-11e7-96eb-c369ba0ef0e1.jpg)
 
 ## 2. Indicadores de Qualidade do Código
 
