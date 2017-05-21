@@ -7,6 +7,8 @@
 
 * [1.3 _Velocity_](#13-velocity)
 
+![image](https://cloud.githubusercontent.com/assets/8144779/26287893/b17f04bc-3e5a-11e7-91a0-e50d440ebb58.png)
+
 * [1.4 Retrospectiva](#14-retrospectiva)
 
 * [1.5 Quadro de Conhecimento](#15-quadro-de-conhecimento)
