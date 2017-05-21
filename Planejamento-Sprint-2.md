@@ -78,26 +78,6 @@
 
 --------
 
-**US06** - Eu como aluno desejo visualizar as informações do meu grupo para me manter informado sobre as notas.
-
-#### _**Tasks**_
-
-- [ ] Recuperar do banco os grupos de uma sala em que o usuário é aluno.
-
-- [ ] Mostrar as informações do grupo ao aluno.
-
-#### **Critérios de Aceitação**
-
-- [ ] O usuário deve ser capaz de visualizar os grupos dos quais ele faz parte.
-
-- [ ] O código adicionado deve ser testado.
-
-**Pontos:** 2
-
-**Responsáveis:** Ícaro Pereira e Ana Carolina.
-
--------
-
 **US07** - Eu como professor/monitor desejo atribuir a segunda nota para poder aplicar a metodologia.
 
 #### **_Tasks_**
