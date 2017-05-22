@@ -36,7 +36,7 @@
 
 ## 2. Pareamento
 
-
+![image](https://cloud.githubusercontent.com/assets/8144779/26289930/46c3c188-3e7a-11e7-9bfc-19a9d7fbcfdf.png)
 
 ## 3. Histórias da _Sprint_
 
