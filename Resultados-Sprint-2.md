@@ -68,3 +68,12 @@
 ## 3. EVM
 
 #### Gráficos
+
+![1_sprint_2](https://cloud.githubusercontent.com/assets/17866549/26335296/372e6daa-3f41-11e7-9837-e0c814fceeb8.png)
+
+![2_sprint_2](https://cloud.githubusercontent.com/assets/17866549/26335297/3750ecc2-3f41-11e7-9566-dfd19d1210dc.png)
+
+![3_sprint_2](https://cloud.githubusercontent.com/assets/17866549/26335299/376f26ec-3f41-11e7-8bfb-dac5beb364ee.png)
+
+![4_sprint_2](https://cloud.githubusercontent.com/assets/17866549/26335298/376e89e4-3f41-11e7-8b19-cf1aca779d21.png)
+
