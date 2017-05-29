@@ -22,7 +22,7 @@
 
 [3. Ferramentas](#3-ferramentas)
 
-[4. Métricas](#4-métricas-de-código)
+[4. Métricas](#4-métricas)
 
 [5. Processo de Qualidade](#5-processo-de-qualidade)
 
@@ -64,23 +64,16 @@
 <p align="justify">&emsp;&emsp;Muitos dos fatores que compõem um bom <i>software</i> podem ser percebidos no código-fonte e alguns são exclusivos dele (Moraes et al., 2013) e o código-fonte ganha ainda mais importância com o sucesso dos Métodos Ágeis (Marchesi et al., 2003) já que suas características são mais voltadas à características de cógido. Então, seguindo as definições apresentadas e a certeza das abordagens usadas, é perceptível que o código é um dos objetivos mais importantes de avaliação de qualidade do produto. Partindo da afirmação, segundo o artigo de métricas no sistema <i>Android</i> (Ronaldo et al., 2015), geralmente, as principais categorias, tem-se métrica de <b>tamanho</b>, <b>complexidade</b>, <b>acoplamento</b> e <b>coesão</b>.</p> 
 <p align="justify">&emsp;&emsp;Em relação a tamanho, no próprio estudo é descrito que duas ou mais métricas, dependendo do escopo do projeto, é um ótimo intervalo de valor para esse objetivo. No contexto atual, por ser um trabalho relativamente pequeno, foram definidas 3 métricas, a <u>AMLOC</u>, <u>LOC</u> e <u>NOM</u>. Em relação a complexidade, o sistema por ser feito em linguagem orientada à objeto, tem-se a necessidade da verificação de coesão e acoplamento. As métricas CK são definidas para esse tipo de necessidade de acordo com o estudo de R.Basili, Briand e Melo (1995). Partindo então, dos princípios descritos nesse estudo, foram definidas o controle das seguintes métricas, baseando a escolha no  slide fornecido pela UFMG sobre CK, <u>CBO</u> e <u>LCOM</u>. 
 <p align="justify">&emsp;&emsp;A complexidade é uma característica de software que pode impactar diretamente na compreensão e manutenibilidade, sendo assim, além das métricas de coesão e acomplamento que, segundo o estudo de Paulo Meirelles (2013), multiplicadas fornecem a complexidade estrutural, foi escolhida também a <u>ACCM</u> que mede a complexidade do programa.</p>
-<p align="justify">&emsp;&emsp;Para complementar o controle de qualidade, utilizando das características e subcaracterísticas das normas da ISO/IEC 25000, mais especificamente dentro da Qualidade do Produto, a Manutenibilidade e Usabilidade foram os pontos principais escolhidas para controle interno e externo de qualidade por não ser viável em relação a tempo realizar o controle de todos as características impostas na norma. Logo abaixo será descrito como cada tópico será abordado, atendido e a justificativa de sua escolha.</p>
-
-* **Usabilidade**
->* **Justificativa:** Sendo um projeto prioritariamente desenvolvimento para ser aberto a qualquer pessoa do meio acadêmico em que, no caso, ela procura automatização de um processo e facilidade no uso, e também pelas observações realizadas pelos membros da equipe que a interface e interação do sistema com o usuário é um dos pontos que mais influência o retorno de uso, a usabilidade é a característica chave que abrange essas necessidades pelas suas subcaracterísticas e respectivas definições.
->* **Subcaracterísticas:** Abaixo estão listadas as escolhidas para atendimento das necessidades impostas.
->>1. Operabilidade: é a capacidade do software de permitir o usuário operá-lo e controlá-lo.
->>2. Proteção ao erro do usuário: não permitir que o usuário cometa erros graves.
->>3. Estética: interface agradável ao usuário.
+<p align="justify">&emsp;&emsp;Para complementar o controle de qualidade, utilizando das características e subcaracterísticas das normas da ISO/IEC 25000, mais especificamente dentro da Qualidade do Produto, a Manutenibilidade foi o ponto principal escolhido para controle interno e externo de qualidade. Logo abaixo será descrito como cada tópico será abordado, atendido e a justificativa de sua escolha.</p>
 
 * **Manutenibilidade**
->* **Justificativa:** Segundo o estudo do site TI Especialistas [], uma modificação consiste, por exemplo, em uma correção do produto ou da adaptação a mudanças de requisitos, e essas descrições são fundamentais para o sucesso do projeto.
+>* **Justificativa:** Segundo o estudo do site TI Especialistas [8], uma modificação consiste, por exemplo, em uma correção do produto ou da adaptação a mudanças de requisitos, e essas descrições são fundamentais para o sucesso do projeto.
 >* **Subcaracterísticas:** Abaixo estão listadas as escolhidas para atendimento das necessidades impostas.
 >>1. Testabilidade: é a capacidade do software de ser testado após alterações. 
 >>2. Analisabilidade: é a capacidade do software de passar por diagnósticos em busca de deficiências ou origens de falhas, ou para a identificação de pares que devem ser alteradas.
 >>3. Estabilidade: é a capacidade do software de evitar efeitos inesperados em decorrência de alterações. 
 >>4. Reusabilidade: capacidade da oportunidade de reusar código.
->>5. Mutabilidade: grau de facilidade do sistema ser modificado.
+>>5. Modificabilidade: grau de facilidade do sistema ser modificado.
 
 <p align="justify">&emsp;&emsp;Com base nas medidas sugeridas pelo PSM e nas características e subcaracterísticas definidas pelas normas SQuaRE, <b>tamanho</b>, <b>complexidade</b>, <b>acoplamento</b> e <b>coesão</b> entram na Manutenibilidade, então a tabela de métricas fica da seguinte forma.</p>
 
@@ -94,44 +87,28 @@
   <tr>
     <td class="tg-e3zv" rowspan="5">Manutenibilidade</td>
     <td class="tg-031e">Testabilidade</td>
-    <td class="tg-yw4l">Complexidade<br>Acoplamento</td>
+    <td class="tg-yw4l">Complexidade</td>
     <td class="tg-yw4l">ACCM</td>
   </tr>
   <tr>
     <td class="tg-031e">Analisabilidade</td>
-    <td class="tg-yw4l">Complexidade<br>Tamanho<br>Coesão</td>
-    <td class="tg-yw4l">LOC<br>AMLOC<br>LCOM<br>Código Duplicado</td>
+    <td class="tg-yw4l">Tamanho<br>Coesão</td>
+    <td class="tg-yw4l">AMLOC<br>LCOM4</td>
   </tr>
   <tr>
     <td class="tg-031e">Estabilidade</td>
-    <td class="tg-yw4l">Testabilidade<br>Acoplamento</td>
-    <td class="tg-yw4l">ACCM<br>Bugs<br></td>
+    <td class="tg-yw4l">Acomplamento<br>Complexidade</td>
+    <td class="tg-yw4l">Bugs<br>Cobertura de Código</td>
   </tr>
   <tr>
     <td class="tg-031e">Reusabilidade<br></td>
-    <td class="tg-yw4l">Coesão<br>Complexidade<br>Tamanho</td>
+    <td class="tg-yw4l">Coesão<br>Tamanho</td>
     <td class="tg-yw4l">NOM</td>
   </tr>
   <tr>
-    <td class="tg-031e">Mutabilidade</td>
-    <td class="tg-yw4l">Complexidade<br>Acoplamento</td>
-    <td class="tg-yw4l">ACCM<br>CBO</td>
-  </tr>
-  <tr>
-    <td class="tg-9hbo" rowspan="3">Usabilidade</td>
-    <td class="tg-yw4l">Operabilidade</td>
-    <td class="tg-yw4l">Teste de Usabilidade</td>
-    <td class="tg-yw4l">Não se aplica</td>
-  </tr>
-  <tr>
-    <td class="tg-yw4l">Proteção ao erro do usuário</td>
-    <td class="tg-yw4l">Teste de Usabilidade</td>
-    <td class="tg-yw4l">Não se aplica</td>
-  </tr>
-  <tr>
-    <td class="tg-yw4l">Estética</td>
-    <td class="tg-yw4l">Teste de Usabilidade</td>
-    <td class="tg-yw4l">Não se aplica</td>
+    <td class="tg-031e">Modificabilidade</td>
+    <td class="tg-yw4l">Acoplamento</td>
+    <td class="tg-yw4l">ACC<br>CBO</td>
   </tr>
 </table>
 
@@ -147,34 +124,50 @@
   <tr>
     <td class="tg-e3zv">AMLOC</td>
     <td class="tg-yw4l">Média de números de linhas de código por método.</td>
-  </tr>
-  <tr>
-    <td class="tg-031e">LOC</td>
-    <td class="tg-e3zv">Número de linhas de código.</td>
+    <td class="tg-yw4l">Até 10 (bom); entre 10 e 13 (regular); de 13 em diante (ruim).</td>
+    <td class="tg-yw4l">Refatoração.</td>
   </tr>
   <tr>
     <td class="tg-031e">NOM</td>
-    <td class="tg-031e">Número de Métodos</td> 
+    <td class="tg-031e">Número de Métodos por Classe</td> 
+    <td class="tg-031e">Até 10 (bom); entre 10 e 15 (regular); de 15 em diante (ruim);</td>
+    <td class="tg-031e">Refatoração.</td>
   </tr>
   <tr>
-    <td class="tg-031e">CBO<br></td>
-    <td class="tg-031e">Acoplamento entre objetos<br></td>
-  </tr>
-  <tr>
-    <td class="tg-031e">LCOM</td>
-    <td class="tg-031e">Ausência de coesão em métodos</td>
+    <td class="tg-031e">ACC<br></td>
+    <td class="tg-031e">Conexões aferentes de uma classe.</td>
+    <td class="tg-031e">Até 2 (bom); entre 2 e 20 (regular); de 20 em diante (ruim).</td>
+    <td class="tg-031e">.</td>
   </tr>
   <tr>
     <td class="tg-9hbo">ACCM</td>
     <td class="tg-yw4l">Média da Complexidade Ciclomática por método</td>
+    <td class="tg-yw4l">Máximo 10.</td>
+    <td class="tg-yw4l">Seguir as recomendações da ferramenta</td>
   </tr>
   <tr>
-    <td class="tg-9hbo">Código duplicado (%)</td>
-    <td class="tg-yw4l">Densidade de duplicação de código</td>
+    <td class="tg-9hbo">LCOM4</td>
+    <td class="tg-yw4l">Ausência de coesão em métodos</td>
+    <td class="tg-yw4l">Até 2 (bom); entre 2 e 5 (regular); de 5 em diante (ruim).</td>
+    <td class="tg-yw4l">.</td>
+  </tr>
+  <tr>
+    <td class="tg-9hbo">CBO</td>
+    <td class="tg-yw4l">Acomplamento entre objetos</td>
+    <td class="tg-yw4l">até 4 (bom); entre 4 e 7 (regular); de 7 em diante (ruim).</td>
+    <td class="tg-yw4l">.</td>
   </tr>
   <tr>
     <td class="tg-9hbo"><i>Bugs</i></td>
-    <td class="tg-yw4l">Quantidade de <i>bugs</i> no projeto.</td>
+    <td class="tg-yw4l">Quantidade de <i>bugs</i> por classe.</td>
+    <td class="tg-yw4l">Até 2 (bom); entre 2 e 4 (regular); de 5 em diante (ruim).</td>
+    <td class="tg-yw4l">Seguir as recomendações da ferramenta.</td>
+  </tr>
+  <tr>
+    <td class="tg-9hbo">Cobertura de  Código</td>
+    <td class="tg-yw4l">Porcentagem testada de código.</td>
+    <td class="tg-yw4l">Mínimo 90%.</td>
+    <td class="tg-yw4l">TS de aplicação de testes.</td>
   </tr>
 </table>
 
@@ -201,13 +194,13 @@
 
 # 6. Referências
 
-><p align="justify">BURGOS, OCTAVIO. Modelo de Processo para medição e análise em desenvolvimento de software baseado no CMMI. Dissertação de Mestrado. Curitiba, 2009. </p>
-><p align="justify">PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013. </p>
-><p align="justify">PRESSMAN, Roger S. Engenharia de Software: uma abordagem profissional. 7. ed. São Paulo: Pearson Makron Books, 2011. </p>
-><p align="justify">SonarQube Blog Oficial. Disponível em: https://umovme.cc/2013/09/02/analise-de-codigo-utilizando-sonarqube/ </p>
-><p align="justify">MEIRELLES, P. R. M. Monitoramento de métricas de código-fonte em projetos de software livre. São Paulo, 2013.</p>
-><p align="justify">UFMG - Professor Eduardo Figueiredo, Métricas CK. Disponível em: http://homepages.dcc.ufmg.br/~figueiredo/disciplinas/aulas/metricas-ck_v01.pdf. Acessado em 27 de Abril de 2017.</p>
-><p align="justify">JÚNIOR, M. R. P. Estudo de métricas de código fonte no sistema Android e seus aplicativos. Brasília, 2018</p>
-><p align="justify">TI Especialistas, Métricas de Qualidade de Software. Diponpivel em: http://www.tiespecialistas.com.br/2016/01/metricas-de-qualidade-de-software/. Acessado em 27 de Abril de 2017.</p>
-><p align="justify">R.  Basili,  Lionel  Briand and  Walcélio  L.  Melo Victor A VALIDATION OF OBJECT-ORIENTED DESIGN METRICS AS QUALITY INDICATORS. Maryland, 1995.</p>
-><p align="justify">C. Morais O. F. Kalibro: interpretação de métricas de código-fonte. São Paulo, 2013.</p>
+><p align="justify">[1] BURGOS, OCTAVIO. Modelo de Processo para medição e análise em desenvolvimento de software baseado no CMMI. Dissertação de Mestrado. Curitiba, 2009. </p>
+><p align="justify">[2] PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013. </p>
+><p align="justify">[3] PRESSMAN, Roger S. Engenharia de Software: uma abordagem profissional. 7. ed. São Paulo: Pearson Makron Books, 2011. </p>
+><p align="justify">[4] SonarQube Blog Oficial. Disponível em: https://umovme.cc/2013/09/02/analise-de-codigo-utilizando-sonarqube/ </p>
+><p align="justify">[5] MEIRELLES, P. R. M. Monitoramento de métricas de código-fonte em projetos de software livre. São Paulo, 2013.</p>
+><p align="justify">[6] UFMG - Professor Eduardo Figueiredo, Métricas CK. Disponível em: http://homepages.dcc.ufmg.br/~figueiredo/disciplinas/aulas/metricas-ck_v01.pdf. Acessado em 27 de Abril de 2017.</p>
+><p align="justify">[7] JÚNIOR, M. R. P. Estudo de métricas de código fonte no sistema Android e seus aplicativos. Brasília, 2018</p>
+><p align="justify">[8] TI Especialistas, Métricas de Qualidade de Software. Diponpivel em: http://www.tiespecialistas.com.br/2016/01/metricas-de-qualidade-de-software/. Acessado em 27 de Abril de 2017.</p>
+><p align="justify">[9] R.  Basili,  Lionel  Briand and  Walcélio  L.  Melo Victor A VALIDATION OF OBJECT-ORIENTED DESIGN METRICS AS QUALITY INDICATORS. Maryland, 1995.</p>
+><p align="justify">[10] C. Morais O. F. Kalibro: interpretação de métricas de código-fonte. São Paulo, 2013.</p>
