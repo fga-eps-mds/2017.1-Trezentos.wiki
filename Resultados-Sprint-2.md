@@ -25,13 +25,13 @@
 
 ### 1.1 Fechamento da _Sprint_
 
-![photo4976561065685002159](https://cloud.githubusercontent.com/assets/15203823/26287854/fcc0810e-3e59-11e7-95ea-f8a510980739.jpg)
+![sprint2-entregaveis](https://cloud.githubusercontent.com/assets/18271197/26741973/00ed0732-47b2-11e7-9c47-7a6f67b5f870.png)
 
-**Pontos entregues: 38**
+**Pontos entregues: 7**
 
 ### 1.2 _Burndown_
 
-![photo4976561065685002160](https://cloud.githubusercontent.com/assets/15203823/26287856/1279440e-3e5a-11e7-9010-2e0c21c69324.jpg)
+![sprint2-burn](https://cloud.githubusercontent.com/assets/18271197/26742100/a7b05e84-47b2-11e7-97ad-c109d26242eb.png)
 
 ### 1.3 _Velocity_
 
@@ -51,11 +51,19 @@
 
 #### _Model_
 
+![model](https://cloud.githubusercontent.com/assets/18271197/26742334/b65294c4-47b3-11e7-9e7d-8f0fedcdb41c.png)
+
 #### _Controller_
+
+![controller](https://cloud.githubusercontent.com/assets/18271197/26742348/be8139e8-47b3-11e7-861c-299a9def6ede.png)
 
 #### _DAO_
 
+![dao](https://cloud.githubusercontent.com/assets/18271197/26742338/ba281c04-47b3-11e7-961d-c6390feeaa41.png)
+
 #### _View_
+
+![view](https://cloud.githubusercontent.com/assets/18271197/26742353/c2bc810c-47b3-11e7-8e2e-044bec93292e.png)
 
 ## 3. EVM
 
