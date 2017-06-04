@@ -41,10 +41,11 @@
 
 ### 1.4 Retrospectiva
 
-
+![retrospectiva_sprint3](https://cloud.githubusercontent.com/assets/15203823/26762806/b18b979e-491e-11e7-89cd-ef4227d63870.jpg)
 
 ### 1.5 Quadro de Conhecimento
 
+![quadroconhecimento_sprint3](https://cloud.githubusercontent.com/assets/15203823/26762841/30965fba-491f-11e7-954c-5d27c08b147e.jpg)
 
 ## 2. Indicadores de Qualidade do Código
 
