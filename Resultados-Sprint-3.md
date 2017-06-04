@@ -28,6 +28,7 @@
 ![pontosentregues_sprint3](https://cloud.githubusercontent.com/assets/15203823/26762671/7b1086fe-491c-11e7-85c9-0df1afadafab.jpg)
 
 **Pontos planejados: 40**
+
 **Pontos entregues: 20**
 
 ### 1.2 _Burndown_
