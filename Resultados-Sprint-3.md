@@ -67,6 +67,12 @@
 
 #### Gráficos
 
+![photo5017238022340585420](https://cloud.githubusercontent.com/assets/15203823/26762944/007462a8-4921-11e7-8aaa-44788c45b78b.jpg)
 
+![photo5017238022340585421](https://cloud.githubusercontent.com/assets/15203823/26762946/0c906168-4921-11e7-863b-9fe5de75363a.jpg)
+
+![photo5017238022340585422](https://cloud.githubusercontent.com/assets/15203823/26762948/122f4904-4921-11e7-8b5a-d3bc2e89bf42.jpg)
+
+![photo5017238022340585423](https://cloud.githubusercontent.com/assets/15203823/26762950/167dd26e-4921-11e7-9f80-b7b361743076.jpg)
 
 
