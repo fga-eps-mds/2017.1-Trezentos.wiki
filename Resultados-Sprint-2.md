@@ -28,6 +28,7 @@
 ![sprint2-entregaveis](https://cloud.githubusercontent.com/assets/18271197/26741973/00ed0732-47b2-11e7-9c47-7a6f67b5f870.png)
 
 **Pontos planejados: 22**
+
 **Pontos entregues: 7**
 
 ### 1.2 _Burndown_
