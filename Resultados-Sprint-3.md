@@ -41,7 +41,7 @@
 
 ### 1.4 Retrospectiva
 
-![retrospectiva_sprint3](https://cloud.githubusercontent.com/assets/15203823/26762673/7b110a16-491c-11e7-9523-8bfa710909cc.jpg)
+
 
 ### 1.5 Quadro de Conhecimento
 
