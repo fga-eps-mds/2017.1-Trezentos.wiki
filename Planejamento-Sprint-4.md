@@ -104,7 +104,7 @@ US09 - Eu como aluno desejo avaliar a ajuda para poder definir o acréscimo de n
 
 --------
 
-US08 - Eu como aluno desejo visualizar as avaliações que devo fazer para poder avaliar a minha ajuda.
+**US08** - Eu como aluno desejo visualizar as avaliações que devo fazer para poder avaliar a minha ajuda.
 
 #### _**Tasks**_
 
@@ -126,6 +126,8 @@ US08 - Eu como aluno desejo visualizar as avaliações que devo fazer para poder
 
 ### 4.2 Outras Histórias
 
+**TS18** - Refatoração da DAO
+
 #### _**Tasks**_
 
 - [ ] Criar classes genéricas de requisições
@@ -145,7 +147,7 @@ US08 - Eu como aluno desejo visualizar as avaliações que devo fazer para poder
 
 -------
 
-TS19 - Aumentar cobertura de código.
+**TS19** - Aumentar cobertura de código.
 
 #### _**Tasks**_
 
