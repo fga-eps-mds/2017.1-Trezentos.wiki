@@ -25,17 +25,27 @@
 
 ### 1.1 Fechamento da _Sprint_
 
-**Pontos planejados:**
+![pontosentregues](https://user-images.githubusercontent.com/8144779/27011476-c3f78f7c-4e92-11e7-9684-6e28fc369dce.png)
 
-**Pontos entregues:**
+**Pontos planejados:** 3
+
+**Pontos entregues:** 21
 
 ### 1.2 _Burndown_
 
+![burndown](https://user-images.githubusercontent.com/8144779/27011477-c40a4a54-4e92-11e7-8353-35d03a1a5e60.png)
+
 ### 1.3 _Velocity_
+
+![velocity](https://user-images.githubusercontent.com/8144779/27011478-c40dddb8-4e92-11e7-9f69-d9ea87704015.png)
 
 ### 1.4 Retrospectiva
 
+![retrospectiva](https://user-images.githubusercontent.com/8144779/27011720-62620386-4e98-11e7-96f5-7833a6585fc8.png)
+
 ### 1.5 Quadro de Conhecimento
+
+![quadroconhecimento](https://user-images.githubusercontent.com/8144779/27011564-4f58b27a-4e94-11e7-8316-3a7b287ad993.png)
 
 ## 2. Indicadores de Qualidade do Código
 
@@ -57,4 +67,8 @@
 
 #### Gráficos
 
+![evm](https://user-images.githubusercontent.com/8144779/27011731-b9cb43da-4e98-11e7-9275-b7347c4b59f1.png)
+![evm2](https://user-images.githubusercontent.com/8144779/27011732-b9cbb98c-4e98-11e7-89ed-71ce707879f1.png)
+![evm3](https://user-images.githubusercontent.com/8144779/27011730-b9b8eda2-4e98-11e7-9eb5-bba33f39b2ef.png)
+![evm4](https://user-images.githubusercontent.com/8144779/27011729-b99d9c96-4e98-11e7-8e2c-752780dbe6a4.png)
 
