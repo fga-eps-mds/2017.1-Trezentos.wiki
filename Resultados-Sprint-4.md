@@ -67,7 +67,7 @@
 
 #### Gráficos
 
-![evm](https://user-images.githubusercontent.com/8144779/27011731-b9cb43da-4e98-11e7-9275-b7347c4b59f1.png)
+![evm_sprint_4](https://user-images.githubusercontent.com/17866549/27262858-aad7ea98-5435-11e7-9973-b41579eb4f42.png)
 ![evm2](https://user-images.githubusercontent.com/8144779/27011732-b9cbb98c-4e98-11e7-89ed-71ce707879f1.png)
 ![evm3](https://user-images.githubusercontent.com/8144779/27011730-b9b8eda2-4e98-11e7-9eb5-bba33f39b2ef.png)
 ![evm4](https://user-images.githubusercontent.com/8144779/27011729-b99d9c96-4e98-11e7-8e2c-752780dbe6a4.png)
