@@ -69,7 +69,7 @@
 
 #### Gráficos
 
-![image](https://cloud.githubusercontent.com/assets/15203823/26029719/d551ff28-3812-11e7-82c1-272abcefa7c6.png)
+![evm_sprint_1](https://user-images.githubusercontent.com/17866549/27262964-aadb8da4-5437-11e7-82fa-4eaec5aa817a.png)
 
 ![image](https://cloud.githubusercontent.com/assets/15203823/26029734/f91dd774-3812-11e7-99fe-8e840706d2e7.png)
 
