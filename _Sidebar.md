@@ -79,7 +79,6 @@
 
 * [Documento de Visão](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Documento-de-Vis%C3%A3o)
 * [Documento de Arquitetura](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Documento-de-Arquitetura)
-* [Especificação Suplementar](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 * [Especificação de Casos de Uso](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso)
  * [Diagrama de Caso de Uso](https://cloud.githubusercontent.com/assets/26297247/25065966/d81c11b4-21ef-11e7-91fd-126647337d5b.png)
  * [Diagrama de Classe](https://cloud.githubusercontent.com/assets/18364727/24933057/b6deed26-1eea-11e7-8193-5f8458b105d8.jpg)
