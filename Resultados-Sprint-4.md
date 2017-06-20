@@ -53,14 +53,19 @@
 
 #### _Model_
 
+![model](https://user-images.githubusercontent.com/18271197/27310858-7ad7a848-5533-11e7-8262-2d43e1af8590.png)
 
 #### _Controller_
 
+![controller](https://user-images.githubusercontent.com/18271197/27310843-6e1fb834-5533-11e7-80ab-ce22e2ccbd90.png)
+
 
 #### _DAO_
+![dao](https://user-images.githubusercontent.com/18271197/27310850-7508fa3e-5533-11e7-8cc9-908d560d1e2f.png)
 
 
 #### _View_
+![view](https://user-images.githubusercontent.com/18271197/27310866-8297fc72-5533-11e7-84f2-9c76418d199d.png)
 
 
 ## 3. EVM
