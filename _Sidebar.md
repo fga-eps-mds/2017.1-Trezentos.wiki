@@ -41,6 +41,12 @@
 - [Resultados](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Resultados-Sprint-4)
 
 
+**Sprint 5**
+
+- [Planejamento](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Planejamento-Sprint-5)
+
+- [Resultados](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Resultados-Sprint-5)
+
 -----
 
 # Release 01
