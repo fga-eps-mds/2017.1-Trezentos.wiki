@@ -6,7 +6,7 @@
 - [Indicadores](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Indicadores)
 - [EVM](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Earned-Value-Management)
 
-### Sprints
+## Sprints
 
 **Sprint 0**
 
