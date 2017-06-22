@@ -25,7 +25,7 @@
 
 ### 1.1 Fechamento da _Sprint_
 
-![image](https://user-images.githubusercontent.com/8144779/27314139-39691a44-5548-11e7-82d2-eedb1fd57fa7.png)
+![image](https://user-images.githubusercontent.com/8144779/27413901-7d51a9f0-56d4-11e7-8434-bb0c9d71689d.png)
 
 **Pontos planejados:** 6
 
@@ -33,7 +33,7 @@
 
 ### 1.2 _Burndown_
 
-![burndown](https://user-images.githubusercontent.com/8144779/27314152-533984f4-5548-11e7-9c34-1c294756421b.png)
+![burndown](https://user-images.githubusercontent.com/8144779/27413488-061e568c-56d2-11e7-8be5-6dddd84cd87f.png)
 
 ### 1.3 _Velocity_
 
