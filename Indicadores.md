@@ -2,11 +2,47 @@
 
 ### 1.1 Fechamento da Sprint
 
-O fechamento da sprint aponta quais histórias dentre as planejadas para a sprint foram concluídas. Esse indicador permite acompanhar o progresso do valor agregado do projeto em relação ao que foi planejado até o momento. O melhor valor para esse indicador é que todas as histórias planejadas foram dadas como concluídas concluídas, caso contrário, é necessário adicioná-la no planejamento da sprint seguinte como débito técnico.
+<p align="justify">O fechamento da sprint aponta quais histórias dentre as planejadas para a sprint foram concluídas. Esse indicador permite acompanhar o progresso do valor agregado do projeto em relação ao que foi planejado até o momento. O melhor valor para esse indicador é que todas as histórias planejadas foram dadas como concluídas concluídas, caso contrário, é necessário adicioná-la no planejamento da sprint seguinte como débito técnico.</p>
+
+Exemplo:
+
+![image](https://user-images.githubusercontent.com/8144779/27413901-7d51a9f0-56d4-11e7-8434-bb0c9d71689d.png)
 
 ### 1.2 Burndown
 
-O Burndown sinaliza a frequência de trabalho durante uma iteração de desenvolvimento. Para isso, o burndown apresenta o total de pontos planejados para aquela iteração na coluna vertical e o tempo total da iteração. O gráfico é constituído de duas linhas, uma que indica os pontos planejados e que deve diminuir de forma gradativa e constante ao longo do tempo. A outra linha apresenta o progresso real da equipe e deve diminuir a medida que os pontos planejados são entregues. O valor desse indicador permite que a equipe tome conhecimento a respeito da constância dos pontos concluídos e poder planejar melhor as próximas iterações.
+<p align="justify">O Burndown sinaliza a frequência de trabalho durante uma iteração de desenvolvimento. Para isso, o burndown apresenta o total de pontos planejados para aquela iteração na coluna vertical e o tempo total da iteração. O gráfico é constituído de duas linhas, uma que indica os pontos planejados e que deve diminuir de forma gradativa e constante ao longo do tempo. A outra linha apresenta o progresso real da equipe e deve diminuir a medida que os pontos planejados são entregues. O valor desse indicador permite que a equipe tome conhecimento a respeito da constância dos pontos concluídos e poder planejar melhor as próximas iterações.</p>
+
+Exemplo:
+
+![burndown](https://user-images.githubusercontent.com/8144779/27413488-061e568c-56d2-11e7-8be5-6dddd84cd87f.png)
+
+### 1.3 Velocity
+
+<p align="justify">O Velocity indica a média de pontos que a equipe tem capacidade de realizar no período de uma sprint. O gráfico é constituído de uma coluna que indica os pontos que foram planejados, outra coluna que indica os pontos que foram concluídos -ambos divididos por sprint- e uma linha(velocity) que indica média de pontos que a equipe é capaz de queimar com base naquela sprint e nas anteriores. Esse indicador permite que a equipe tenha conhecimento de sua própria capacidade na hora de planejar os pontos a serem concluídos naquela sprint.</p>
+
+Exemplo:
+
+![velocity](https://user-images.githubusercontent.com/8144779/27314209-c469f442-5548-11e7-8e09-bcd8a5c7dd38.png)
+
+### 1.4 Retrospectiva
+
+<p align="justify">O quadro de retrospectiva apresenta questões levantadas pela equipe durante a última sprint, levando sempre em consideração também o que foi levantado nas sprints passadas. Essas questões estão divididas em 3 categorias: pontos positivos, pontos negativos, pontos a melhorar. Para que um ponto seja classificado em uma das 3 categorias previamente descritas, é necessário que o mesmo seja discutido dentro do grupo e que haja uma concordância de sua classificação. Os pontos positivos indicam o que há de bom no projeto e deve ser mantido; os pontos negativos devem ser atacados o mais rápido possível pois são tópicos que estão prejudicando o projeto; os pontos a melhorar são pontos que não chegam a prejudicar o projeto tanto quanto um ponto negativo, mas que devem ser melhorados para que isso seja evitado. Esse indicador, como já explicado, serve para auxiliar o planejamento da sprint no que diz respeito a melhorar a qualidade do projeto.</p>
+
+Exemplo:
+
+![captura de tela 2017-06-19 as 23 49 35](https://user-images.githubusercontent.com/8144779/27314409-0e7eda92-554a-11e7-91e5-8808b1304711.png)
+
+### 1.5 Quadro de conhecimento
+
+<p align="justify">O quadro de conhecimento aponta o conhecimento de cada membro da equipe de acordo com as tecnologias utilizadas no projeto e outros conhecimentos relevantes(e.g. Metodologia). A legenda abaixo indica o nível de conhecimento que cada membro pode obter em uma tecnologia ou conhecimento:</p>
+
+![image](https://user-images.githubusercontent.com/8144779/27416150-f3c85fd6-56e1-11e7-8126-150c46ae39f0.png)
+
+<p align="justify">Esse indicador serve para mapear o conhecimento da equipe e permitir que o planejamento seja feito de modo a disseminar esse conhecimento entre os membros.</p>
+
+Exemplo:
+
+![quadroconhecimento](https://user-images.githubusercontent.com/8144779/27011564-4f58b27a-4e94-11e7-8316-3a7b287ad993.png) 
 
 ## 2. Indicadores de Qualidade do Código
 
