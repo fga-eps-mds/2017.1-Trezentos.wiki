@@ -25,7 +25,7 @@
 
 ### 1.1 Fechamento da _Sprint_
 
-![image](https://user-images.githubusercontent.com/8144779/27415586-18a3c1fa-56de-11e7-8f56-5cb6c3de8fb2.png)
+![image](https://user-images.githubusercontent.com/8144779/27415614-4b2195c6-56de-11e7-9e4c-f8eefa1cc224.png)
 
 **Pontos planejados:** 102
 
