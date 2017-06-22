@@ -33,7 +33,7 @@
 
 ### 1.2 _Burndown_
 
-
+![chart 1](https://user-images.githubusercontent.com/8144779/27415544-e4c786b4-56dd-11e7-9448-129d6846cc7a.png)
 
 ### 1.3 _Velocity_
 
