@@ -25,11 +25,11 @@
 
 ### 1.1 Fechamento da _Sprint_
 
+![image](https://user-images.githubusercontent.com/8144779/27415586-18a3c1fa-56de-11e7-8f56-5cb6c3de8fb2.png)
 
+**Pontos planejados:** 102
 
-**Pontos planejados:** 
-
-**Pontos entregues:** 
+**Pontos entregues:** 104
 
 ### 1.2 _Burndown_
 
