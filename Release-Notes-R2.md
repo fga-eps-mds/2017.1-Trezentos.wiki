@@ -136,7 +136,7 @@ O valor planejado e o custo real de cada <i>sprint</i> são os mesmos valores du
 
 #### Gráficos
 #### EVM Acumulado
-![evm_acumulado](https://user-images.githubusercontent.com/17866549/27493889-e3124e54-5821-11e7-86fc-3a0baef50e45.png)
+![evm_acumulado](https://user-images.githubusercontent.com/17866549/27500738-1d868a50-5840-11e7-97f2-d5d6f87a39c8.png)
 
 #### CV x SV
 ![cvxsv](https://user-images.githubusercontent.com/17866549/27493888-e30107a2-5821-11e7-91aa-21ae06b4973c.png)
