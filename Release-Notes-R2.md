@@ -80,41 +80,53 @@ O valor planejado e o custo real de cada <i>sprint</i> são os mesmos valores du
 
 ##### Duas semanas
 *  PV e AC: R$3,794.40.
-### Sprint 0:
+
+#####  Sprint 0:
 
 * EV: R$1,264.80;
 * CV e SV: -R$632.40;
 * CPI e SPI: 0.67.
 
-### Sprint 1:
+#####  Sprint 1:
 
 * EV: R$3,276.98;
 * CV e SV: R$1,379.78;
 * CPI e SPI: 1.73.
 
-### Sprint 2:
+#####  Sprint 2:
 
 * EV: R$603.65;
 * CV e SV: -R$1,293.55;
 * CPI e SPI: 0.32.
 
-### Sprint 3:
+#####  Sprint 3:
 
 * EV: R$3,035.52;
 * CV e SV: -R$758.88;
 * CPI e SPI: 0.80.
 
-### Sprint 4:
+#####  Sprint 4:
 
 * EV: R$13,280.40;
 * CV e SV: R$11,383.20;
 * CPI e SPI: 7.00.
 
-### Sprint 5:
+#####  Sprint 5:
 
 * EV: R$632.40;
 * CV e SV: -R$1,264.80;
 * CPI e SPI: 0.33.
+
+#####  Valores Acumulados da Release 2:
+
+| Sprints |      PV     |      AC     |      EV     |
+|:-------:|:-----------:|:-----------:|:-----------:|
+|    0    | R$1,897.20  | R$1,897.20  | R$1,264.80  |
+|    1    | R$3,794.40  | R$3,794.40  | R$4,541.78  |
+|    2    | R$5,691.60  | R$5,691.60  | R$5,145.44  |
+|    3    | R$9,486.00  | R$9,486.00  | R$8,180.96  |
+|    4    | R$11,383.20 | R$11,383.20 | R$21,461.36 |
+|    5    | R$13,280.40 | R$13,280.40 | R$22,093.76 |
 
 #### Gráficos
 ##### Custo Planejado
