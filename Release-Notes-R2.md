@@ -128,13 +128,13 @@ O valor planejado e o custo real de cada <i>sprint</i> são os mesmos valores du
 |    4    | R$11,383.20 | R$11,383.20 | R$21,461.36 |
 |    5    | R$13,280.40 | R$13,280.40 | R$22,093.76 |
 
-#### Gráficos
 ##### Custo Planejado
 ![custo_planejado](https://user-images.githubusercontent.com/17866549/27494352-e2b11dc6-5823-11e7-9f9e-67c2849e0acb.png)
 
 ##### Valor Agregado
 ![valor_agregado](https://user-images.githubusercontent.com/17866549/27493890-e31ab2ce-5821-11e7-81b8-d5f75db63a2a.png)
 
+#### Gráficos
 #### EVM Acumulado
 ![evm_acumulado](https://user-images.githubusercontent.com/17866549/27493889-e3124e54-5821-11e7-86fc-3a0baef50e45.png)
 
