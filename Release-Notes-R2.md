@@ -73,10 +73,34 @@
 
 
 ## 3. EVM
+#### Análise
+O valor planejado e o custo real de cada <i>sprint</i> são os mesmos valores durante todas <i>sprints</i>.
+* PV: R$1,897.20;
+* AC: R$1,897.20.
 
+### Sprint 0:
+
+* EV: R$1,264.80;
+* CV e SV: -R$632.40;
+* CPI e SPI: 0.67.
+
+### Sprint 0:
+
+* EV: R$1,264.80;
+* CV e SV: -R$632.40;
+* CPI e SPI: 0.67.
+### Sprint 0:
+
+* EV: R$1,264.80;
+* CV e SV: -R$632.40;
+* CPI e SPI: 0.67.
+### Sprint 0:
+
+* EV: R$1,264.80;
+* CV e SV: -R$632.40;
+* CPI e SPI: 0.67.
 #### Gráficos
-![sprint_5](https://user-images.githubusercontent.com/17866549/27413715-7ec460d0-56d3-11e7-816b-94fd7b9c8803.png)
-![evm1](https://user-images.githubusercontent.com/8144779/27314591-3fe62f9e-554b-11e7-9421-efb24c5ede8a.png)
-![evm2](https://user-images.githubusercontent.com/8144779/27314600-4d8dba5e-554b-11e7-8948-c625fb4afd1a.png)
-![evm3](https://user-images.githubusercontent.com/8144779/27314611-5c78d22e-554b-11e7-8f2b-f373b4fb3394.png)
-
+![cpixspi](https://user-images.githubusercontent.com/17866549/27493887-e2dfd028-5821-11e7-8174-9bcb55ece00d.png)
+![cvxsv](https://user-images.githubusercontent.com/17866549/27493888-e30107a2-5821-11e7-91aa-21ae06b4973c.png)
+![evm_acumulado](https://user-images.githubusercontent.com/17866549/27493889-e3124e54-5821-11e7-86fc-3a0baef50e45.png)
+![valor_agregado](https://user-images.githubusercontent.com/17866549/27493890-e31ab2ce-5821-11e7-81b8-d5f75db63a2a.png)
