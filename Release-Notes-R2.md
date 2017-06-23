@@ -142,6 +142,5 @@ O valor planejado e o custo real de cada <i>sprint</i> são os mesmos valores du
 ![cvxsv](https://user-images.githubusercontent.com/17866549/27493888-e30107a2-5821-11e7-91aa-21ae06b4973c.png)
 
 #### CPI x SPI
-![cpixspi](https://user-images.githubusercontent.com/17866549/27493887-e2dfd028-5821-11e7-8174-9bcb55ece00d.png)
-
+![chart](https://user-images.githubusercontent.com/17866549/27501991-308a8df2-5847-11e7-964f-f7772bcb4c07.png)
 
