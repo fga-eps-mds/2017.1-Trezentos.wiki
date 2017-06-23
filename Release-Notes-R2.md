@@ -74,33 +74,62 @@
 
 ## 3. EVM
 #### Análise
-O valor planejado e o custo real de cada <i>sprint</i> são os mesmos valores durante todas <i>sprints</i>.
-* PV: R$1,897.20;
-* AC: R$1,897.20.
+O valor planejado e o custo real de cada <i>sprint</i> são os mesmos valores durante todas <i>sprints</i>, sendo um valor x para com duração de uma semana e 2*x para <i>sprints</i> com duração de duas semanas.
+##### Uma semana
+* PV e AC: R$1,897.20.
 
+##### Duas semanas
+*  PV e AC: R$3,794.40.
 ### Sprint 0:
 
 * EV: R$1,264.80;
 * CV e SV: -R$632.40;
 * CPI e SPI: 0.67.
 
-### Sprint 0:
+### Sprint 1:
 
-* EV: R$1,264.80;
-* CV e SV: -R$632.40;
-* CPI e SPI: 0.67.
-### Sprint 0:
+* EV: R$3,276.98;
+* CV e SV: R$1,379.78;
+* CPI e SPI: 1.73.
 
-* EV: R$1,264.80;
-* CV e SV: -R$632.40;
-* CPI e SPI: 0.67.
-### Sprint 0:
+### Sprint 2:
 
-* EV: R$1,264.80;
-* CV e SV: -R$632.40;
-* CPI e SPI: 0.67.
+* EV: R$603.65;
+* CV e SV: -R$1,293.55;
+* CPI e SPI: 0.32.
+
+### Sprint 3:
+
+* EV: R$3,035.52;
+* CV e SV: -R$758.88;
+* CPI e SPI: 0.80.
+
+### Sprint 4:
+
+* EV: R$13,280.40;
+* CV e SV: R$11,383.20;
+* CPI e SPI: 7.00.
+
+### Sprint 5:
+
+* EV: R$632.40;
+* CV e SV: -R$1,264.80;
+* CPI e SPI: 0.33.
+
 #### Gráficos
-![cpixspi](https://user-images.githubusercontent.com/17866549/27493887-e2dfd028-5821-11e7-8174-9bcb55ece00d.png)
-![cvxsv](https://user-images.githubusercontent.com/17866549/27493888-e30107a2-5821-11e7-91aa-21ae06b4973c.png)
-![evm_acumulado](https://user-images.githubusercontent.com/17866549/27493889-e3124e54-5821-11e7-86fc-3a0baef50e45.png)
+##### Custo Planejado
+![custo_planejado](https://user-images.githubusercontent.com/17866549/27494352-e2b11dc6-5823-11e7-9f9e-67c2849e0acb.png)
+
+##### Valor Agregado
 ![valor_agregado](https://user-images.githubusercontent.com/17866549/27493890-e31ab2ce-5821-11e7-81b8-d5f75db63a2a.png)
+
+#### EVM Acumulado
+![evm_acumulado](https://user-images.githubusercontent.com/17866549/27493889-e3124e54-5821-11e7-86fc-3a0baef50e45.png)
+
+#### CV x SV
+![cvxsv](https://user-images.githubusercontent.com/17866549/27493888-e30107a2-5821-11e7-91aa-21ae06b4973c.png)
+
+#### CPI x SPI
+![cpixspi](https://user-images.githubusercontent.com/17866549/27493887-e2dfd028-5821-11e7-8174-9bcb55ece00d.png)
+
+
