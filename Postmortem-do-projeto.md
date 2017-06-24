@@ -42,3 +42,4 @@
 * Falta de proatividade.
 * Dependência entre estórias de usuário.
 * Períodos de ociosidade/"vício da urgência".
+* Distoância em algumas métricas, pois para maior corretude destas, seria necessário trabalho extra em refatorações que não eram foco na fase atual do projeto.
