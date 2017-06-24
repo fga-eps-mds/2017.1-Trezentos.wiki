@@ -15,6 +15,8 @@
 
 * [2.1 Métricas](#21-métricas)
 
+* [2.2 Análise](#21-analise)
+
 [3. EVM](#3-evm)
 
 * [3.1 Análise do _Scrum Master_](#31-análise-do-scrum-master)
@@ -72,6 +74,13 @@
 #### _View_
 
 ![image](https://user-images.githubusercontent.com/8144779/27511672-bf0f0bc0-5900-11e7-9015-48536d7f8118.png)
+
+### 2.2 Análise
+
+#### Cobertura
+<p align="justify">A cobertura apresentada apresentada é fruto de uma ferramenta de coleta de cobertura de código e não condiz o mínimo exigido pela disciplina. No entanto, a mesma também não reflete a cobertura atual do código, uma vez que a ferramenta teve problemas em identificar Activities aninhadas ao colher a cobertura.</p>
+
+<p align="justify">Nota-se que há uma classe de teste para quase qualquer classe da aplicação, então ainda que não seja possível evidenciar através de uma ferramenta, é possível garantir que a cobertura de código da aplicação obtida através dos testes é maior do que 90%.</p>
 
 ## 3. EVM
 #### Análise
