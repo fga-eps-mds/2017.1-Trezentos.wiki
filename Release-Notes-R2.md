@@ -158,4 +158,4 @@ O valor planejado e o custo real de cada <i>sprint</i> são os mesmos valores du
 
 ## 4. Considerações finais
 
-<p align="justify">Ainda que todo a metodologia do trezentos ainda não tenha sido adaptada ao aplicativo, a equipe considera obtido êxito no projeto uma vez que, além de alcançados mais de 100% do escopo planejado como aponta o <a href="#3-evm">EVM</a>, o aplicativo deixou pendente apenas a última fase da metodologia, podendo ser aplicada em todo as etapas anteriores.</p>
+<p align="justify">Ainda que todo a metodologia do trezentos ainda não tenha sido adaptada ao aplicativo, a equipe considera obtido êxito no projeto uma vez que, além de alcançados mais de 100% do escopo planejado como aponta o <a href="#3-evm">EVM</a>, o aplicativo deixou pendente apenas a última fase da metodologia, podendo ser aplicada em todo as etapas anteriores, tendo assim valor significativo para o cliente.</p>
