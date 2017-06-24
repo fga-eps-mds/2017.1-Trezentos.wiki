@@ -1,3 +1,5 @@
+* [_Postmortem_ do projeto](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Postmortem-R2)
+
 # Release 02
 
 ## Planejamento
@@ -49,7 +51,6 @@
 
 ## Encerramento
 
-* [_Postmortem_](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Postmortem-R2)
 * [_Release Notes_](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Release-Notes-R2)
 * [Apresentação]()
 
