@@ -1,4 +1,4 @@
-* [_Postmortem_ do projeto](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Postmortem-R2)
+[_Postmortem_ do projeto](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Postmortem-R2)
 
 # Release 02
 
