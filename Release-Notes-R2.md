@@ -82,6 +82,8 @@
 
 <p align="justify">Nota-se que há uma classe de teste para quase qualquer classe da aplicação, então ainda que não seja possível evidenciar através de uma ferramenta, é possível garantir que a cobertura de código da aplicação obtida através dos testes é maior do que 90%.</p>
 
+<p align="justify">Algumas métricas do projeto não puderam ser coletadas com a maior precisão possível devido à relação com a necessidade de refatoração funcionalidades/trechos de código que não eram interessantes na fase atual do projeto, ou seja, acabariam por acrescentar tempo e custo ao projeto e ainda devido à padrões arquiteturais de APIs ou complexidade de código. Logo, a equipe, visando a relação custo x benefício, optou por deixar algumas métricas com tal imprecisão, que não se apresenta tão significativa, em prol do andamento e saúde do projeto, tanto de escopo como de custo.</p>
+
 ## 3. EVM
 #### Análise
 O valor planejado e o custo real de cada <i>sprint</i> são os mesmos valores durante todas <i>sprints</i>, sendo um valor x para com duração de uma semana e 2*x para <i>sprints</i> com duração de duas semanas.
@@ -154,3 +156,6 @@ O valor planejado e o custo real de cada <i>sprint</i> são os mesmos valores du
 #### CPI x SPI
 ![chart 1](https://user-images.githubusercontent.com/17866549/27502013-5caa9e04-5847-11e7-8792-fa84fc47d67d.png)
 
+## 4. Considerações finais
+
+<p align="justify">Ainda que todo a metodologia do trezentos ainda não tenha sido adaptada ao aplicativo, a equipe considera obtido êxito no projeto uma vez que, além de alcançados mais de 100% do escopo planejado como aponta o <a href="#3-evm">EVM</a>, o aplicativo deixou pendente apenas a última fase da metodologia, podendo ser aplicada em todo as etapas anteriores.</p>
