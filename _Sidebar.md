@@ -52,7 +52,7 @@
 ## Encerramento
 
 * [_Release Notes_](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Release-Notes-R2)
-* [Apresentação]()
+* [Apresentação](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Apresenta%C3%A7%C3%A3o-Release-2)
 
 -----
 
